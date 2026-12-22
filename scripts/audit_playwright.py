@@ -3,7 +3,7 @@
 Auditoría Playwright obligatoria (fenix.ninja) en 6 resoluciones:
 360x800, 390x844, 768x1024, 1280x720, 1920x1080, 2560x1440
 Verifica: 0px overflow, header <= 68px, 0 SVGs ilegibles, 0 pageerror,
-carga de logo, drawer <= 1180px y smoke tests interactivos.
+carga de logo, drawer <= 1360px, mapa Leaflet España y smoke tests interactivos.
 """
 import functools
 import http.server
@@ -25,7 +25,7 @@ VIEWPORTS = [
     ("2560x1440", 2560, 1440),
 ]
 
-TABS = ["pulso", "founders", "inversores", "aceleradoras", "lobby", "eventos"]
+TABS = ["pulso", "mapa", "founders", "inversores", "aceleradoras", "lobby", "eventos"]
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -72,12 +72,12 @@ def main():
                 if header_h > 68:
                     failures.append(f"[{name}] Sticky header too tall: {header_h}px (>68px)")
 
-                if width <= 1180:
+                if width <= 1360:
                     if not page.is_visible("#mobile-menu-btn"):
                         failures.append(f"[{name}] Mobile menu button not visible")
 
                 for tab in TABS:
-                    if width <= 1180:
+                    if width <= 1360:
                         page.click("#mobile-menu-btn")
                         page.click(f'.nav-tab[data-tab="{tab}"]')
                     else:
@@ -107,12 +107,37 @@ def main():
 
                 # Interactive smoke tests on 1280x720
                 if name == "1280x720":
+                    page.click("#mobile-menu-btn")
                     page.click('.nav-tab[data-tab="pulso"]')
                     page.click("#kpi-mode-es")
                     es_text = page.text_content("#kpi-grid") or ""
                     if "125.000 M€" not in es_text:
                         failures.append("[Smoke] KPI mode España did not render 125.000 M€")
 
+                    # Mapa España Leaflet + MarkerCluster smoke test
+                    page.click("#mobile-menu-btn")
+                    page.click('.nav-tab[data-tab="mapa"]')
+                    page.wait_for_timeout(120)
+                    map_ok = page.evaluate("""() => {
+                        const container = document.querySelector('#spain-leaflet-map.leaflet-container');
+                        const pins = document.querySelectorAll('#spain-leaflet-map .fenix-pin, #spain-leaflet-map .fenix-cluster');
+                        return !!(container && pins.length > 0);
+                    }""")
+                    if not map_ok:
+                        failures.append("[Smoke] Leaflet map container or fenix markers did not render")
+
+                    page.fill("#map-search", "Ayuda T Pymes")
+                    page.wait_for_timeout(80)
+                    map_cards = page.locator("#map-company-list .map-item-card").count()
+                    if map_cards != 1:
+                        failures.append(f"[Smoke] Expected 1 card for Ayuda T Pymes, got {map_cards}")
+                    page.click("#map-company-list .map-item-card")
+                    page.wait_for_timeout(200)
+                    popup_txt = page.text_content(".leaflet-popup-content") or ""
+                    if "El Puerto de Santa María" not in popup_txt:
+                        failures.append("[Smoke] Map popup did not open with El Puerto de Santa María")
+
+                    page.click("#mobile-menu-btn")
                     page.click('.nav-tab[data-tab="founders"]')
                     page.select_option("#calc-stage", "serieA")
                     if "Serie A" not in (page.text_content("#calc-stage-tag") or ""):
@@ -123,12 +148,14 @@ def main():
                     if "EIC Accelerator" not in pub_text:
                         failures.append("[Smoke] Matcher EU DeepTech/IA did not recommend EIC Accelerator")
 
+                    page.click("#mobile-menu-btn")
                     page.click('.nav-tab[data-tab="inversores"]')
                     page.click('[data-inv-type="BAN"]')
                     ban_rows = page.locator("#investors-tbody tr").count()
                     if ban_rows != 3:
                         failures.append(f"[Smoke] Expected 3 BAN rows, got {ban_rows}")
 
+                    page.click("#mobile-menu-btn")
                     page.click('.nav-tab[data-tab="eventos"]')
                     before = page.text_content("#event-budget-summary") or ""
                     page.click("#ev-role-vc")

@@ -20,6 +20,10 @@
     kpiMode: 'europa',
     startupVertical: 'Todas',
     startupSearch: '',
+    mapLayer: 'Todas',
+    mapCCAA: 'Todas',
+    mapSearch: '',
+    selectedMapId: null,
     investorType: 'Todos',
     investorSearch: '',
     accelType: 'Todos',
@@ -68,6 +72,9 @@
     });
 
     setDrawer(false);
+    if (target === 'mapa' && typeof window.__fenixRefreshMap === 'function') {
+      setTimeout(() => window.__fenixRefreshMap(), 80);
+    }
     if (updateHash && window.location.hash !== `#${target}`) {
       history.replaceState(null, '', `#${target}`);
     }
@@ -891,11 +898,18 @@
     URL.revokeObjectURL(url);
   }
 
+  function getTableRows(datasetKey) {
+    if (datasetKey === 'mapCompanies') {
+      return (window.OBSERVATORIO_MAP_DATA && window.OBSERVATORIO_MAP_DATA.companies) || [];
+    }
+    return DATA[datasetKey] || [];
+  }
+
   function renderDriveSchema() {
     const grid = document.getElementById('drive-schema-grid');
     if (grid) {
       grid.innerHTML = DATA.driveSchema.map((s) => {
-        const count = (DATA[s.datasetKey] || []).length;
+        const count = getTableRows(s.datasetKey).length;
         return `
           <div class="subcard stack" style="justify-content:space-between;">
             <div>
@@ -916,7 +930,7 @@
         btn.addEventListener('click', () => {
           const key = btn.dataset.exportKey;
           const name = btn.dataset.exportName;
-          downloadCSV(name, DATA[key]);
+          downloadCSV(name, getTableRows(key));
         });
       });
     }
@@ -957,6 +971,8 @@
     }
     const countEl = document.getElementById('bib-count');
     if (countEl) countEl.textContent = String(SOURCES.bibliography.length);
+    const footerCountEl = document.getElementById('footer-bib-count');
+    if (footerCountEl) footerCountEl.textContent = String(SOURCES.bibliography.length);
 
     const grid = document.getElementById('bib-grid');
     if (!grid) return;
@@ -986,6 +1002,265 @@
   }
 
   // =========================================================================
+  // 9. MAPA CALLEJERO DE ESPAÑA (17 CC. AA. · 3 CAPAS · LEAFLET + CLUSTER)
+  // =========================================================================
+  function initSpainMap() {
+    const MAP_DATA = window.OBSERVATORIO_MAP_DATA;
+    const mapContainer = document.getElementById('spain-leaflet-map');
+    if (!MAP_DATA || !mapContainer) return;
+
+    const companies = MAP_DATA.companies || [];
+    const kpisEl = document.getElementById('map-kpis');
+    const layerBar = document.getElementById('map-layer-filters');
+    const ccaaSelect = document.getElementById('map-ccaa-filter');
+    const searchInput = document.getElementById('map-search');
+    const listEl = document.getElementById('map-company-list');
+    const countEl = document.getElementById('map-visible-count');
+    const resetBtn = document.getElementById('map-reset-btn');
+    const wheelBtn = document.getElementById('map-wheel-toggle');
+    const exportBtn = document.getElementById('map-export-btn');
+
+    document.querySelectorAll('[data-jump-tab="mapa"]').forEach((btn) => {
+      btn.addEventListener('click', () => switchTab('mapa'));
+    });
+
+    const layerDefs = [
+      { id: 'Todas', label: 'Todas las capas' },
+      { id: 'emergente_enisa', label: 'Capa A · Emergentes' },
+      { id: 'scaleup_vc', label: 'Capa B · Scaleups VC' },
+      { id: 'tech_consolidada', label: 'Capa C · Tech Consolidada' },
+      { id: 'exits', label: 'Adquiridas / Filiales' }
+    ];
+
+    if (ccaaSelect) {
+      const ccaas = ['Todas', ...Object.keys(MAP_DATA.countsByCCAA || {}).sort()];
+      ccaaSelect.innerHTML = ccaas.map((c) => `<option value="${esc(c)}">${c === 'Todas' ? 'Todas las CC. AA. (17)' : esc(c)}</option>`).join('');
+      ccaaSelect.addEventListener('change', (e) => {
+        state.mapCCAA = e.target.value;
+        updateMapView(true);
+      });
+    }
+
+    function renderLayerButtons() {
+      if (!layerBar) return;
+      layerBar.innerHTML = layerDefs.map((l) => `
+        <button type="button" class="filter-btn ${state.mapLayer === l.id ? 'active' : ''}" data-map-layer="${esc(l.id)}">${esc(l.label)}</button>
+      `).join('');
+      layerBar.querySelectorAll('[data-map-layer]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.mapLayer = btn.dataset.mapLayer;
+          renderLayerButtons();
+          updateMapView(false);
+        });
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        state.mapSearch = e.target.value;
+        updateMapView(false);
+      });
+    }
+
+    if (exportBtn) {
+      exportBtn.addEventListener('click', () => downloadCSV('06_mapa_espana_geo', companies));
+    }
+
+    let map = null;
+    let clusterGroup = null;
+    const markersById = new Map();
+
+    if (typeof window.L !== 'undefined') {
+      map = window.L.map(mapContainer, {
+        center: [40.25, -3.7],
+        zoom: 6,
+        minZoom: 5,
+        maxZoom: 18,
+        scrollWheelZoom: false,
+        attributionControl: false
+      });
+
+      window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 19
+      }).addTo(map);
+
+      if (typeof window.L.markerClusterGroup === 'function') {
+        clusterGroup = window.L.markerClusterGroup({
+          maxClusterRadius: 42,
+          showCoverageOnHover: false,
+          spiderfyOnMaxZoom: true,
+          iconCreateFunction: (cluster) => window.L.divIcon({
+            html: `<div class="fenix-cluster">${cluster.getChildCount()}</div>`,
+            className: 'fenix-cluster-icon',
+            iconSize: [34, 34]
+          })
+        });
+        map.addLayer(clusterGroup);
+      } else {
+        clusterGroup = window.L.layerGroup().addTo(map);
+      }
+
+      if (wheelBtn) {
+        wheelBtn.addEventListener('click', () => {
+          const enabled = map.scrollWheelZoom.enabled();
+          if (enabled) {
+            map.scrollWheelZoom.disable();
+            wheelBtn.textContent = 'Zoom rueda: OFF';
+            wheelBtn.setAttribute('aria-pressed', 'false');
+          } else {
+            map.scrollWheelZoom.enable();
+            wheelBtn.textContent = 'Zoom rueda: ON';
+            wheelBtn.setAttribute('aria-pressed', 'true');
+          }
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          map.flyTo([40.25, -3.7], 6, { duration: 0.6 });
+        });
+      }
+
+      window.__fenixRefreshMap = () => {
+        if (map) map.invalidateSize();
+      };
+    }
+
+    function pinClassFor(c) {
+      if (c.estado === 'Adquirida / Filial') return 'fenix-pin fenix-pin--exit';
+      if (c.capa === 'emergente_enisa') return 'fenix-pin fenix-pin--enisa';
+      if (c.capa === 'tech_consolidada') return 'fenix-pin fenix-pin--tech';
+      return 'fenix-pin fenix-pin--vc';
+    }
+
+    function layerLabelFor(c) {
+      if (c.capa === 'emergente_enisa') return 'Capa A · Emergente / ENISA';
+      if (c.capa === 'tech_consolidada') return 'Capa C · Tech Consolidada';
+      return 'Capa B · Scaleup / VC';
+    }
+
+    function getFilteredCompanies() {
+      const q = state.mapSearch.trim().toLowerCase();
+      return companies.filter((c) => {
+        const okLayer = state.mapLayer === 'Todas'
+          || (state.mapLayer === 'exits' && c.estado === 'Adquirida / Filial')
+          || c.capa === state.mapLayer;
+        const okCCAA = state.mapCCAA === 'Todas' || c.ccaa === state.mapCCAA;
+        const okQ = !q || [c.nombre, c.municipio, c.provincia, c.ccaa, c.direccion, c.vertical, c.lider]
+          .some((x) => String(x || '').toLowerCase().includes(q));
+        return okLayer && okCCAA && okQ;
+      });
+    }
+
+    function renderMapKPIs(filtered) {
+      if (!kpisEl) return;
+      const ccaas = new Set(filtered.map((c) => c.ccaa)).size;
+      const provs = new Set(filtered.map((c) => c.provincia)).size;
+      const exactCount = filtered.filter((c) => c.precision_geo === 'exacta').length;
+      kpisEl.innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Empresas en mapa</div>
+          <div class="kpi-value">${filtered.length}</div>
+          <div class="kpi-delta">de ${companies.length} totales</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Comunidades Autónomas</div>
+          <div class="kpi-value">${ccaas}/17</div>
+          <div class="kpi-delta">${provs} provincias</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Precisión calle exacta</div>
+          <div class="kpi-value">${exactCount}</div>
+          <div class="kpi-delta">CartoCiudad IGN / OSM</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Cobertura nacional</div>
+          <div class="kpi-value">3 Capas</div>
+          <div class="kpi-delta">ENISA · VC · Bootstrapped</div>
+        </div>
+      `;
+    }
+
+    function updateMapView(fitBounds) {
+      const filtered = getFilteredCompanies();
+      renderMapKPIs(filtered);
+
+      if (countEl) countEl.textContent = `${filtered.length} empresas`;
+
+      if (map && clusterGroup) {
+        clusterGroup.clearLayers();
+        markersById.clear();
+
+        const bounds = [];
+        filtered.forEach((c) => {
+          const icon = window.L.divIcon({
+            className: 'fenix-pin-wrap',
+            html: `<div class="${pinClassFor(c)}" title="${esc(c.nombre)}"></div>`,
+            iconSize: [16, 16],
+            iconAnchor: [8, 8]
+          });
+          const precisionBadge = c.precision_geo === 'exacta' ? 'Calle verificada' : 'Centroide municipio';
+          const popupHtml = `
+            <div class="fenix-popup-title">${esc(c.nombre)}</div>
+            <div class="fenix-popup-meta">${esc(layerLabelFor(c))} · ${esc(c.estado)}</div>
+            <div class="fenix-popup-addr">${esc(c.direccion)} (${esc(c.municipio)}, ${esc(c.provincia)})<br><span style="opacity:0.75;">Geo: ${esc(precisionBadge)} · ${esc(c.geocoder || 'IGN/OSM')}</span></div>
+            <div style="font-size:0.75rem;color:#F2F2F0;margin-bottom:0.4rem;"><strong>Hito:</strong> ${esc(c.hito_valoracion)}</div>
+            <div style="font-size:0.7rem;">${sourceLinkHtml(c.fuente_dato, c.url)}</div>
+          `;
+          const marker = window.L.marker([c.lat, c.lng], { icon }).bindPopup(popupHtml);
+          clusterGroup.addLayer(marker);
+          markersById.set(c.id, marker);
+          bounds.push([c.lat, c.lng]);
+        });
+
+        if (fitBounds && bounds.length > 0) {
+          map.fitBounds(bounds, { padding: [36, 36], maxZoom: 12 });
+        }
+      }
+
+      if (listEl) {
+        listEl.innerHTML = filtered.length ? filtered.map((c) => `
+          <button type="button" class="map-item-card ${state.selectedMapId === c.id ? 'is-selected' : ''}" data-map-id="${esc(c.id)}">
+            <div class="map-item-top">
+              <span class="map-item-name">${esc(c.nombre)}</span>
+              <span class="chip ${c.estado === 'Unicornio' ? 'chip-accent' : ''}">${esc(c.estado)}</span>
+            </div>
+            <div class="map-item-sub">${esc(c.municipio)} (${esc(c.provincia)}) · ${esc(c.vertical)}</div>
+            <div class="map-item-hito">${esc(c.hito_valoracion)}</div>
+          </button>
+        `).join('') : `<div class="mono text-subtle" style="padding:1rem;font-size:0.74rem;">Sin empresas para ese filtro.</div>`;
+
+        listEl.querySelectorAll('[data-map-id]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.mapId;
+            const company = filtered.find((x) => x.id === id);
+            if (!company) return;
+            state.selectedMapId = id;
+            listEl.querySelectorAll('.map-item-card').forEach((el) => el.classList.toggle('is-selected', el.dataset.mapId === id));
+
+            if (map) {
+              const marker = markersById.get(id);
+              const targetZoom = company.precision_geo === 'exacta' ? 16 : 13;
+              map.flyTo([company.lat, company.lng], targetZoom, { duration: 0.55 });
+              if (marker) {
+                if (clusterGroup && typeof clusterGroup.zoomToShowLayer === 'function') {
+                  clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+                } else {
+                  setTimeout(() => marker.openPopup(), 350);
+                }
+              }
+            }
+          });
+        });
+      }
+    }
+
+    renderLayerButtons();
+    updateMapView(false);
+  }
+
+  // =========================================================================
   // INICIALIZACIÓN
   // =========================================================================
   renderActors();
@@ -994,6 +1269,7 @@
   renderVerticals();
   renderStartupFilters();
   renderStartupsTable();
+  initSpainMap();
 
   updateRoundCalculator();
   updateMatcher();

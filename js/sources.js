@@ -359,6 +359,76 @@ window.OBSERVATORIO_SOURCES = {
     "id": 71,
     "title": "About us - EU Innovation Platform",
     "url": "https://euip.sbo.services.ec.europa.eu/public/about-us"
+  },
+  {
+    "id": 72,
+    "title": "ENISA · Buscador de Datos Públicos (Empresas Emergentes Ley 28/2022)",
+    "url": "https://www.enisa.es/es/sobre-enisa/consulta-datos-publicos"
+  },
+  {
+    "id": 73,
+    "title": "datos.gob.es · Dataset Startups certificadas (ENISA)",
+    "url": "https://datos.gob.es/"
+  },
+  {
+    "id": 74,
+    "title": "Plataforma ONE · Ecosistema Nacional de Emprendimiento Innovador",
+    "url": "https://one.gob.es/"
+  },
+  {
+    "id": 75,
+    "title": "El Referente · Directorio y Mapa de Startups en España",
+    "url": "https://elreferente.es/"
+  },
+  {
+    "id": 76,
+    "title": "ACCIÓ · Barcelona & Catalonia Startup Hub",
+    "url": "https://www.catalonia.com/"
+  },
+  {
+    "id": 77,
+    "title": "CartoCiudad (IGN España) · Servicio Oficial de Geocodificación",
+    "url": "https://www.cartociudad.es/"
+  },
+  {
+    "id": 78,
+    "title": "Factorial cierra Serie D de 150 M$ a valoración de 2.500 M$ (jun 2026)",
+    "url": "https://factorial.com/"
+  },
+  {
+    "id": 79,
+    "title": "Perk (antes TravelPerk) · Serie E de 200 M$ a 2.700 M$ (ene 2025)",
+    "url": "https://www.perk.com/"
+  },
+  {
+    "id": 80,
+    "title": "THEKER Robotics · Serie A de 85 M$ (~74 M€) en robótica industrial (jun 2026)",
+    "url": "https://theker.eu/"
+  },
+  {
+    "id": 81,
+    "title": "NeuralTrust · Ronda Seed de 20 M$ en seguridad para agentes IA",
+    "url": "https://neuraltrust.ai/"
+  },
+  {
+    "id": 82,
+    "title": "Sateliot · Primer Centro Europeo de Desarrollo de Satélites 5G",
+    "url": "https://sateliot.space/"
+  },
+  {
+    "id": 83,
+    "title": "Naver completa la adquisición de Wallapop (600 M€ base · 2026)",
+    "url": "https://www.wallapop.com/"
+  },
+  {
+    "id": 84,
+    "title": "Colis Privé (CMA CGM) adquiere Paack Iberia y Paack France (2026)",
+    "url": "https://paack.co/"
+  },
+  {
+    "id": 85,
+    "title": "Top 101 Spain Up Nation · Selección nacional por CC. AA. (ENISA / Foro ADR)",
+    "url": "https://www.enisa.es/"
   }
 ],
 
@@ -409,6 +479,13 @@ window.OBSERVATORIO_SOURCES = {
       { label: "GloriumTech EU Events", url: "https://gloriumtech.com/startap-events-eu/" },
       { label: "FundMyStartup 2026", url: "https://fundmystartup.vc/top-european-startup-events-in-2026-the-comprehensive-guide/" },
       { label: "Barcelona Activa 4YFN", url: "https://emprenedoria.barcelonactiva.cat/es/4yfn26" }
+    ],
+    spainMap: [
+      { label: "ENISA · Datos Públicos Empresas Emergentes", url: "https://www.enisa.es/es/sobre-enisa/consulta-datos-publicos" },
+      { label: "Plataforma ONE · Ecosistema ES", url: "https://one.gob.es/" },
+      { label: "El Referente · Startups España", url: "https://elreferente.es/" },
+      { label: "CartoCiudad (IGN España)", url: "https://www.cartociudad.es/" },
+      { label: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/" }
     ]
   },
 
@@ -448,6 +525,14 @@ window.OBSERVATORIO_SOURCES = {
     if (t.includes("web summit")) return "https://websummit.com/schedule/";
     if (t.includes("dealroom")) return "https://dealroom.co/academy/funding-stages/";
     if (t.includes("yale")) return "https://som.yale.edu/sites/default/files/2026-09/European_Entrepreneurship_Final-1%20%282%29.pdf";
+    if (t.includes("enisa")) return "https://www.enisa.es/es/sobre-enisa/consulta-datos-publicos";
+    if (t.includes("cartociudad")) return "https://www.cartociudad.es/";
+    if (t.includes("referente")) return "https://elreferente.es/";
+    if (t.includes("factorial") || t.includes("general catalyst")) return "https://factorial.com/";
+    if (t.includes("perk")) return "https://www.perk.com/";
+    if (t.includes("theker")) return "https://theker.eu/";
+    if (t.includes("neuraltrust")) return "https://neuraltrust.ai/";
+    if (t.includes("sateliot")) return "https://sateliot.space/";
     return "https://www.investeurope.eu/media/jukbifsc/state-of-european-tech-2026-report.pdf";
   }
 };

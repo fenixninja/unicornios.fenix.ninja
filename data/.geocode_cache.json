@@ -1,0 +1,398 @@
+{
+  "Via Laietana, 33, 08003 Barcelona, España": {
+    "lat": 41.385074,
+    "lng": 2.176988,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Llacuna, 56, 08005 Barcelona, España": {
+    "lat": 41.401131,
+    "lng": 2.199106,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Pallars, 190, 08005 Barcelona, España": {
+    "lat": 41.401029,
+    "lng": 2.197808,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Can Rabia, 3, 08017 Barcelona, España": {
+    "lat": 41.392695,
+    "lng": 2.134464,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Pujades, 112, 08005 Barcelona, España": {
+    "lat": 41.397363,
+    "lng": 2.195237,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Avinguda Meridiana, 89, 08026 Barcelona, España": {
+    "lat": 41.406032,
+    "lng": 2.186479,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Sancho de Ávila, 52, 08018 Barcelona, España": {
+    "lat": 41.402027,
+    "lng": 2.194403,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Barcelona, España": {
+    "lat": 41.38258,
+    "lng": 2.177073,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer d'Àlaba, 111, 08018 Barcelona, España": {
+    "lat": 41.400313,
+    "lng": 2.188775,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Balmes, 12, 08007 Barcelona, España": {
+    "lat": 41.386454,
+    "lng": 2.166683,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer d'Àvila, 27, 08005 Barcelona, España": {
+    "lat": 41.394886,
+    "lng": 2.19791,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Passeig de Joan de Borbó, 101, 08039 Barcelona, España": {
+    "lat": 41.368775,
+    "lng": 2.188085,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Avinguda Diagonal, 579, 08014 Barcelona, España": {
+    "lat": 41.389162,
+    "lng": 2.132557,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer d'Alí Bei, 7, 08010 Barcelona, España": {
+    "lat": 41.391225,
+    "lng": 2.177143,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Tànger, 122, 08018 Barcelona, España": {
+    "lat": 41.403655,
+    "lng": 2.194526,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Avinguda Josep Tarradellas, 20, 08029 Barcelona, España": {
+    "lat": 41.311745,
+    "lng": 2.016583,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Llacuna, 166, 08018 Barcelona, España": {
+    "lat": 41.406591,
+    "lng": 2.191886,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Roger de Flor, 193, 08013 Barcelona, España": {
+    "lat": 41.400568,
+    "lng": 2.17013,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de la Ciutat de Granada, 121, 08018 Barcelona, España": {
+    "lat": 41.401938,
+    "lng": 2.193204,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de Berlín, 38, 08029 Barcelona, España": {
+    "lat": 41.383414,
+    "lng": 2.139677,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Passeig de Gràcia, 12, 08007 Barcelona, España": {
+    "lat": 41.389274,
+    "lng": 2.169086,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de la Marina, 16, 08005 Barcelona, España": {
+    "lat": 41.387755,
+    "lng": 2.197876,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Paseo de la Castellana, 93, 28046 Madrid, España": {
+    "lat": 40.469719,
+    "lng": -3.688421,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle de Pradillo, 42, 28002 Madrid, España": {
+    "lat": 40.449006,
+    "lng": -3.670845,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle de Raimundo Fernández Villaverde, 57, 28003 Madrid, España": {
+    "lat": 40.446675,
+    "lng": -3.696248,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Paseo de la Chopera, 14, 28045 Madrid, España": {
+    "lat": 40.392338,
+    "lng": -3.697404,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle Coloreros, 2, 28013 Madrid, España": {
+    "lat": 40.416491,
+    "lng": -3.70698,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Plaza de las Cortes, 2, 28014 Madrid, España": {
+    "lat": 40.416024,
+    "lng": -3.696213,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Madrid, España": {
+    "lat": 40.416782,
+    "lng": -3.703507,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Avenida de Aragón, 30, 46021 Valencia, España": {
+    "lat": 39.471668,
+    "lng": -0.357125,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle del Pintor Sorolla, 5, 46002 Valencia, España": {
+    "lat": 39.421914,
+    "lng": -0.388464,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Valencia, España": {
+    "lat": 39.469707,
+    "lng": -0.376335,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Elche, Alicante, España": {
+    "lat": 38.265331,
+    "lng": -0.698839,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "El Puerto de Santa María, Cádiz, España": {
+    "lat": 36.600401,
+    "lng": -6.22527,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Sevilla, España": {
+    "lat": 37.38863,
+    "lng": -5.99534,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Calle Molina Lario, 13, 29015 Málaga, España": {
+    "lat": 36.719349,
+    "lng": -4.419797,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Plaza Ramón y Cajal, 4, 14003 Córdoba, España": {
+    "lat": 37.883151,
+    "lng": -4.782356,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Málaga, España": {
+    "lat": 36.764791,
+    "lng": -4.442201,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Paseo de Miramón, 170, 20014 Donostia-San Sebastián, Gipuzkoa, España": {
+    "lat": 43.296144,
+    "lng": -1.98496,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Erandio, Bizkaia, España": {
+    "lat": 43.302824,
+    "lng": -2.975756,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Leioa, Bizkaia, España": {
+    "lat": 43.327105,
+    "lng": -2.984608,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Nigrán, Pontevedra, España": {
+    "lat": 42.142519,
+    "lng": -8.788011,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "A Coruña, España": {
+    "lat": 43.345462,
+    "lng": -8.413852,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Rúa das Salvadas, 41, 15705 Santiago de Compostela, A Coruña, España": {
+    "lat": 42.888064,
+    "lng": -8.547359,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Sagunto, Valencia, España": {
+    "lat": 39.679292,
+    "lng": -0.278645,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Calle Bari, 33, 50197 Zaragoza, España": {
+    "lat": 41.653329,
+    "lng": -0.988047,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Zaragoza, España": {
+    "lat": 41.691585,
+    "lng": -0.910127,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Alhama de Murcia, Murcia, España": {
+    "lat": 37.851515,
+    "lng": -1.425104,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Murcia, España": {
+    "lat": 37.934752,
+    "lng": -1.113103,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Cartagena, Murcia, España": {
+    "lat": 37.615502,
+    "lng": -0.987511,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Palma, Illes Balears, España": {
+    "lat": 39.569582,
+    "lng": 2.650075,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Las Palmas de Gran Canaria, Las Palmas, España": {
+    "lat": 28.128869,
+    "lng": -15.434902,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "San Cristóbal de La Laguna, Santa Cruz de Tenerife, España": {
+    "lat": 28.485771,
+    "lng": -16.315942,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Llanera, Asturias, España": {
+    "lat": 43.454481,
+    "lng": -5.850674,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Gijón, Asturias, España": {
+    "lat": 43.544942,
+    "lng": -5.66275,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Santander, Cantabria, España": {
+    "lat": 43.461893,
+    "lng": -3.810026,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Noáin, Navarra, España": {
+    "lat": 42.731553,
+    "lng": -1.587665,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Pamplona, Navarra, España": {
+    "lat": 42.815686,
+    "lng": -1.652235,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Logroño, La Rioja, España": {
+    "lat": 42.46612,
+    "lng": -2.439668,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Soria, España": {
+    "lat": 41.60125,
+    "lng": -2.721938,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Salamanca, España": {
+    "lat": 40.965157,
+    "lng": -5.664018,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Valladolid, España": {
+    "lat": 41.620002,
+    "lng": -4.725991,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Ciudad Real, España": {
+    "lat": 38.959735,
+    "lng": -3.882874,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Toledo, España": {
+    "lat": 39.855891,
+    "lng": -4.024265,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Badajoz, España": {
+    "lat": 38.878187,
+    "lng": -6.970111,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Plasencia, Cáceres, España": {
+    "lat": 40.029921,
+    "lng": -6.090168,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  }
+}

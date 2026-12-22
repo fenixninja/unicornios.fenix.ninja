@@ -6,9 +6,9 @@
 
 window.OBSERVATORIO_DATA = {
   meta: {
-    version: '2026.12.19',
-    fechaCorte: '2026-12-19',
-    alcance: 'Ecosistema Europeo de Startups · Foco España (Madrid, Barcelona, Valencia)',
+    version: '2026.12.22',
+    fechaCorte: '2026-12-22',
+    alcance: 'Ecosistema Europeo de Startups · Cobertura Nacional España (17 CC. AA.)',
     salvedades: [
       'Datos 2026 de State of European Tech: proyecciones anualizadas con cierre parcial a 30 de septiembre de 2026.',
       'Las cifras varían según proveedor (Dealroom, Atomico, Bankinter, ICEX, Carta, PitchBook) por criterios de inclusión de deuda, secundarias, farmacia y sede fiscal.',
@@ -233,7 +233,7 @@ window.OBSERVATORIO_DATA = {
     { id: 'ST_008', nombre: 'Oura', pais: 'Finlandia', ciudad: 'Oulu', vertical: 'Biotech & Wearables', estado: 'Decacornio', valoracion: '11.000 M$ (1.500 M$ captados)', lider: 'Tom Hale', fuente: 'Failory 2026', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' },
     { id: 'ST_009', nombre: 'Monzo', pais: 'Reino Unido', ciudad: 'Londres', vertical: 'FinTech', estado: 'Unicornio', valoracion: '8.600 M€ (ronda 453 M€ dic 2026)', lider: 'TS Anil', fuente: 'EU-Startups dic 2026', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
     { id: 'ST_010', nombre: 'Proxima Fusion', pais: 'Alemania', ciudad: 'Múnich', vertical: 'Deep Tech', estado: 'Scaleup', valoracion: '642 M$ captados', lider: 'Francesco Sciortino (Council SfE)', fuente: 'Dealroom / Startups for Europe', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
-    { id: 'ST_011', nombre: 'Factorial', pais: 'España', ciudad: 'Barcelona', vertical: 'SaaS B2B', estado: 'Unicornio', valoracion: 'Unicornio ES (>1.000 M$)', lider: 'Jordi Romero (Council SfE)', fuente: 'Startups for Europe', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
+    { id: 'ST_011', nombre: 'Factorial', pais: 'España', ciudad: 'Barcelona', vertical: 'SaaS B2B', estado: 'Unicornio', valoracion: '2.500 M$ (Serie D 150 M$ · jun 2026)', lider: 'Jordi Romero (Council SfE)', fuente: 'Factorial / General Catalyst (jun 2026)', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
     { id: 'ST_012', nombre: 'Zinco', pais: 'España', ciudad: 'España', vertical: 'SaaS B2B', estado: 'Serie A', valoracion: '23,28 M€ Serie A (dic 2026)', lider: 'Pendiente de enriquecimiento', fuente: 'EU-Startups dic 2026', fecha_corte: '2026-12-15', estado_verificacion: 'Parcial' },
     { id: 'ST_013', nombre: 'IQM Quantum Computers', pais: 'Finlandia', ciudad: 'Espoo', vertical: 'Deep Tech', estado: 'Scaleup Spin-off', valoracion: 'Spin-off Aalto University', lider: 'Jan Goetz (Council SfE)', fuente: 'AlbionVC / Startups for Europe', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
     { id: 'ST_014', nombre: 'The Exploration Company', pais: 'Francia / Alemania', ciudad: 'Burdeos / Múnich', vertical: 'Deep Tech', estado: 'Scaleup', valoracion: 'Espacio europeo', lider: 'Hélène Huby (Council SfE)', fuente: 'Startups for Europe', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
@@ -455,7 +455,9 @@ window.OBSERVATORIO_DATA = {
     { nombre: 'Crunchbase / PitchBook', cobertura: 'Global (fuerte EE. UU., buena Europa Growth)', profundidad: 'Rondas históricas, inversores, M&A, IPOs', coste: 'Licencia comercial / API', sesgo: 'Menor granularidad en pre-seed EU y subvenciones' },
     { nombre: 'EUACC', cobertura: 'Paneuropea (29 países)', profundidad: '1.631 startups revisadas, proyectos UE, socios de consorcio', coste: 'Registro gratuito', sesgo: 'Sesgado a empresas que buscan consorcios UE' },
     { nombre: 'EU Innovation Platform', cobertura: 'UE y asociados', profundidad: 'Beneficiarios Horizon Europe (ERC, MSCA, EIC, EIT, Interreg)', coste: 'Acceso público CE', sesgo: 'Solo proyectos financiados por la UE' },
-    { nombre: 'LobbyFacts / Transparency Reg.', cobertura: 'Instituciones UE', profundidad: 'Acreditaciones, presupuestos y reuniones de asociaciones y VCs', coste: 'Datos abiertos gratuitos', sesgo: 'Solo entidades registradas en Bruselas' }
+    { nombre: 'LobbyFacts / Transparency Reg.', cobertura: 'Instituciones UE', profundidad: 'Acreditaciones, presupuestos y reuniones de asociaciones y VCs', coste: 'Datos abiertos gratuitos', sesgo: 'Solo entidades registradas en Bruselas' },
+    { nombre: 'ENISA · Datos Públicos', cobertura: 'Toda España (17 CC. AA.)', profundidad: 'Buscador oficial de empresas emergentes certificadas (Ley 28/2022)', coste: 'Público (sin CSV directo)', sesgo: 'Solo empresas certificadas bajo Ley de Startups' },
+    { nombre: 'BORME / CartoCiudad IGN', cobertura: 'Toda España', profundidad: 'Domicilio social mercantil y geocodificación oficial a nivel portal/calle', coste: 'Datos abiertos gratuitos', sesgo: 'El domicilio social puede diferir de la sede operativa' }
   ],
 
   driveSchema: [
@@ -464,6 +466,7 @@ window.OBSERVATORIO_DATA = {
     { tabla: '03_benchmarks_rondas', pk: 'ID_BENCH', fk: 'ID_ETAPA', datasetKey: 'roundBenchmarks', desc: 'Medianas Europa vs. EE. UU., dilución, option pool y tiempos de graduación.' },
     { tabla: '04_startups_unicornios', pk: 'ID_STARTUP', fk: 'ID_PAIS, ID_ACEL, ID_UNI', datasetKey: 'startups', desc: 'Startups, scaleups y unicornios representativos por vertical y hub.' },
     { tabla: '05_aceleradoras_incubadoras', pk: 'ID_ACEL', fk: 'ID_PAIS, ID_ASOC', datasetKey: 'accelerators', desc: 'Aceleradoras, campus, venture builders y agencias públicas con condiciones.' },
+    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: 'Empresas geolocalizadas en las 17 CC. AA. (3 capas + dirección, lat/lng y precisión).' },
     { tabla: '07_eventos_medios', pk: 'ID_EVENTO', fk: 'ID_PAIS', datasetKey: 'events', desc: 'Calendario 2026–2027 con densidad inversora y costes orientativos.' }
   ]
 };

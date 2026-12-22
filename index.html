@@ -16,10 +16,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261219b" />
+  <link rel="stylesheet" href="css/vendor/leaflet.css?v=1.9.4" />
+  <link rel="stylesheet" href="css/styles.css?v=20261222d" />
 </head>
 <body>
-  <!-- HEADER STICKY COMPACTO (<= 64px) + DRAWER <= 1180px -->
+  <!-- HEADER STICKY COMPACTO (<= 64px) + DRAWER <= 1360px -->
   <header class="site-header">
     <div class="container header-bar">
       <a href="#pulso" class="brand-link" id="brand-home">
@@ -29,11 +30,12 @@
 
       <nav id="obs-nav" class="nav-tabs" role="tablist" aria-label="Navegación principal del observatorio">
         <button class="nav-tab active" data-tab="pulso" role="tab" aria-selected="true">01 // Pulso &amp; Hubs</button>
-        <button class="nav-tab" data-tab="founders" role="tab" aria-selected="false">02 // Founders</button>
-        <button class="nav-tab" data-tab="inversores" role="tab" aria-selected="false">03 // Inversores</button>
-        <button class="nav-tab" data-tab="aceleradoras" role="tab" aria-selected="false">04 // Aceleradoras</button>
-        <button class="nav-tab" data-tab="lobby" role="tab" aria-selected="false">05 // Lobby &amp; EU Inc.</button>
-        <button class="nav-tab" data-tab="eventos" role="tab" aria-selected="false">06 // Eventos &amp; Datos</button>
+        <button class="nav-tab" data-tab="mapa" role="tab" aria-selected="false">02 // Mapa España</button>
+        <button class="nav-tab" data-tab="founders" role="tab" aria-selected="false">03 // Founders</button>
+        <button class="nav-tab" data-tab="inversores" role="tab" aria-selected="false">04 // Inversores</button>
+        <button class="nav-tab" data-tab="aceleradoras" role="tab" aria-selected="false">05 // Aceleradoras</button>
+        <button class="nav-tab" data-tab="lobby" role="tab" aria-selected="false">06 // Lobby &amp; EU Inc.</button>
+        <button class="nav-tab" data-tab="eventos" role="tab" aria-selected="false">07 // Eventos &amp; Datos</button>
       </nav>
 
       <button id="mobile-menu-btn" type="button" class="menu-toggle" aria-label="Abrir secciones" aria-expanded="false">
@@ -54,12 +56,12 @@
           <div style="max-width: 780px;">
             <div class="row-wrap">
               <span class="chip chip-accent">CORTE DIC. 2026</span>
-              <span class="chip">EUROPA + ESPAÑA (MAD · BCN · VLC)</span>
+              <span class="chip">EUROPA + ESPAÑA (17 CC. AA. · MAPA CALLEJERO)</span>
               <span class="chip">BASE RELACIONAL ID_*</span>
             </div>
             <h1 class="hero-title">Observatorio Activo del Ecosistema Startup Europeo</h1>
             <p class="section-desc">
-              Inteligencia cuantitativa, regulatoria y operativa transformada en <strong style="color:var(--text);">herramientas prácticas por actor</strong>. Selecciona tu rol para saltar directamente a tus simuladores, directorios y trackers verificados.
+              Inteligencia cuantitativa, regulatoria y operativa transformada en <strong style="color:var(--text);">herramientas prácticas por actor</strong>. Selecciona tu rol o explora el <button type="button" class="btn-inline-link" data-jump-tab="mapa">Mapa Callejero de España (17 CC. AA.) →</button>
             </p>
           </div>
           <div class="subcard" style="min-width: 240px;">
@@ -131,7 +133,65 @@
     </section>
 
     <!-- =================================================================
-         02 // HERRAMIENTAS PARA FOUNDERS & STARTUPS
+         02 // MAPA CALLEJERO DEL ECOSISTEMA EN ESPAÑA (17 CC. AA. · 3 CAPAS)
+         ================================================================= -->
+    <section id="tab-mapa" class="tab-panel">
+      <div class="card card-hero">
+        <div class="section-head">
+          <div style="max-width: 820px;">
+            <div class="row-wrap">
+              <span class="chip chip-accent">COBERTURA NACIONAL · 17 CC. AA.</span>
+              <span class="chip">LEAFLET + CARTOCIUDAD IGN / OSM</span>
+              <span class="chip">3 CAPAS SIN SESGO VC</span>
+            </div>
+            <h2 class="section-title" style="margin-top:0.5rem;">Mapa Callejero del Ecosistema Tecnológico Español</h2>
+            <p class="section-desc">
+              Explora startups emergentes, scaleups respaldadas por VC (marcando adquisiciones) y tecnológicas consolidadas o <em>bootstrapped</em> en las 17 comunidades autónomas. Pulsa cualquier empresa para hacer zoom a su dirección verificada.
+            </p>
+          </div>
+          <div class="row-wrap">
+            <button id="map-reset-btn" type="button" class="btn">Vista España</button>
+            <button id="map-wheel-toggle" type="button" class="btn" aria-pressed="false">Zoom rueda: OFF</button>
+            <button id="map-export-btn" type="button" class="btn btn-accent">CSV Geo ↓</button>
+          </div>
+        </div>
+
+        <div id="map-kpis" class="grid grid-4 kpi-grid-mobile-2" style="margin-bottom: 1.1rem;"></div>
+
+        <div class="map-controls-bar">
+          <div id="map-layer-filters" class="filter-bar"></div>
+          <div class="map-controls-inputs">
+            <select id="map-ccaa-filter" aria-label="Filtrar por Comunidad Autónoma"></select>
+            <input id="map-search" type="search" placeholder="Buscar empresa, municipio, provincia o calle..." aria-label="Buscar en el mapa de España" />
+          </div>
+        </div>
+
+        <div class="map-legend">
+          <span class="map-legend-item"><span class="legend-shape legend-enisa"></span> Capa A · Emergentes / ENISA</span>
+          <span class="map-legend-item"><span class="legend-shape legend-vc"></span> Capa B · Scaleups &amp; Unicornios VC</span>
+          <span class="map-legend-item"><span class="legend-shape legend-exit"></span> Capa B · Adquirida / Filial</span>
+          <span class="map-legend-item"><span class="legend-shape legend-tech"></span> Capa C · Tech Consolidada / Bootstrapped</span>
+        </div>
+
+        <div class="map-explorer-grid">
+          <div class="fenix-map-wrap">
+            <div id="spain-leaflet-map" class="fenix-map" role="region" aria-label="Mapa interactivo de startups en España"></div>
+          </div>
+          <div class="map-list-panel">
+            <div class="map-list-header">
+              <span class="mono text-subtle" style="font-size:0.68rem;">DIRECTORIO GEOLOCALIZADO</span>
+              <span id="map-visible-count" class="mono text-accent" style="font-size:0.72rem;font-weight:700;">0 empresas</span>
+            </div>
+            <div id="map-company-list" class="map-company-list"></div>
+          </div>
+        </div>
+
+        <div class="source-note" data-sources="spainMap"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         03 // HERRAMIENTAS PARA FOUNDERS & STARTUPS
          ================================================================= -->
     <section id="tab-founders" class="tab-panel">
       <!-- Herramienta 1: Calculadora de Ronda, Dilución y Option Pool Shuffle -->
@@ -627,10 +687,10 @@
   <footer class="site-footer">
     <div class="container row-between">
       <div>
-        OBSERVATORIO STARTUP EUROPEO · <span class="text-accent">FENIX.NINJA</span> · Corte de datos: 2026-12-19
+        OBSERVATORIO STARTUP EUROPEO · <span class="text-accent">FENIX.NINJA</span> · Corte de datos: 2026-12-22
       </div>
       <div class="row-wrap">
-        <a href="#global-sources-drawer" id="footer-sources-link">Fuentes y metodología (71)</a>
+        <a href="#global-sources-drawer" id="footer-sources-link">Fuentes y metodología (<span id="footer-bib-count">85</span>)</a>
         <span>·</span>
         <a href="https://fenix.ninja" target="_blank" rel="noopener noreferrer">fenix.ninja</a>
         <span>·</span>
@@ -639,8 +699,11 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=20261219b"></script>
-  <script src="js/sources.js?v=20261219b"></script>
-  <script src="js/app.js?v=20261219b"></script>
+  <script src="js/vendor/leaflet.js?v=1.9.4"></script>
+  <script src="js/vendor/leaflet.markercluster.js?v=1.5.3"></script>
+  <script src="js/data.js?v=20261222a"></script>
+  <script src="js/map_data.js?v=20261222a"></script>
+  <script src="js/sources.js?v=20261222a"></script>
+  <script src="js/app.js?v=20261222c"></script>
 </body>
 </html>
