@@ -172,6 +172,19 @@ def main():
                     if before == after:
                         failures.append("[Smoke] Event budget toggle Startup->VC did not update")
 
+                    # SEO / AEO / GEO & visual assets check
+                    seo_ok = page.evaluate("""() => {
+                        const ogImg = document.querySelector('meta[property="og:image"]')?.content || '';
+                        const canonical = document.querySelector('link[rel="canonical"]')?.href || '';
+                        const jsonld = document.querySelector('script[type="application/ld+json"]')?.textContent || '';
+                        return Boolean(ogImg.includes('og-cover.png') && canonical.includes('unicornios.fenix.ninja') && jsonld.includes('Dataset'));
+                    }""")
+                    if not seo_ok:
+                        failures.append("[Smoke] Missing og:image, canonical, or JSON-LD Dataset")
+                    for req_file in ["src/og-cover.png", "src/whitenoise.png", "robots.txt", "sitemap.xml", "llms.txt", "CNAME"]:
+                        if not (ROOT / req_file).exists():
+                            failures.append(f"[Smoke] Missing required file: {req_file}")
+
                 if page_errors:
                     failures.append(f"[{name}] JS pageerrors: {' | '.join(page_errors)}")
 
