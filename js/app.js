@@ -813,10 +813,11 @@
     const selected = DATA.events.filter((e) => state.selectedEvents.has(e.id));
     const totalCost = selected.reduce((acc, e) => acc + (state.eventRole === 'vc' ? e.precioVC : e.precioStartup), 0);
     const totalInv = selected.reduce((acc, e) => acc + e.inversores, 0);
+    const roleLabel = state.eventRole === 'vc' ? 'Inversor (VC)' : 'Startup';
     box.innerHTML = `
-      <div class="mono text-subtle" style="font-size:0.66rem;text-transform:uppercase;">Tu Plan (${selected.length} cumbres · ${state.eventRole.toUpperCase()})</div>
+      <div class="mono text-subtle" style="font-size:0.66rem;text-transform:uppercase;">Presupuesto orientativo (${selected.length} cumbres · ${roleLabel})</div>
       <div class="kpi-value" style="font-size:1.25rem;margin:0.2rem 0;">${fmtEUR(totalCost)}</div>
-      <div class="mono text-accent" style="font-size:0.72rem;">Alcance combinado: ~${new Intl.NumberFormat('es-ES').format(totalInv)} inversores</div>
+      <div class="mono text-accent" style="font-size:0.72rem;">Acceso potencial a ~${new Intl.NumberFormat('es-ES').format(totalInv)} inversores</div>
     `;
   }
 
@@ -840,7 +841,7 @@
           <td class="mono">${esc(e.ed2026)}</td>
           <td class="mono text-accent">${esc(e.ed2027)}</td>
           <td class="mono">~${new Intl.NumberFormat('es-ES').format(e.inversores)}</td>
-          <td class="mono">${price === 0 ? 'Gratis / Solicitud' : fmtEUR(price)}</td>
+          <td class="mono">${price === 0 ? 'Sin coste (solicitud)' : fmtEUR(price)}</td>
           <td>${esc(e.enfoque)}<div style="margin-top:0.25rem;font-size:0.65rem;">${sourceLinkHtml(e.fuente)}</div></td>
         </tr>
       `;
