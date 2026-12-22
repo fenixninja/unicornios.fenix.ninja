@@ -27,10 +27,11 @@ USER_AGENT = "ObservatorioStartupFenixNinja/1.0 (https://fenix.ninja)"
 
 
 def in_spain_bbox(lat: float, lng: float) -> bool:
-    """Valida Península + Baleares o Canarias."""
+    """Valida Península + Baleares, Canarias y Ceuta/Melilla."""
     peninsula_baleares = 35.8 <= lat <= 43.9 and -9.5 <= lng <= 4.5
     canarias = 27.5 <= lat <= 29.6 and -18.3 <= lng <= -13.3
-    return peninsula_baleares or canarias
+    ceuta_melilla = 35.1 <= lat <= 36.0 and -5.5 <= lng <= -2.8
+    return peninsula_baleares or canarias or ceuta_melilla
 
 
 def fetch_json(url: str, timeout: int = 10):

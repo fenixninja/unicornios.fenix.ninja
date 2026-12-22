@@ -903,6 +903,9 @@
     if (datasetKey === 'mapCompanies') {
       return (window.OBSERVATORIO_MAP_DATA && window.OBSERVATORIO_MAP_DATA.companies) || [];
     }
+    if (datasetKey === 'ccaaSummary') {
+      return (window.OBSERVATORIO_MAP_DATA && window.OBSERVATORIO_MAP_DATA.ccaaSummary) || [];
+    }
     return DATA[datasetKey] || [];
   }
 
@@ -1011,6 +1014,7 @@
     if (!MAP_DATA || !mapContainer) return;
 
     const companies = MAP_DATA.companies || [];
+    const infra = MAP_DATA.infrastructure || [];
     const kpisEl = document.getElementById('map-kpis');
     const layerBar = document.getElementById('map-layer-filters');
     const ccaaSelect = document.getElementById('map-ccaa-filter');
@@ -1029,17 +1033,18 @@
     });
 
     const layerDefs = [
-      { id: 'Todas', label: 'Todas las capas' },
+      { id: 'Todas', label: 'Todas las startups' },
       { id: 'unicorns', label: 'Unicornios & Megarrondas' },
       { id: 'emergente_enisa', label: 'Capa A · Emergentes' },
       { id: 'scaleup_vc', label: 'Capa B · Scaleups VC' },
       { id: 'tech_consolidada', label: 'Capa C · Tech Consolidada' },
-      { id: 'exits', label: 'Adquiridas / Filiales' }
+      { id: 'exits', label: 'Adquiridas / Filiales' },
+      { id: 'infraestructura', label: `Infraestructura (${infra.length})` }
     ];
 
     if (ccaaSelect) {
       const ccaas = ['Todas', ...Object.keys(MAP_DATA.countsByCCAA || {}).sort()];
-      ccaaSelect.innerHTML = ccaas.map((c) => `<option value="${esc(c)}">${c === 'Todas' ? 'Todas las CC. AA. (17)' : esc(c)}</option>`).join('');
+      ccaaSelect.innerHTML = ccaas.map((c) => `<option value="${esc(c)}">${c === 'Todas' ? 'Toda España (17 CC. AA. + Ceuta/Melilla)' : esc(c)}</option>`).join('');
       ccaaSelect.addEventListener('change', (e) => {
         state.mapCCAA = e.target.value;
         updateMapView(true);
@@ -1292,6 +1297,7 @@
     }
 
     function layerLabelFor(c) {
+      if (c.capa === 'infraestructura') return 'Capa D · Infraestructura (CEEI / APTE / Hub)';
       if (c.capa === 'emergente_enisa') return 'Capa A · Emergente / ENISA';
       if (c.capa === 'tech_consolidada') return 'Capa C · Tech Consolidada';
       return 'Capa B · Scaleup / VC';
@@ -1299,8 +1305,10 @@
 
     function getFilteredCompanies() {
       const q = state.mapSearch.trim().toLowerCase();
-      return companies.filter((c) => {
+      const sourceList = state.mapLayer === 'infraestructura' ? infra : companies;
+      return sourceList.filter((c) => {
         const okLayer = state.mapLayer === 'Todas'
+          || state.mapLayer === 'infraestructura'
           || (state.mapLayer === 'unicorns' && (c.estado === 'Unicornio' || /M\$|M€/.test(c.hito_valoracion || '')))
           || (state.mapLayer === 'exits' && c.estado === 'Adquirida / Filial')
           || c.capa === state.mapLayer;
@@ -1316,16 +1324,17 @@
       const ccaas = new Set(filtered.map((c) => c.ccaa)).size;
       const provs = new Set(filtered.map((c) => c.provincia)).size;
       const exactCount = filtered.filter((c) => c.precision_geo === 'exacta').length;
+      const totalBase = state.mapLayer === 'infraestructura' ? infra.length : companies.length;
       kpisEl.innerHTML = `
         <div class="kpi-card">
-          <div class="kpi-label">Empresas en mapa</div>
+          <div class="kpi-label">${state.mapLayer === 'infraestructura' ? 'Nodos soporte en mapa' : 'Empresas en mapa'}</div>
           <div class="kpi-value">${filtered.length}</div>
-          <div class="kpi-delta">de ${companies.length} totales</div>
+          <div class="kpi-delta">de ${totalBase} totales</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">Comunidades Autónomas</div>
-          <div class="kpi-value">${ccaas}/17</div>
-          <div class="kpi-delta">${provs} provincias</div>
+          <div class="kpi-label">Territorios cubiertos</div>
+          <div class="kpi-value">${ccaas}/19</div>
+          <div class="kpi-delta">17 CC. AA. + Ceuta/Melilla · ${provs} prov.</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">Precisión calle exacta</div>
