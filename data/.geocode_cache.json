@@ -394,5 +394,53 @@
     "lng": -6.090168,
     "precision_geo": "municipio",
     "provider": "OSM Nominatim"
+  },
+  "Calle Marqués de Valdeiglesias, 6, 28004 Madrid, España": {
+    "lat": 40.419611,
+    "lng": -3.697071,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle de Lagasca, 88, 28001 Madrid, España": {
+    "lat": 40.429915,
+    "lng": -3.684685,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle de San Bernardo, 17, 28015 Madrid, España": {
+    "lat": 40.422275,
+    "lng": -3.707831,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle de María de Molina, 39, 28006 Madrid, España": {
+    "lat": 40.437854,
+    "lng": -3.67976,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle Fuente del Rey, 31, 28023 Madrid, España": {
+    "lat": 40.457132,
+    "lng": -3.778013,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle Vía de los Poblados, 1, 28033 Madrid, España": {
+    "lat": 40.475795,
+    "lng": -3.636007,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Calle de Piamonte, 23, 28004 Madrid, España": {
+    "lat": 40.423106,
+    "lng": -3.694595,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Paseo de la Castellana, 43, 28046 Madrid, España": {
+    "lat": 40.435481,
+    "lng": -3.689633,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }
