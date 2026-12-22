@@ -1018,8 +1018,11 @@
     const listEl = document.getElementById('map-company-list');
     const countEl = document.getElementById('map-visible-count');
     const resetBtn = document.getElementById('map-reset-btn');
+    const fullscreenBtn = document.getElementById('map-fullscreen-btn');
     const wheelBtn = document.getElementById('map-wheel-toggle');
     const exportBtn = document.getElementById('map-export-btn');
+    const mapWrap = document.getElementById('fenix-map-wrap');
+    const zoomHint = document.getElementById('map-zoom-hint');
 
     document.querySelectorAll('[data-jump-tab="mapa"]').forEach((btn) => {
       btn.addEventListener('click', () => switchTab('mapa'));
@@ -1027,6 +1030,7 @@
 
     const layerDefs = [
       { id: 'Todas', label: 'Todas las capas' },
+      { id: 'unicorns', label: 'Unicornios & Megarrondas' },
       { id: 'emergente_enisa', label: 'Capa A · Emergentes' },
       { id: 'scaleup_vc', label: 'Capa B · Scaleups VC' },
       { id: 'tech_consolidada', label: 'Capa C · Tech Consolidada' },
@@ -1069,7 +1073,26 @@
 
     let map = null;
     let clusterGroup = null;
+    let mapWheelAlways = false;
+    let mapActive = false;
+    let hintTimer = null;
     const markersById = new Map();
+
+    function showZoomHint() {
+      if (!zoomHint) return;
+      zoomHint.classList.add('is-visible');
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(() => zoomHint.classList.remove('is-visible'), 1600);
+    }
+
+    function setMapActive(active) {
+      mapActive = active;
+      if (mapWrap) mapWrap.classList.toggle('is-map-active', active);
+      if (map) {
+        if (active || mapWheelAlways) map.scrollWheelZoom.enable();
+        else map.scrollWheelZoom.disable();
+      }
+    }
 
     if (typeof window.L !== 'undefined') {
       map = window.L.map(mapContainer, {
@@ -1078,6 +1101,7 @@
         minZoom: 5,
         maxZoom: 18,
         scrollWheelZoom: false,
+        wheelPxPerZoomLevel: 90,
         attributionControl: false
       });
 
@@ -1088,34 +1112,91 @@
 
       if (typeof window.L.markerClusterGroup === 'function') {
         clusterGroup = window.L.markerClusterGroup({
-          maxClusterRadius: 42,
+          maxClusterRadius: 44,
           showCoverageOnHover: false,
           spiderfyOnMaxZoom: true,
-          iconCreateFunction: (cluster) => window.L.divIcon({
-            html: `<div class="fenix-cluster">${cluster.getChildCount()}</div>`,
-            className: 'fenix-cluster-icon',
-            iconSize: [34, 34]
-          })
+          iconCreateFunction: (cluster) => {
+            const children = cluster.getAllChildMarkers();
+            const total = children.length;
+            const vcCount = children.filter((m) => m.options && m.options.capa === 'scaleup_vc').length;
+            const pct = total ? Math.round((vcCount / total) * 100) : 0;
+            return window.L.divIcon({
+              html: `<div class="fenix-cluster-ring" style="background: conic-gradient(#F25C1F 0% ${pct}%, rgba(242,242,240,0.38) ${pct}% 100%);"><div class="fenix-cluster-core">${total}</div></div>`,
+              className: 'fenix-cluster-icon',
+              iconSize: [40, 40]
+            });
+          }
         });
         map.addLayer(clusterGroup);
       } else {
         clusterGroup = window.L.layerGroup().addTo(map);
       }
 
+      map.on('click', () => setMapActive(true));
+      if (mapWrap) {
+        mapWrap.addEventListener('pointerdown', () => setMapActive(true));
+        mapWrap.addEventListener('wheel', (e) => {
+          if (e.ctrlKey || e.metaKey) {
+            e.preventDefault();
+            if (e.deltaY < 0) map.zoomIn();
+            else map.zoomOut();
+            return;
+          }
+          if (!mapActive && !mapWheelAlways) {
+            showZoomHint();
+          }
+        }, { passive: false });
+      }
+
+      document.addEventListener('click', (e) => {
+        if (mapWrap && !mapWrap.contains(e.target) && !mapWrap.classList.contains('is-fullscreen')) {
+          setMapActive(false);
+        }
+      });
+
       if (wheelBtn) {
         wheelBtn.addEventListener('click', () => {
-          const enabled = map.scrollWheelZoom.enabled();
-          if (enabled) {
-            map.scrollWheelZoom.disable();
-            wheelBtn.textContent = 'Zoom rueda: OFF';
-            wheelBtn.setAttribute('aria-pressed', 'false');
-          } else {
+          mapWheelAlways = !mapWheelAlways;
+          if (mapWheelAlways) {
             map.scrollWheelZoom.enable();
-            wheelBtn.textContent = 'Zoom rueda: ON';
+            wheelBtn.textContent = 'Zoom rueda: SIEMPRE';
             wheelBtn.setAttribute('aria-pressed', 'true');
+          } else {
+            if (!mapActive) map.scrollWheelZoom.disable();
+            wheelBtn.textContent = 'Zoom rueda: AUTO';
+            wheelBtn.setAttribute('aria-pressed', 'false');
           }
         });
       }
+
+      const fullscreenCloseBtn = document.getElementById('map-fullscreen-close');
+      if (fullscreenBtn && mapWrap) {
+        const toggleFullscreen = (forceState) => {
+          const next = typeof forceState === 'boolean' ? forceState : !mapWrap.classList.contains('is-fullscreen');
+          mapWrap.classList.toggle('is-fullscreen', next);
+          fullscreenBtn.textContent = next ? 'Salir pantalla completa' : 'Pantalla completa';
+          fullscreenBtn.setAttribute('aria-pressed', String(next));
+          if (next) setMapActive(true);
+          setTimeout(() => map.invalidateSize(), 120);
+        };
+        fullscreenBtn.addEventListener('click', () => toggleFullscreen());
+        if (fullscreenCloseBtn) {
+          fullscreenCloseBtn.addEventListener('click', () => toggleFullscreen(false));
+        }
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && mapWrap.classList.contains('is-fullscreen')) {
+            toggleFullscreen(false);
+          }
+        });
+      }
+
+      document.querySelectorAll('[data-map-zoom]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const z = Number(btn.dataset.mapZoom) || 6;
+          map.setZoom(z);
+          setMapActive(true);
+        });
+      });
 
       if (resetBtn) {
         resetBtn.addEventListener('click', () => {
@@ -1128,11 +1209,86 @@
       };
     }
 
-    function pinClassFor(c) {
-      if (c.estado === 'Adquirida / Filial') return 'fenix-pin fenix-pin--exit';
-      if (c.capa === 'emergente_enisa') return 'fenix-pin fenix-pin--enisa';
-      if (c.capa === 'tech_consolidada') return 'fenix-pin fenix-pin--tech';
-      return 'fenix-pin fenix-pin--vc';
+    function domainFromUrl(url) {
+      try {
+        return new URL(url).hostname.replace(/^www\./, '');
+      } catch {
+        return '';
+      }
+    }
+
+    function verticalSvgFor(vertical) {
+      const v = String(vertical || '').toLowerCase();
+      if (v.includes('space') || v.includes('aeroespacial')) {
+        return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/></svg>';
+      }
+      if (v.includes('biotech') || v.includes('salud') || v.includes('medtech') || v.includes('food')) {
+        return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M4 12h16"/></svg>';
+      }
+      if (v.includes('ciber') || v.includes('defensa')) {
+        return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 5-3.5 8.5-7 9.5C8.5 20.5 5 17 5 12V6l7-3z"/></svg>';
+      }
+      if (v.includes('robótica') || v.includes('cuántica') || v.includes('iot') || v.includes('deep')) {
+        return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>';
+      }
+      if (v.includes('ia') || v.includes('datos') || v.includes('adtech')) {
+        return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6"/></svg>';
+      }
+      return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-6 4 4 6-8"/><path d="M15 7h5v5"/></svg>';
+    }
+
+    function statusBadgeFor(c) {
+      if (c.estado === 'Unicornio') {
+        return {
+          cls: 'fenix-status-badge',
+          html: '<img src="src/logo_unicorn-bg.png" alt="Unicornio" />'
+        };
+      }
+      if (c.estado === 'Adquirida / Filial') {
+        return {
+          cls: 'fenix-status-badge',
+          html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M10 7h7v7"/></svg>'
+        };
+      }
+      if (c.capa === 'tech_consolidada') {
+        return {
+          cls: 'fenix-status-badge fenix-status-badge--tech',
+          html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3l7 3v5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/></svg>'
+        };
+      }
+      if (c.capa === 'emergente_enisa') {
+        return {
+          cls: 'fenix-status-badge fenix-status-badge--enisa',
+          html: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg>'
+        };
+      }
+      return {
+        cls: 'fenix-status-badge',
+        html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>'
+      };
+    }
+
+    function pinVariantClassFor(c) {
+      if (c.estado === 'Unicornio') return 'fenix-logo-pin fenix-logo-pin--unicorn';
+      if (c.estado === 'Adquirida / Filial') return 'fenix-logo-pin fenix-logo-pin--exit';
+      if (c.capa === 'emergente_enisa') return 'fenix-logo-pin fenix-logo-pin--enisa';
+      if (c.capa === 'tech_consolidada') return 'fenix-logo-pin fenix-logo-pin--tech';
+      return 'fenix-logo-pin fenix-logo-pin--vc';
+    }
+
+    function markerHtmlFor(c) {
+      const domain = domainFromUrl(c.url);
+      const fallbackSvg = verticalSvgFor(c.vertical);
+      const badge = statusBadgeFor(c);
+      const logoHtml = domain
+        ? `<img class="fenix-pin-img" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" /><span class="fenix-pin-fallback" style="display:none;">${fallbackSvg}</span>`
+        : `<span class="fenix-pin-fallback">${fallbackSvg}</span>`;
+      return `
+        <div class="${pinVariantClassFor(c)}" title="${esc(c.nombre)}">
+          ${logoHtml}
+          <span class="${badge.cls}">${badge.html}</span>
+        </div>
+      `;
     }
 
     function layerLabelFor(c) {
@@ -1145,6 +1301,7 @@
       const q = state.mapSearch.trim().toLowerCase();
       return companies.filter((c) => {
         const okLayer = state.mapLayer === 'Todas'
+          || (state.mapLayer === 'unicorns' && (c.estado === 'Unicornio' || /M\$|M€/.test(c.hito_valoracion || '')))
           || (state.mapLayer === 'exits' && c.estado === 'Adquirida / Filial')
           || c.capa === state.mapLayer;
         const okCCAA = state.mapCCAA === 'Todas' || c.ccaa === state.mapCCAA;
@@ -1197,9 +1354,9 @@
         filtered.forEach((c) => {
           const icon = window.L.divIcon({
             className: 'fenix-pin-wrap',
-            html: `<div class="${pinClassFor(c)}" title="${esc(c.nombre)}"></div>`,
-            iconSize: [16, 16],
-            iconAnchor: [8, 8]
+            html: markerHtmlFor(c),
+            iconSize: [34, 34],
+            iconAnchor: [17, 17]
           });
           const precisionBadge = c.precision_geo === 'exacta' ? 'Calle verificada' : 'Centroide municipio';
           const popupHtml = `
@@ -1209,7 +1366,9 @@
             <div style="font-size:0.75rem;color:#F2F2F0;margin-bottom:0.4rem;"><strong>Hito:</strong> ${esc(c.hito_valoracion)}</div>
             <div style="font-size:0.7rem;">${sourceLinkHtml(c.fuente_dato, c.url)}</div>
           `;
-          const marker = window.L.marker([c.lat, c.lng], { icon }).bindPopup(popupHtml);
+          const marker = window.L.marker([c.lat, c.lng], { icon, capa: c.capa })
+            .bindPopup(popupHtml)
+            .bindTooltip(c.nombre, { className: 'fenix-tooltip', direction: 'top', offset: [0, -18] });
           clusterGroup.addLayer(marker);
           markersById.set(c.id, marker);
           bounds.push([c.lat, c.lng]);

@@ -120,11 +120,20 @@ def main():
                     page.wait_for_timeout(120)
                     map_ok = page.evaluate("""() => {
                         const container = document.querySelector('#spain-leaflet-map.leaflet-container');
-                        const pins = document.querySelectorAll('#spain-leaflet-map .fenix-pin, #spain-leaflet-map .fenix-cluster');
+                        const pins = document.querySelectorAll('#spain-leaflet-map .fenix-logo-pin, #spain-leaflet-map .fenix-cluster-ring');
                         return !!(container && pins.length > 0);
                     }""")
                     if not map_ok:
-                        failures.append("[Smoke] Leaflet map container or fenix markers did not render")
+                        failures.append("[Smoke] Leaflet map container or fenix logo/cluster markers did not render")
+
+                    page.click('[data-map-zoom="9"]')
+                    page.wait_for_timeout(120)
+                    page.click("#map-fullscreen-btn")
+                    page.wait_for_timeout(120)
+                    if not page.locator("#fenix-map-wrap.is-fullscreen").count():
+                        failures.append("[Smoke] Map fullscreen toggle did not activate")
+                    page.click("#map-fullscreen-close")
+                    page.wait_for_timeout(120)
 
                     page.fill("#map-search", "Ayuda T Pymes")
                     page.wait_for_timeout(80)

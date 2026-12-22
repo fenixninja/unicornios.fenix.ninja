@@ -17,7 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/vendor/leaflet.css?v=1.9.4" />
-  <link rel="stylesheet" href="css/styles.css?v=20261222d" />
+  <link rel="stylesheet" href="css/styles.css?v=20261222h" />
 </head>
 <body>
   <!-- HEADER STICKY COMPACTO (<= 64px) + DRAWER <= 1360px -->
@@ -151,7 +151,8 @@
           </div>
           <div class="row-wrap">
             <button id="map-reset-btn" type="button" class="btn">Vista España</button>
-            <button id="map-wheel-toggle" type="button" class="btn" aria-pressed="false">Zoom rueda: OFF</button>
+            <button id="map-fullscreen-btn" type="button" class="btn" aria-pressed="false">Pantalla completa</button>
+            <button id="map-wheel-toggle" type="button" class="btn" aria-pressed="false">Zoom rueda: AUTO</button>
             <button id="map-export-btn" type="button" class="btn btn-accent">CSV Geo ↓</button>
           </div>
         </div>
@@ -167,15 +168,25 @@
         </div>
 
         <div class="map-legend">
-          <span class="map-legend-item"><span class="legend-shape legend-enisa"></span> Capa A · Emergentes / ENISA</span>
-          <span class="map-legend-item"><span class="legend-shape legend-vc"></span> Capa B · Scaleups &amp; Unicornios VC</span>
-          <span class="map-legend-item"><span class="legend-shape legend-exit"></span> Capa B · Adquirida / Filial</span>
-          <span class="map-legend-item"><span class="legend-shape legend-tech"></span> Capa C · Tech Consolidada / Bootstrapped</span>
+          <span class="map-legend-item"><span class="legend-badge legend-badge--unicorn"><img src="src/logo_unicorn-bg.png" alt="" /></span> Unicornio (&gt;1.000 M$)</span>
+          <span class="map-legend-item"><span class="legend-badge legend-badge--rocket"></span> Megarronda / Soon-icorn</span>
+          <span class="map-legend-item"><span class="legend-badge legend-badge--tech"></span> Tech Consolidada / Bootstrapped</span>
+          <span class="map-legend-item"><span class="legend-badge legend-badge--exit"></span> Adquirida / Filial</span>
+          <span class="map-legend-item"><span class="legend-badge legend-badge--enisa"></span> Emergente / ENISA</span>
+          <span class="map-legend-zoom">
+            <span class="mono text-subtle" style="font-size:0.64rem;">ESCALA:</span>
+            <button type="button" class="scale-btn" data-map-zoom="6">España</button>
+            <button type="button" class="scale-btn" data-map-zoom="9">Región</button>
+            <button type="button" class="scale-btn" data-map-zoom="12">Ciudad</button>
+            <button type="button" class="scale-btn" data-map-zoom="15">Calle</button>
+          </span>
         </div>
 
         <div class="map-explorer-grid">
-          <div class="fenix-map-wrap">
+          <div class="fenix-map-wrap" id="fenix-map-wrap">
+            <button id="map-fullscreen-close" type="button" class="btn map-fullscreen-close" aria-label="Salir de pantalla completa">Salir ✕ (Esc)</button>
             <div id="spain-leaflet-map" class="fenix-map" role="region" aria-label="Mapa interactivo de startups en España"></div>
+            <div id="map-zoom-hint" class="map-zoom-hint" aria-live="polite">Haz clic en el mapa o usa Ctrl + rueda para hacer zoom</div>
           </div>
           <div class="map-list-panel">
             <div class="map-list-header">
@@ -704,6 +715,6 @@
   <script src="js/data.js?v=20261222f"></script>
   <script src="js/map_data.js?v=20261222f"></script>
   <script src="js/sources.js?v=20261222a"></script>
-  <script src="js/app.js?v=20261222e"></script>
+  <script src="js/app.js?v=20261222h"></script>
 </body>
 </html>
