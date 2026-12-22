@@ -429,6 +429,56 @@ window.OBSERVATORIO_SOURCES = {
     "id": 85,
     "title": "Top 101 Spain Up Nation · Selección nacional por CC. AA. (ENISA / Foro ADR)",
     "url": "https://www.enisa.es/"
+  },
+  {
+    "id": 86,
+    "title": "El Referente & Scoutyn · Informe Nacional de Empresas Tech 2026 (10.294 empresas)",
+    "url": "https://elreferente.es/ecosistema/el-ecosistema-tech-espanol-supera-las-10-000-empresas-y-alcanza-los-19-442-millones-de-impacto-economico-en-2025/"
+  },
+  {
+    "id": 87,
+    "title": "Fundación Innovación Bankinter · Observatorio de Startups Q3 2026 (3.827 M€)",
+    "url": "https://www.fundacionbankinter.org/informe-observatorio/q3-2026-startups/"
+  },
+  {
+    "id": 88,
+    "title": "Forbes España · HappyRobot, Multiverse Computing y Xoople: nuevos unicornios 2026",
+    "url": "https://forbes.es/empresas/1066674/nuevos-unicornios-espanoles-happyrobot-multiverse-xoople/"
+  },
+  {
+    "id": 89,
+    "title": "CDTI Innovación · Innvierte acumula 4.768,3 M€ y compromete 736 M€ en 2026",
+    "url": "https://www.cdti.es/noticias/innvierte-cdti-innovacion-julio-agosto-11-millones-euros-9-coinversiones-capital-riesgo"
+  },
+  {
+    "id": 90,
+    "title": "SpainCap · Anuario 2026 (4.183 M€ fundraising · 51.004 M€ cartera PE/VC)",
+    "url": "https://www.spaincap.org/storage/anuario-spaincap-2026.pdf"
+  },
+  {
+    "id": 91,
+    "title": "APTE · Récord de facturación y 189.969 empleos en parques tecnológicos (Top 100 2026)",
+    "url": "https://www.apte.org/empresas-parques-cientificos-tecnologicos-espanoles-baten-record-facturacion-2025/"
+  },
+  {
+    "id": 92,
+    "title": "ANCES · La red de 33 CEEI consolida un 80% de supervivencia empresarial",
+    "url": "https://ances.com/la-red-ances-consolida-su-impacto-acumulado-mas-de-26-200-emprendedores-atendidos-y-un-80-de-supervivencia-empresarial/"
+  },
+  {
+    "id": 93,
+    "title": "Funcas · Ranking de Viveros de Empresas 2026",
+    "url": "https://www.funcas.es/wp-content/uploads/2026/06/Ranking-de-Viveros-2026.pdf"
+  },
+  {
+    "id": 94,
+    "title": "Emprendedores · Las 50 startups españolas más innovadoras",
+    "url": "https://emprendedores.es/casos-de-exito/lista-emprendedores/50-startups-mas-innovadoras-de-2025/"
+  },
+  {
+    "id": 95,
+    "title": "Moloon / Plataforma ONE · Calendario completo de eventos startup España 2026–2027",
+    "url": "https://www.moloon.es/blog/eventos-startups-espana/"
   }
 ],
 
@@ -533,6 +583,15 @@ window.OBSERVATORIO_SOURCES = {
     if (t.includes("theker")) return "https://theker.eu/";
     if (t.includes("neuraltrust")) return "https://neuraltrust.ai/";
     if (t.includes("sateliot")) return "https://sateliot.space/";
+    if (t.includes("forbes")) return "https://forbes.es/empresas/1066674/nuevos-unicornios-espanoles-happyrobot-multiverse-xoople/";
+    if (t.includes("cdti") || t.includes("innvierte")) return "https://www.cdti.es/noticias/innvierte-cdti-innovacion-julio-agosto-11-millones-euros-9-coinversiones-capital-riesgo";
+    if (t.includes("spaincap")) return "https://www.spaincap.org/storage/anuario-spaincap-2026.pdf";
+    if (t.includes("apte")) return "https://www.apte.org/empresas-parques-cientificos-tecnologicos-espanoles-baten-record-facturacion-2025/";
+    if (t.includes("ances")) return "https://ances.com/la-red-ances-consolida-su-impacto-acumulado-mas-de-26-200-emprendedores-atendidos-y-un-80-de-supervivencia-empresarial/";
+    if (t.includes("funcas")) return "https://www.funcas.es/wp-content/uploads/2026/06/Ranking-de-Viveros-2026.pdf";
+    if (t.includes("moloon")) return "https://www.moloon.es/blog/eventos-startups-espana/";
+    if (t.includes("plataforma one")) return "https://one.gob.es/es/eventos";
+    if (t.includes("emprendedores")) return "https://emprendedores.es/casos-de-exito/lista-emprendedores/50-startups-mas-innovadoras-de-2025/";
     return "https://www.investeurope.eu/media/jukbifsc/state-of-european-tech-2026-report.pdf";
   }
 };

@@ -442,5 +442,53 @@
     "lng": -3.689633,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Carrer de Maracaibo, 08030 Barcelona, España": {
+    "lat": 41.442142,
+    "lng": 2.204902,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Avenida de Europa, Alcobendas, Madrid, España": {
+    "lat": 40.514107,
+    "lng": -3.65809,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Castelldefels, Barcelona, España": {
+    "lat": 41.286102,
+    "lng": 1.982417,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Paterna, Valencia, España": {
+    "lat": 39.525942,
+    "lng": -0.473302,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Vigo, Pontevedra, España": {
+    "lat": 42.198639,
+    "lng": -8.727956,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Tudela, Navarra, España": {
+    "lat": 42.078314,
+    "lng": -1.638662,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Bilbao, Bizkaia, España": {
+    "lat": 43.263002,
+    "lng": -2.935004,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
+  },
+  "Córdoba, España": {
+    "lat": 37.884581,
+    "lng": -4.776014,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
   }
 }

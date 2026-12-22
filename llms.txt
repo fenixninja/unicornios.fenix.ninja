@@ -1,16 +1,16 @@
 # unicornios.fenix.ninja — Observatorio y Mapa Startup Europeo
 
-> Observatorio activo, mapa callejero geolocalizado de España (17 CC. AA., 87 empresas en 3 capas) y suite de herramientas interactivas para founders, inversores, aceleradoras y asociaciones europeas (corte diciembre 2026).
+> Observatorio activo, mapa callejero geolocalizado de España (17 CC. AA., 120 empresas en 3 capas) y suite de herramientas interactivas para founders, inversores, aceleradoras y asociaciones europeas (corte diciembre 2026).
 
 - URL principal: https://unicornios.fenix.ninja/
 - Repositorio: https://github.com/fenixninja/unicornios.fenix.ninja
 - Creador: Fénix Ríos Benítez (https://fenix.ninja/)
 
 ## Módulos principales
-1. **Pulso & Hubs**: KPIs macro Europa vs. España (125.000 M€ ecosistema España, 3.108 M€ VC 2025, 15 unicornios) y directorio de verticales.
+1. **Pulso & Hubs**: KPIs macro Europa vs. España (125.000 M€ ecosistema España, 10.294 empresas tech activas, 3.827 M€ VC en 9M 2026, 15–17 unicornios).
 2. **Mapa España (17 CC. AA.)**: Mapa callejero Leaflet + MarkerCluster geocodificado con CartoCiudad (IGN) y OSM Nominatim en 3 capas (Emergentes ENISA, Scaleups VC + exits y Tech Consolidada / Bootstrapped).
 3. **Founders**: Calculadora de ronda, dilución y option pool shuffle, Matcher público+privado (ENISA, CDTI, EIC, VCs) y Simulador Fiscal Ley de Startups (IS 15%, stock options 50.000 €).
 4. **Inversores**: Directorio en 8 categorías, calculadora de deducción IRPF 50% + apalancamiento EIC (≥3,5×) y brechas EU vs. EE. UU.
 5. **Aceleradoras**: Comparador de cheque, equity y post-money implícita + European Spinouts Report 2026.
 6. **Lobby & EU Inc.**: Monitor legislativo EU Inc. Tracker (2026/0074(COD)) y coaliciones (Startups for Europe ASBL, ESNA, ESN).
-7. **Eventos & Datos**: Calculadora orientativa de asistencia a 17 cumbres 2026–2027 y exportador CSV UTF-8 de las 7 tablas maestras (incluyendo `06_mapa_espana_geo.csv`).
+7. **Eventos & Datos**: Calculadora orientativa de asistencia a 28 cumbres 2026–2027 y exportador CSV UTF-8 de las 7 tablas maestras (incluyendo `06_mapa_espana_geo.csv`).

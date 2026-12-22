@@ -104,55 +104,55 @@ window.OBSERVATORIO_DATA = {
       {
         label: 'Valor del Ecosistema España',
         value: '125.000 M€',
-        delta: '8º de Europa (×2,3 en 5 años)',
-        detail: '450 startups (>3 M€ ingresos) generan 12.000 M€ en el PIB nominal.',
-        fuente: 'ICEX · Spain Global Startup Hub 2026'
+        delta: '10.294 empresas tech activas',
+        detail: '4.856 startups, 672 scaleups y 4.605 pymes tech · 137.042 empleos y 19.442 M€ impacto.',
+        fuente: 'ICEX / El Referente & Scoutyn 2026'
       },
       {
-        label: 'Inversión VC España (2025 / 1S 2026)',
-        value: '3.108 M€',
-        delta: '1S 2026: 2.059 M€ (193 rondas)',
-        detail: '2025: 376 rondas (ICEX). Proyección Atomico 2026: 2.500 M$ (+26% YoY).',
-        fuente: 'ICEX 2026 / Bankinter 1S 2026 / Atomico'
+        label: 'Inversión VC España (9M 2026)',
+        value: '3.827 M€',
+        delta: '+49% YoY · 16 megarrondas (67%)',
+        detail: '274 rondas en 9M 2026 (2025 rev.: 3.132 M€ en 376 ops). Atomico prev. 2026: 2.500 M$.',
+        fuente: 'Bankinter Q3 2026 / ICEX / Atomico'
       },
       {
         label: 'Unicornios Españoles (2026)',
-        value: '15',
-        delta: '+3 nuevos en 2026',
-        detail: 'España ocupa el 4º puesto europeo en creación de nuevos fundadores en 2026.',
-        fuente: 'Cinco Días / El Español (nov. 2026)'
+        value: '15–17',
+        delta: '+Multiverse, Xoople, HappyRobot',
+        detail: '4º puesto europeo en nuevos fundadores; 17% de fundadoras (brecha de género).',
+        fuente: 'Forbes / Atomico / El Referente 2026'
       },
       {
-        label: 'Hubs Globales: Madrid & Barcelona',
-        value: '>1.000 €/hab',
-        delta: 'Único país con 2 hubs top junto a DE',
-        detail: 'Inversión VC acumulada desde 2020 por habitante en ambas metrópolis.',
-        fuente: 'ICEX / Spanish Tech Ecosystem Report'
+        label: 'Eje Cataluña & Madrid',
+        value: '2.632 vs 2.607',
+        delta: '~77% del capital nacional',
+        detail: 'Madrid capital: 1.801 tech / 833 startups / 140 scaleups; BCN 1.175 M€ (9M 2026).',
+        fuente: 'El Referente 2026 / Bankinter Q3'
       },
       {
-        label: 'Tercer Polo: Valencia',
-        value: '229 M€',
-        delta: '1.689+ startups activas (2025)',
-        detail: 'Especialización creciente en Deep Tech, Climate Tech y Salud Digital.',
-        fuente: 'Dealroom / ICEX 2026'
+        label: 'Capital Público & Infraestructura',
+        value: '1.285,9 M€',
+        delta: 'CDTI Innvierte 736 M€ + SETT + ENISA',
+        detail: '170–215 aceleradoras, 33 CEEI (80% supervivencia) y red APTE (189.969 empleos).',
+        fuente: 'CDTI / IDR / ANCES / APTE 2026'
       },
       {
-        label: 'Líderes Sectoriales España (2025)',
-        value: '516 M€ IA',
-        delta: '345 M€ Biotech · 44% megarrondas',
-        detail: '15 megarrondas (>50 M€) concentraron 1.354 M€ del total anual.',
-        fuente: 'ICEX · Spain Global Startup Hub 2026'
+        label: 'Spin-offs & Verticales España',
+        value: '588 spin-offs',
+        delta: 'SaaS 1.387 · eHealth 1.000 · IA 959',
+        detail: 'IA crece +210% YoY; Biotecnología (345 M€) y Space & Nav (151 M€) al alza.',
+        fuente: 'El Referente 2026 / ICEX'
       }
     ]
   },
 
   hubsComparison: [
     { name: 'Europa (Total VC 2026 est.)', value: 73620, unit: 'M€', tag: '+62% YoY', note: 'Proyección 81.000 M$ (~73.620 M€)' },
-    { name: 'España (VC anual 2025)', value: 3108, unit: 'M€', tag: '376 rondas', note: '1S 2026 ya alcanza 2.059 M€' },
+    { name: 'España (VC 9M 2026)', value: 3827, unit: 'M€', tag: '+49% YoY', note: '274 ops · 16 megarrondas = 2.560 M€' },
     { name: 'Múnich (Total startup 2025)', value: 2700, unit: 'M€', tag: '1.600 M€ DeepTech', note: 'Top 3 europeo en Deep Tech' },
-    { name: 'España · Software e IA (2025)', value: 516, unit: 'M€', tag: 'Vertical #1 ES', note: 'Lidera tracción en Madrid y Barcelona' },
-    { name: 'España · Biotech & Salud (2025)', value: 345, unit: 'M€', tag: 'Vertical #2 ES', note: 'Fuerte tracción en spin-offs y farma' },
-    { name: 'Valencia Hub (2025)', value: 229, unit: 'M€', tag: '1.689+ startups', note: '3er polo emergente de España' }
+    { name: 'Barcelona (VC 9M 2026)', value: 1175, unit: 'M€', tag: '+14% YoY', note: '2.632 empresas tech en Cataluña' },
+    { name: 'Madrid (VC 2025)', value: 865, unit: 'M€', tag: 'Líder H1 2026', note: '2.607 empresas tech en Madrid' },
+    { name: 'Valencia Hub (2025)', value: 262, unit: 'M€', tag: '25 rondas', note: '3er polo nacional (559 startups)' }
   ],
 
   verticals: [
@@ -238,7 +238,11 @@ window.OBSERVATORIO_DATA = {
     { id: 'ST_013', nombre: 'IQM Quantum Computers', pais: 'Finlandia', ciudad: 'Espoo', vertical: 'Deep Tech', estado: 'Scaleup Spin-off', valoracion: 'Spin-off Aalto University', lider: 'Jan Goetz (Council SfE)', fuente: 'AlbionVC / Startups for Europe', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
     { id: 'ST_014', nombre: 'The Exploration Company', pais: 'Francia / Alemania', ciudad: 'Burdeos / Múnich', vertical: 'Deep Tech', estado: 'Scaleup', valoracion: 'Espacio europeo', lider: 'Hélène Huby (Council SfE)', fuente: 'Startups for Europe', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
     { id: 'ST_015', nombre: 'Tekever', pais: 'Portugal', ciudad: 'Lisboa', vertical: 'DefenseTech', estado: 'Unicornio', valoracion: 'Unicornio PT (>1.000 M$)', lider: 'Ricardo Mendes', fuente: 'State of European Tech 2025/26', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' },
-    { id: 'ST_016', nombre: 'Calcore', pais: 'Francia', ciudad: 'París', vertical: 'Computación IA', estado: 'Seed', valoracion: '31 M€ Seed (dic 2026)', lider: 'CEO Lacaille', fuente: 'EU-Startups dic 2026', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' }
+    { id: 'ST_016', nombre: 'Calcore', pais: 'Francia', ciudad: 'París', vertical: 'Computación IA', estado: 'Seed', valoracion: '31 M€ Seed (dic 2026)', lider: 'CEO Lacaille', fuente: 'EU-Startups dic 2026', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
+    { id: 'ST_017', nombre: 'Multiverse Computing', pais: 'España', ciudad: 'Donostia / San Sebastián', vertical: 'Deep Tech', estado: 'Unicornio', valoracion: 'Ronda 500 M€ (jul 2026 · SETT)', lider: 'Enrique Lizaso / Román Orús', fuente: 'Forbes / Bankinter Q3 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'ST_018', nombre: 'Xoople', pais: 'España', ciudad: 'Madrid', vertical: 'Deep Tech', estado: 'Unicornio', valoracion: '130 M$ Serie B (~115 M€ H1 2026)', lider: 'Red Endeavor', fuente: 'Forbes / Atomico 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'ST_019', nombre: 'HappyRobot', pais: 'España / EE. UU.', ciudad: 'Madrid / SF', vertical: 'IA Generativa', estado: 'Unicornio', valoracion: '1.200 M$ (150 M$ Serie C · 2026)', lider: 'Pablo Palafox / Javier Palafox / Luis del Pozo', fuente: 'Forbes / Atomico / Bankinter Q3', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'ST_020', nombre: 'vLex', pais: 'España', ciudad: 'Barcelona', vertical: 'IA Generativa', estado: 'Unicornio (Exit)', valoracion: 'Unicornio 2025 (Atomico) & Exit', lider: 'Lluís Faus / Ángel Faus', fuente: 'Atomico / Keiretsu Forum', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' }
   ],
 
   roundBenchmarks: [
@@ -333,7 +337,13 @@ window.OBSERVATORIO_DATA = {
     { id: 'INV_011', nombre: 'Hitachi Ventures', tipo: 'CVC', sede: 'Múnich (Global)', etapas: ['seed', 'serieA', 'serieB'], verticales: ['Deep Tech', 'Climate Tech', 'IA'], ticket: 'Fondo ~363 M€ (400 M$)', contacto: 'Munich Startup ref.', url: 'https://www.munich-startup.de/en/news/state-of-european-tech-2026', lideres: 'Corporate Venture Capital', fuente: 'Munich Startup 2026', fecha_corte: '2026-12-01', estado_verificacion: 'Parcial' },
     { id: 'INV_012', nombre: 'Bootstrap Europe', tipo: 'Venture Debt', sede: 'Luxemburgo (Europa)', etapas: ['serieA', 'serieB', 'growth'], verticales: ['Deep Tech', 'SaaS B2B', 'IA'], ticket: '372,46 M€ captados (Fund IV deuda 183 M€ + FoF 190 M€)', contacto: 'EU-Startups ref.', url: 'https://www.eu-startups.com/', lideres: 'Portafolio: Scandit, ANYbotics, Qblox', fuente: 'EU-Startups dic 2026', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
     { id: 'INV_013', nombre: 'Invest International', tipo: 'Público', sede: 'Países Bajos', etapas: ['seed', 'serieA'], verticales: ['Climate Tech', 'Deep Tech'], ticket: 'Capital estatal de desarrollo (ej. 1 M€ CarbonX)', contacto: 'EU-Startups ref.', url: 'https://www.eu-startups.com/', lideres: 'Agencia estatal NL', fuente: 'EU-Startups dic 2026', fecha_corte: '2026-12-15', estado_verificacion: 'Parcial' },
-    { id: 'INV_014', nombre: 'Plural / Amadeus / Revaia / firstminute / Prosus', tipo: 'VC / Growth', sede: 'Paneuropeo', etapas: ['seed', 'serieA', 'serieB', 'growth'], verticales: ['Deep Tech', 'IA', 'DefenseTech', 'SaaS B2B'], ticket: 'Coalición inversora EU-INC & Startups for Europe', contacto: 'EU-INC Supporters', url: 'https://www.eu-inc.org/supporters', lideres: 'Taavet Hinrikus · Hermann Hauser · Elina Berrebi · Brent Hoberman', fuente: 'Startups for Europe / EU-INC', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' }
+    { id: 'INV_014', nombre: 'Plural / Amadeus / Revaia / firstminute / Prosus', tipo: 'VC / Growth', sede: 'Paneuropeo', etapas: ['seed', 'serieA', 'serieB', 'growth'], verticales: ['Deep Tech', 'IA', 'DefenseTech', 'SaaS B2B'], ticket: 'Coalición inversora EU-INC & Startups for Europe', contacto: 'EU-INC Supporters', url: 'https://www.eu-inc.org/supporters', lideres: 'Taavet Hinrikus · Hermann Hauser · Elina Berrebi · Brent Hoberman', fuente: 'Startups for Europe / EU-INC', fecha_corte: '2026-12-15', estado_verificacion: 'Verificado' },
+    { id: 'INV_015', nombre: 'CDTI Innvierte', tipo: 'Público', sede: 'Madrid (Toda España)', etapas: ['seed', 'serieA', 'serieB'], verticales: ['Deep Tech', 'IA', 'Biotech', 'Climate Tech'], ticket: '4.768,3 M€ acum. (736 M€ en 2026 a ago.)', contacto: 'Web oficial CDTI', url: 'https://www.cdti.es/', lideres: 'Programa público de coinversión VC y empresas', fuente: 'CDTI Innovación 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'INV_016', nombre: 'SETT / Fondo Soberano "España Crece"', tipo: 'Público', sede: 'Madrid (Toda España)', etapas: ['serieA', 'serieB', 'growth'], verticales: ['Deep Tech', 'IA', 'Semiconductores', 'Espacio'], ticket: 'Coinversión estratégica (p. ej. Multiverse Computing)', contacto: 'ICO / COFIDES / ENISA / SETT', url: 'https://www.cdti.es/', lideres: 'Arquitectura pública inter-agencias', fuente: 'Forbes / elEconomista 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'INV_017', nombre: 'Asabys Partners', tipo: 'VC / Growth', sede: 'Barcelona (España y UE)', etapas: ['seed', 'serieA', 'serieB'], verticales: ['Biotech', 'MedTech', 'Salud Digital'], ticket: 'Inversor nacional más activo H1 2026', contacto: 'Web oficial', url: 'https://asabys.com/', lideres: 'Josep Ll. Sanfeliu / Clara Campàs', fuente: 'Bankinter H1 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'INV_018', nombre: 'Archipélago Next', tipo: 'VC / Growth', sede: 'Canarias / Madrid (España)', etapas: ['preseed', 'seed', 'serieA'], verticales: ['SaaS B2B', 'IA', 'Climate Tech', 'Turismo'], ticket: 'Entre los VCs nacionales más activos H1 2026', contacto: 'Web oficial', url: 'https://archipelagonext.com/', lideres: 'Fondo corporativo multi-inversor', fuente: 'Bankinter H1 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'INV_019', nombre: 'Kibo Ventures', tipo: 'VC / Growth', sede: 'Madrid / Barcelona', etapas: ['seed', 'serieA', 'serieB'], verticales: ['IA', 'Deep Tech', 'Ciberseguridad', 'Robótica'], ticket: 'Early y Series A/B (Theker, NeuralTrust, Carto)', contacto: 'Web oficial', url: 'https://kiboventures.com/', lideres: 'Aquilino Peña / Javier Torremocha', fuente: 'ICEX / Dealroom 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'INV_020', nombre: 'SpainCap (200+ gestoras PE/VC)', tipo: 'VC / Growth', sede: 'Madrid (Toda España)', etapas: ['serieA', 'serieB', 'growth'], verticales: ['Generalista', 'SaaS B2B', 'Industria'], ticket: '4.183 M€ fundraising 2025 · 51.004 M€ cartera', contacto: 'Web oficial SpainCap', url: 'https://www.spaincap.org/', lideres: 'Asociación española de Capital Privado y VC', fuente: 'SpainCap 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' }
   ],
 
   accelerators: [
@@ -348,7 +358,15 @@ window.OBSERVATORIO_DATA = {
     { id: 'AC_009', nombre: 'Wayra', tipo: 'Corporate ES', pais: 'España', ciudad: 'Madrid / Barcelona', cheque: 'Inversión estratégica', equity: 'Según fase', postMoney: 'Variable', duracion: 'Open Innovation', enfoque: 'Conexión startup-corporación (Telefónica) y co-autora del Spanish Tech Ecosystem Report', fuente: 'BBVA / ICEX 2026', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' },
     { id: 'AC_010', nombre: 'SeedRocket', tipo: 'Aceleradora ES', pais: 'España', ciudad: 'Barcelona / Madrid', cheque: 'Smart money mentores', equity: 'Acuerdo con mentores', postMoney: 'Variable', duracion: '6 meses + Demo Day', enfoque: 'Mentores emprendedores en activo y primeros inversores seed en España', fuente: 'Mentornity / Reverbico', fecha_corte: '2026-12-01', estado_verificacion: 'Parcial' },
     { id: 'AC_011', nombre: 'Demium / Tetuan Valley', tipo: 'Pre-aceleración ES', pais: 'España', ciudad: 'Madrid / Valencia / BCN', cheque: 'Pre-seed / ideación', equity: 'Según programa', postMoney: 'Temprana', duracion: 'Cohortes cortas', enfoque: 'Ideación, formación de co-founders y validación inicial', fuente: 'Reverbico 2026', fecha_corte: '2026-12-01', estado_verificacion: 'Parcial' },
-    { id: 'AC_012', nombre: 'Barcelona Activa', tipo: 'Público ES', pais: 'España', ciudad: 'Barcelona', cheque: 'Infraestructura y soporte', equity: '0%', postMoney: 'N/A', duracion: 'Continuo', enfoque: 'Agencia municipal, incubación pública, internacionalización y presencia en 4YFN', fuente: 'Barcelona Activa 2026', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' }
+    { id: 'AC_012', nombre: 'Barcelona Activa', tipo: 'Público ES', pais: 'España', ciudad: 'Barcelona', cheque: 'Infraestructura y soporte', equity: '0%', postMoney: 'N/A', duracion: 'Continuo', enfoque: 'Agencia municipal, incubación pública, internacionalización y presencia en 4YFN', fuente: 'Barcelona Activa 2026', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' },
+    { id: 'AC_013', nombre: 'BFAero (Business Factory Aero)', tipo: 'Aceleradora ES', pais: 'España', ciudad: 'Lugo (Galicia)', cheque: 'Hasta 40K–280K € subvención', equity: '0% (fondo público-privado)', postMoney: 'N/A', duracion: 'Incubación / Aceleración', enfoque: 'Aeroespacial y drones (Kreios Space, FuVeX, AGUIA)', fuente: 'Mentornity / BFAero', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'AC_014', nombre: 'BerriUp', tipo: 'Aceleradora ES', pais: 'España', ciudad: 'San Sebastián', cheque: 'Capital semilla privado', equity: 'Según cohorte', postMoney: 'Early-stage', duracion: 'Programa intensivo', enfoque: 'Aceleradora privada referente en País Vasco (industria y B2B)', fuente: 'Mentornity / El Español', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'AC_015', nombre: 'BAT (B Acceleration Tower)', tipo: 'Campus', pais: 'España', ciudad: 'Bilbao', cheque: 'Hub + coinversión', equity: '0% (membresía)', postMoney: 'N/A', duracion: 'Continuo', enfoque: 'Torre internacional de emprendimiento en Bizkaia (conectada a BIND)', fuente: 'El Español 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'AC_016', nombre: 'BIC Euronova', tipo: 'Público ES', pais: 'España', ciudad: 'Málaga', cheque: 'Incubación + soft-landing', equity: '0%', postMoney: 'N/A', duracion: 'Continuo', enfoque: 'Reconocido mejor hub emprendimiento ES 2026 (35º aniversario · red ANCES)', fuente: 'ANCES / Andalucía Económica 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'AC_017', nombre: 'Mind the Gap (Fundación Botín)', tipo: 'Aceleradora ES', pais: 'España', ciudad: 'Madrid / Santander', cheque: 'Transferencia científica', equity: 'Según spin-off', postMoney: 'Pre-seed Biotech', duracion: 'Acompañamiento', enfoque: 'Impulso a spin-offs científicas en salud y biomedicina', fuente: 'APTE / Fundación Botín', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'AC_018', nombre: 'ACTÚAUPM & C3N-IA (UC3M)', tipo: 'Público ES', pais: 'España', ciudad: 'Madrid / Leganés', cheque: 'Incubación universitaria', equity: '0%', postMoney: 'N/A', duracion: 'Anual', enfoque: 'Motor académico Deep Tech e IA en Madrid (parte de las 23 universitarias ES)', fuente: 'Mentornity / Emprendedores 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'AC_019', nombre: 'Red ANCES (33 CEEI)', tipo: 'Público ES', pais: 'España', ciudad: '33 nodos (17 CC. AA.)', cheque: 'Soporte + Viveros', equity: '0%', postMoney: 'N/A', duracion: 'Continuo', enfoque: '1.723 empresas alojadas y 80% de supervivencia (CEEI Valencia, Murcia, Navarra, Asturias…)', fuente: 'ANCES / Funcas 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'AC_020', nombre: 'Red APTE (Parques Tecnológicos)', tipo: 'Campus', pais: 'España', ciudad: '39+ parques (13+ CC. AA.)', cheque: 'Infraestructura I+D', equity: '0%', postMoney: 'N/A', duracion: 'Continuo', enfoque: '6.282 entidades · 189.969 profesionales (2025) · selección APTE Top 100 Startups', fuente: 'APTE 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' }
   ],
 
   spinoutsMetrics: {
@@ -446,17 +464,29 @@ window.OBSERVATORIO_DATA = {
     { id: 'EV_014', nombre: 'How to Web', ciudad: 'Bucarest', pais: 'Rumanía', trimestre: 'Q4', ed2026: '—', ed2027: '5–7 oct 2027', asistentes: '3.000+', inversores: 250, precioStartup: 119, precioVC: 479, perfil: 'Startup', enfoque: 'CEE, Sudeste Europa, IA y devtools', fuente: 'Converve 2026/27', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' },
     { id: 'EV_015', nombre: 'Valencia Digital Summit', ciudad: 'Valencia', pais: 'España', trimestre: 'Q4', ed2026: '21–22 oct 2026', ed2027: 'Por confirmar', asistentes: '12.000+', inversores: 700, precioStartup: 150, precioVC: 450, perfil: 'Startup', enfoque: 'Ecosistema mediterráneo y Deep Tech', fuente: 'FundMyStartup 2026', fecha_corte: '2026-12-01', estado_verificacion: 'Parcial' },
     { id: 'EV_016', nombre: 'Web Summit', ciudad: 'Lisboa', pais: 'Portugal', trimestre: 'Q4', ed2026: '9–12 nov 2026', ed2027: '8–11 nov 2027', asistentes: '~71.386', inversores: 1857, precioStartup: 1595, precioVC: 1595, perfil: 'Corporate', enfoque: 'Alcance masivo, prensa global y branding', fuente: 'Web Summit / Converve', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' },
-    { id: 'EV_017', nombre: 'Slush', ciudad: 'Helsinki', pais: 'Finlandia', trimestre: 'Q4', ed2026: '18–19 nov 2026', ed2027: 'Sin anunciar', asistentes: '12.000–13.000', inversores: 3500, precioStartup: 395, precioVC: 1195, perfil: 'VC', enfoque: 'Máxima densidad de deal flow europeo (1:3,5 ratio)', fuente: 'Converve / Plataforma One', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' }
+    { id: 'EV_017', nombre: 'Slush', ciudad: 'Helsinki', pais: 'Finlandia', trimestre: 'Q4', ed2026: '18–19 nov 2026', ed2027: 'Sin anunciar', asistentes: '12.000–13.000', inversores: 3500, precioStartup: 395, precioVC: 1195, perfil: 'VC', enfoque: 'Máxima densidad de deal flow europeo (1:3,5 ratio)', fuente: 'Converve / Plataforma One', fecha_corte: '2026-12-01', estado_verificacion: 'Verificado' },
+    { id: 'EV_018', nombre: 'Science for Industry (S4I)', ciudad: 'Madrid', pais: 'España', trimestre: 'Q1', ed2026: '28 ene 2026', ed2027: 'Ene 2027', asistentes: 'Deep Tech & Ciencia', inversores: 200, precioStartup: 0, precioVC: 250, perfil: 'Startup', enfoque: 'Transferencia científica y spin-offs universitarias', fuente: 'Plataforma ONE 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_019', nombre: 'Foro Transfiere', ciudad: 'Málaga', pais: 'España', trimestre: 'Q1', ed2026: '22 feb 2026', ed2027: 'Feb 2027', asistentes: 'I+D+i nacional', inversores: 180, precioStartup: 0, precioVC: 300, perfil: 'Startup', enfoque: 'Transferencia tecnológica + Open Call Deep Tech', fuente: 'Plataforma ONE / El Referente', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_020', nombre: 'B-Venture', ciudad: 'Bilbao', pais: 'España', trimestre: 'Q2', ed2026: '21–22 abr 2026', ed2027: 'Abr 2027', asistentes: '>1.000 (Euskalduna)', inversores: 220, precioStartup: 120, precioVC: 350, perfil: 'Startup', enfoque: 'Inversión y corporaciones industriales del Norte', fuente: 'Moloon / Plataforma ONE', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_021', nombre: 'The Way Startup Summit', ciudad: 'Vigo', pais: 'España', trimestre: 'Q2', ed2026: '6 may 2026', ed2027: 'May 2027', asistentes: 'Noroeste peninsular', inversores: 150, precioStartup: 90, precioVC: 250, perfil: 'Startup', enfoque: 'Encuentro referente de startups e inversión en Galicia', fuente: 'El Referente 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_022', nombre: 'DES · Digital Enterprise Show', ciudad: 'Málaga', pais: 'España', trimestre: 'Q2', ed2026: '9–11 jun 2026', ed2027: 'Jun 2027', asistentes: '17.733', inversores: 400, precioStartup: 190, precioVC: 550, perfil: 'Corporate', enfoque: 'IA, cloud, ciberseguridad y B2B corporativo', fuente: 'Moloon 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_023', nombre: 'Alhambra Venture', ciudad: 'Granada', pais: 'España', trimestre: 'Q3', ed2026: '8–10 jul 2026', ed2027: 'Jul 2027', asistentes: 'Sur peninsular', inversores: 250, precioStartup: 100, precioVC: 300, perfil: 'Startup', enfoque: 'Inversión, financiación y crecimiento en Andalucía', fuente: 'Moloon 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_024', nombre: 'Startup OLÉ Salamanca', ciudad: 'Salamanca', pais: 'España', trimestre: 'Q4', ed2026: '13–15 oct 2026', ed2027: 'Oct 2027', asistentes: '>5.000 (40+ países)', inversores: 350, precioStartup: 0, precioVC: 350, perfil: 'Startup', enfoque: 'Early-stage, universidades e inversores internacionales', fuente: 'Moloon / Startup OLÉ', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_025', nombre: 'BizBarcelona', ciudad: 'Barcelona', pais: 'España', trimestre: 'Q4', ed2026: '21–22 oct 2026', ed2027: 'Oct 2027', asistentes: 'Fira Montjuïc', inversores: 150, precioStartup: 0, precioVC: 200, perfil: 'Startup', enfoque: 'Creación de empresas, financiación y pymes tech', fuente: 'Moloon 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_026', nombre: 'Madrid Tech Show (eShow)', ciudad: 'Madrid', pais: 'España', trimestre: 'Q4', ed2026: '4–5 nov 2026', ed2027: 'Nov 2027', asistentes: 'IFEMA Madrid', inversores: 200, precioStartup: 0, precioVC: 350, perfil: 'Corporate', enfoque: 'Cloud, IA, ciberseguridad, e-commerce y SaaS', fuente: 'Moloon 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_027', nombre: 'Gala Top 101 Spain Up Nation', ciudad: 'Logroño', pais: 'España', trimestre: 'Q4', ed2026: '18–19 nov 2026', ed2027: 'Extremadura 2027', asistentes: '17 CC. AA. (ENISA/ADR)', inversores: 150, precioStartup: 0, precioVC: 0, perfil: 'Startup', enfoque: 'Premios nacionales a las 101 empresas emergentes más innovadoras', fuente: 'ENISA / Europa Press 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
+    { id: 'EV_028', nombre: 'Al Andalus Innovation Venture', ciudad: 'Sevilla', pais: 'España', trimestre: 'Q3', ed2026: 'Sep 2026', ed2027: 'Por confirmar', asistentes: 'Scaleups & VCs', inversores: 200, precioStartup: 120, precioVC: 300, perfil: 'VC', enfoque: 'Foro de inversión de referencia en Sevilla y Sur de Europa', fuente: 'El Referente / Sevilla', fecha_corte: '2026-12-22', estado_verificacion: 'Parcial' }
   ],
 
   dataSources: [
     { nombre: 'Dealroom.co', cobertura: 'Muy fuerte en Europa (socio oficial EIC y Spanish Tech Ecosystem Report)', profundidad: 'Startups, rondas, inversores, unicornios, ecosistemas por ciudad, API', coste: 'Comercial / API', sesgo: 'Diferencias metodológicas en megarrondas' },
+    { nombre: 'El Referente / Scoutyn (2026)', cobertura: 'Toda España (10.294 empresas tech)', profundidad: 'Startups, scaleups, pymes tech, spin-offs, género y Registro Mercantil', coste: 'Informe + plataforma suscripción', sesgo: 'Base más granular en España por municipio' },
+    { nombre: 'Fundación Innovación Bankinter', cobertura: 'España (serie trimestral 2023–Q3 2026)', profundidad: 'Rondas, megarrondas ≥50 M€, fases y origen del inversor (local/mixto/extranjero)', coste: 'Informes abiertos trimestrales', sesgo: 'Menor cobertura en micro-rondas no declaradas' },
     { nombre: 'EU-Startups (CLUB)', cobertura: 'Paneuropea', profundidad: '30.000 startups, 4.000 inversores, 10.000 artículos, resumen semanal', coste: '114 €/año (Founders) · 147 €/trim (VCs)', sesgo: 'Enfoque editorial; no sustituye registro mercantil' },
     { nombre: 'Crunchbase / PitchBook', cobertura: 'Global (fuerte EE. UU., buena Europa Growth)', profundidad: 'Rondas históricas, inversores, M&A, IPOs', coste: 'Licencia comercial / API', sesgo: 'Menor granularidad en pre-seed EU y subvenciones' },
-    { nombre: 'EUACC', cobertura: 'Paneuropea (29 países)', profundidad: '1.631 startups revisadas, proyectos UE, socios de consorcio', coste: 'Registro gratuito', sesgo: 'Sesgado a empresas que buscan consorcios UE' },
-    { nombre: 'EU Innovation Platform', cobertura: 'UE y asociados', profundidad: 'Beneficiarios Horizon Europe (ERC, MSCA, EIC, EIT, Interreg)', coste: 'Acceso público CE', sesgo: 'Solo proyectos financiados por la UE' },
-    { nombre: 'LobbyFacts / Transparency Reg.', cobertura: 'Instituciones UE', profundidad: 'Acreditaciones, presupuestos y reuniones de asociaciones y VCs', coste: 'Datos abiertos gratuitos', sesgo: 'Solo entidades registradas en Bruselas' },
-    { nombre: 'ENISA · Datos Públicos', cobertura: 'Toda España (17 CC. AA.)', profundidad: 'Buscador oficial de empresas emergentes certificadas (Ley 28/2022)', coste: 'Público (sin CSV directo)', sesgo: 'Solo empresas certificadas bajo Ley de Startups' },
+    { nombre: 'APTE / ANCES (CEEI)', cobertura: 'España (39+ parques · 33 CEEI)', profundidad: 'Parques tecnológicos (189.969 empleos), Top 100 Startups y viveros', coste: 'Directorios públicos', sesgo: 'Cubre solo empresas alojadas o vinculadas a parques/CEEI' },
+    { nombre: 'EUACC / EU Innovation Platform', cobertura: 'Paneuropea (29 países UE+)', profundidad: '1.631 startups EUACC y beneficiarios Horizon Europe / EIC', coste: 'Acceso público CE', sesgo: 'Solo proyectos o consorcios financiados por la UE' },
+    { nombre: 'ENISA / CDTI Innvierte / SETT', cobertura: 'Toda España (17 CC. AA.)', profundidad: 'Empresas emergentes (Ley 28/2022), préstamos participativos y coinversión pública', coste: 'Datos públicos (sin CSV único)', sesgo: 'Solo empresas certificadas o financiadas por agencias públicas' },
     { nombre: 'BORME / CartoCiudad IGN', cobertura: 'Toda España', profundidad: 'Domicilio social mercantil y geocodificación oficial a nivel portal/calle', coste: 'Datos abiertos gratuitos', sesgo: 'El domicilio social puede diferir de la sede operativa' }
   ],
 

@@ -23,13 +23,13 @@ Transformar la inteligencia estructural, cuantitativa, regulatoria y operativa d
 
 | Pestaña | Actor objetivo | Herramientas incluidas |
 | :--- | :--- | :--- |
-| **01 // Pulso & Hubs** | Todos los actores | Selector rápido de rol, KPIs macro **Europa vs. España**, gráfico SVG comparativo de polos/verticales y directorio filtrable de **8 verticales y 16 startups/unicornios** referentes. |
-| **02 // Mapa España** | Todos los actores | Mapa callejero interactivo (**Leaflet + MarkerCluster**) con **75 empresas en las 17 CC. AA.** en 3 capas (Emergentes/ENISA, Scaleups VC + *exits* y Tech Consolidada/*Bootstrapped*), geocodificado con **CartoCiudad IGN / OSM**. |
+| **01 // Pulso & Hubs** | Todos los actores | Selector rápido de rol, KPIs macro **Europa vs. España** (incl. 10.294 empresas tech y 3.827 M€ VC 9M 2026), gráfico SVG comparativo de polos/verticales y directorio filtrable de **8 verticales y 20 startups/unicornios** referentes. |
+| **02 // Mapa España** | Todos los actores | Mapa callejero interactivo (**Leaflet + MarkerCluster**) con **120 empresas en las 17 CC. AA.** en 3 capas (Emergentes/ENISA, Scaleups VC + *exits* y Tech Consolidada/*Bootstrapped*), geocodificado con **CartoCiudad IGN / OSM**. |
 | **03 // Founders** | Startups & Scaleups | **Calculadora de Ronda, Dilución y *Option Pool Shuffle*** (con Prima IA y Cap Table SVG), **Matcher Público + Privado** (ENISA, CDTI NEOTEC/PID/LIC, EIC Accelerator + VCs compatibles) y **Simulador Fiscal Ley de Startups (ES)** (IS 15% y exención 50.000 €/año en *stock options*). |
 | **04 // Inversores** | BAs, VCs, CVCs, Venture Debt | Directorio filtrable en **8 categorías operativas**, **Calculadora de Deducción IRPF 50% (ES) y Apalancamiento EIC (≥3,5×)**, matriz y gráfico SVG de brecha **Europa vs. EE. UU.** |
 | **05 // Aceleradoras** | Aceleradoras, Campus y Universidades | Comparador interactivo de cheque, equity y *post-money* implícita (Techstars, Antler, EWOR, Startup Wise Guys, Station F, EIC, Lanzadera, Wayra, SeedRocket, Barcelona Activa) + panel del ***European Spinouts Report 2026***. |
 | **06 // Lobby & EU Inc.** | Asociaciones y Policymakers | **Monitor Legislativo `EU Inc. Tracker`** (`2026/0074(COD)` · Comisión vs. Consejo en 6 pilares) y directorio filtrable de **Startups for Europe ASBL**, ESNA, ESN, EU-INC y asociaciones nacionales. |
-| **07 // Eventos & Datos** | Transversal / Operaciones | **Planificador de 17 cumbres 2026–2027** con presupuesto dinámico (tarifa Startup vs. VC) y **exportador CSV UTF-8** de las 7 tablas maestras listas para importar en Google Drive / Sheets / Looker Studio. |
+| **07 // Eventos & Datos** | Transversal / Operaciones | **Calculadora orientativa de asistencia a 28 cumbres 2026–2027** (perfil Startup vs. VC) y **exportador CSV UTF-8** de las 7 tablas maestras listas para importar en Google Drive / Sheets / Looker Studio. |
 
 ---
 
