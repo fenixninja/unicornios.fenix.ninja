@@ -1039,6 +1039,7 @@
       { id: 'scaleup_vc', label: 'Capa B · Scaleups VC' },
       { id: 'tech_consolidada', label: 'Capa C · Tech Consolidada' },
       { id: 'exits', label: 'Adquiridas / Filiales' },
+      { id: 'lanzadera', label: `Lanzadera (${companies.filter((c) => c.programa === 'Lanzadera').length})` },
       { id: 'infraestructura', label: `Infraestructura (${infra.length})` }
     ];
 
@@ -1309,6 +1310,7 @@
       return sourceList.filter((c) => {
         const okLayer = state.mapLayer === 'Todas'
           || state.mapLayer === 'infraestructura'
+          || (state.mapLayer === 'lanzadera' && c.programa === 'Lanzadera')
           || (state.mapLayer === 'unicorns' && (c.estado === 'Unicornio' || /M\$|M€/.test(c.hito_valoracion || '')))
           || (state.mapLayer === 'exits' && c.estado === 'Adquirida / Filial')
           || c.capa === state.mapLayer;
@@ -1367,7 +1369,9 @@
             iconSize: [34, 34],
             iconAnchor: [17, 17]
           });
-          const precisionBadge = c.precision_geo === 'exacta' ? 'Calle verificada' : 'Centroide municipio';
+          const precisionBadge = c.precision_geo === 'exacta'
+            ? 'Calle verificada'
+            : (c.precision_geo === 'programa' ? 'Sede programa Lanzadera' : 'Centroide municipio');
           const popupHtml = `
             <div class="fenix-popup-title">${esc(c.nombre)}</div>
             <div class="fenix-popup-meta">${esc(layerLabelFor(c))} · ${esc(c.estado)}</div>

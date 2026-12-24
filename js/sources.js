@@ -532,6 +532,7 @@ window.OBSERVATORIO_SOURCES = {
     ],
     spainMap: [
       { label: "ENISA · Datos Públicos Empresas Emergentes", url: "https://www.enisa.es/es/sobre-enisa/consulta-datos-publicos" },
+      { label: "Lanzadera · Directorio Startups", url: "https://lanzadera.es/" },
       { label: "Plataforma ONE · Ecosistema ES", url: "https://one.gob.es/" },
       { label: "El Referente · Startups España", url: "https://elreferente.es/" },
       { label: "CartoCiudad (IGN España)", url: "https://www.cartociudad.es/" },
@@ -583,6 +584,7 @@ window.OBSERVATORIO_SOURCES = {
     if (t.includes("theker")) return "https://theker.eu/";
     if (t.includes("neuraltrust")) return "https://neuraltrust.ai/";
     if (t.includes("sateliot")) return "https://sateliot.space/";
+    if (t.includes("lanzadera")) return "https://lanzadera.es/";
     if (t.includes("forbes")) return "https://forbes.es/empresas/1066674/nuevos-unicornios-espanoles-happyrobot-multiverse-xoople/";
     if (t.includes("cdti") || t.includes("innvierte")) return "https://www.cdti.es/noticias/innvierte-cdti-innovacion-julio-agosto-11-millones-euros-9-coinversiones-capital-riesgo";
     if (t.includes("spaincap")) return "https://www.spaincap.org/storage/anuario-spaincap-2026.pdf";

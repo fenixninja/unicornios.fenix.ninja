@@ -508,7 +508,7 @@ window.OBSERVATORIO_DATA = {
     { tabla: '03_benchmarks_rondas', pk: 'ID_BENCH', fk: 'ID_ETAPA', datasetKey: 'roundBenchmarks', desc: 'Medianas Europa vs. EE. UU., dilución, option pool y tiempos de graduación.' },
     { tabla: '04_startups_unicornios', pk: 'ID_STARTUP', fk: 'ID_PAIS, ID_ACEL, ID_UNI', datasetKey: 'startups', desc: 'Startups, scaleups y unicornios representativos por vertical y hub.' },
     { tabla: '05_aceleradoras_incubadoras', pk: 'ID_ACEL', fk: 'ID_PAIS, ID_ASOC', datasetKey: 'accelerators', desc: 'Aceleradoras, campus, venture builders y agencias públicas con condiciones.' },
-    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '160 empresas geolocalizadas en las 17 CC. AA. + Ceuta/Melilla (3 capas + dirección y precisión).' },
+    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '699 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 541 de Lanzadera).' },
     { tabla: '07_eventos_medios', pk: 'ID_EVENTO', fk: 'ID_PAIS', datasetKey: 'events', desc: 'Calendario 2026–2027 con densidad inversora y costes orientativos.' },
     { tabla: '08_resumen_ccaa', pk: 'ID_CCAA', fk: 'ID_PAIS', datasetKey: 'ccaaSummary', desc: 'Resumen territorial agregado de las 17 CC. AA. + Ceuta y Melilla (startups, empleo, inversión).' }
   ]
