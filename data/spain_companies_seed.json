@@ -2212,5 +2212,23 @@
     "fuente_geo": "Términos oficiales (Calle Major, 12, Gandesa)",
     "fecha_corte": "2026-12-27",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_124",
+    "nombre": "YoSeYomo",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "Ciberseguridad & Hardware Web3",
+    "municipio": "Valencia",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "direccion": "Avenida del Puerto, 49, 46021 Valencia",
+    "hito_valoracion": "Dispositivos físicos de titanio para autocustodia en frío (YOSEYOMO, S.L.)",
+    "lider": "Iñaki Zubeldia / Álvaro Campos",
+    "url": "https://www.yoseyomo.com/",
+    "fuente_dato": "yoseyomo.com / El Referente",
+    "fuente_geo": "Sede Valencia (Av. del Port, 49)",
+    "fecha_corte": "2026-12-27",
+    "estado_verificacion": "Verificado"
   }
 ]

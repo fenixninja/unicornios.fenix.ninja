@@ -502,5 +502,11 @@
     "lng": 0.438896,
     "precision_geo": "municipio",
     "provider": "OSM Nominatim"
+  },
+  "Avenida del Puerto, 49, 46021 Valencia, España": {
+    "lat": 39.466762,
+    "lng": -0.355013,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }
