@@ -247,7 +247,7 @@ window.OBSERVATORIO_DATA = {
     { id: 'ST_022', nombre: 'Arca (arca.bot)', pais: 'España', ciudad: 'Barcelona', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'Taquillas robóticas inteligentes última milla', lider: 'Tom Selva / Zi Makki', fuente: 'arca.bot / Diario del Puerto', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
     { id: 'ST_023', nombre: 'Funos', pais: 'España', ciudad: 'Barcelona', vertical: 'FinTech', estado: 'Activa', valoracion: 'InsurTech & comparador servicios funerarios (2021)', lider: 'Marc Vallhonesta', fuente: 'funos.es / Aviso Legal', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
     { id: 'ST_024', nombre: 'Virtual Mike', pais: 'España', ciudad: 'Gandesa (Tarragona)', vertical: 'IA Generativa', estado: 'Activa', valoracion: 'LegalTech & PropTech · Due diligence IA inmobiliaria', lider: 'Laura Viloria', fuente: 'virtualmike.ai / Términos', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
-    { id: 'ST_025', nombre: 'YoSeYomo', pais: 'España', ciudad: 'Valencia', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'Hardware de seguridad y autocustodia en frío', lider: 'Iñaki Zubeldia / Álvaro Campos', fuente: 'yoseyomo.com / El Referente', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' }
+    { id: 'ST_025', nombre: 'YoSeYomo', pais: 'España', ciudad: 'Valencia', vertical: 'Deep Tech', estado: 'Activa (Bootstrapped)', valoracion: 'Red Dot Award · Hardware titanio + Inheritans', lider: 'Iñaki Zubeldia / Álvaro Campos', fuente: 'Valencia Plaza / El País / El Referente', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' }
   ],
 
   roundBenchmarks: [
