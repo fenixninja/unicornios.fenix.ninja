@@ -508,5 +508,11 @@
     "lng": -0.355013,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Carrer Figuera, 16, 08458 Sant Pere de Vilamajor, Barcelona, España": {
+    "lat": 41.684173,
+    "lng": 2.404522,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }

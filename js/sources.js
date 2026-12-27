@@ -533,6 +533,8 @@ window.OBSERVATORIO_SOURCES = {
     spainMap: [
       { label: "ENISA · Datos Públicos Empresas Emergentes", url: "https://www.enisa.es/es/sobre-enisa/consulta-datos-publicos" },
       { label: "Lanzadera · Directorio Startups", url: "https://lanzadera.es/" },
+      { label: "BIND (SPRI) · Startups País Vasco", url: "https://bind.spri.eus/" },
+      { label: "Conector · Portfolio Startups", url: "https://www.conector.com/" },
       { label: "Plataforma ONE · Ecosistema ES", url: "https://one.gob.es/" },
       { label: "El Referente · Startups España", url: "https://elreferente.es/" },
       { label: "CartoCiudad (IGN España)", url: "https://www.cartociudad.es/" },

@@ -1040,6 +1040,8 @@
       { id: 'tech_consolidada', label: 'Capa C · Tech Consolidada' },
       { id: 'exits', label: 'Adquiridas / Filiales' },
       { id: 'lanzadera', label: `Lanzadera (${companies.filter((c) => c.programa === 'Lanzadera').length})` },
+      { id: 'bind', label: `BIND (${companies.filter((c) => c.programa === 'BIND').length})` },
+      { id: 'conector', label: `Conector (${companies.filter((c) => c.programa === 'Conector').length})` },
       { id: 'infraestructura', label: `Infraestructura (${infra.length})` }
     ];
 
@@ -1311,6 +1313,8 @@
         const okLayer = state.mapLayer === 'Todas'
           || state.mapLayer === 'infraestructura'
           || (state.mapLayer === 'lanzadera' && c.programa === 'Lanzadera')
+          || (state.mapLayer === 'bind' && c.programa === 'BIND')
+          || (state.mapLayer === 'conector' && c.programa === 'Conector')
           || (state.mapLayer === 'unicorns' && (c.estado === 'Unicornio' || /M\$|M€/.test(c.hito_valoracion || '')))
           || (state.mapLayer === 'exits' && c.estado === 'Adquirida / Filial')
           || c.capa === state.mapLayer;
@@ -1351,6 +1355,64 @@
       `;
     }
 
+    const LIST_PAGE_SIZE = 80;
+    let listLimit = LIST_PAGE_SIZE;
+
+    function renderCompanyList(filtered) {
+      if (!listEl) return;
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="mono text-subtle" style="padding:1rem;font-size:0.74rem;">Sin empresas para ese filtro.</div>`;
+        return;
+      }
+      const visible = filtered.slice(0, listLimit);
+      const remaining = filtered.length - visible.length;
+      const cardsHtml = visible.map((c) => `
+          <button type="button" class="map-item-card ${state.selectedMapId === c.id ? 'is-selected' : ''}" data-map-id="${esc(c.id)}">
+            <div class="map-item-top">
+              <span class="map-item-name">${esc(c.nombre)}</span>
+              <span class="chip ${c.estado === 'Unicornio' ? 'chip-accent' : ''}">${esc(c.estado)}</span>
+            </div>
+            <div class="map-item-sub">${esc(c.municipio)} (${esc(c.provincia)}) · ${esc(c.vertical)}</div>
+            <div class="map-item-hito">${esc(c.hito_valoracion)}</div>
+          </button>
+        `).join('');
+      const moreHtml = remaining > 0
+        ? `<button type="button" id="map-list-more" class="filter-btn" style="width:100%;margin-top:0.5rem;justify-content:center;">Mostrar ${Math.min(LIST_PAGE_SIZE, remaining)} más (${remaining} restantes)</button>`
+        : '';
+      listEl.innerHTML = cardsHtml + moreHtml;
+
+      listEl.querySelectorAll('[data-map-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.mapId;
+          const company = filtered.find((x) => x.id === id);
+          if (!company) return;
+          state.selectedMapId = id;
+          listEl.querySelectorAll('.map-item-card').forEach((el) => el.classList.toggle('is-selected', el.dataset.mapId === id));
+
+          if (map) {
+            const marker = markersById.get(id);
+            const targetZoom = company.precision_geo === 'exacta' ? 16 : 13;
+            map.flyTo([company.lat, company.lng], targetZoom, { duration: 0.55 });
+            if (marker) {
+              if (clusterGroup && typeof clusterGroup.zoomToShowLayer === 'function') {
+                clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+              } else {
+                setTimeout(() => marker.openPopup(), 350);
+              }
+            }
+          }
+        });
+      });
+
+      const moreBtn = document.getElementById('map-list-more');
+      if (moreBtn) {
+        moreBtn.addEventListener('click', () => {
+          listLimit += LIST_PAGE_SIZE;
+          renderCompanyList(filtered);
+        });
+      }
+    }
+
     function updateMapView(fitBounds) {
       const filtered = getFilteredCompanies();
       renderMapKPIs(filtered);
@@ -1371,7 +1433,7 @@
           });
           const precisionBadge = c.precision_geo === 'exacta'
             ? 'Calle verificada'
-            : (c.precision_geo === 'programa' ? 'Sede programa Lanzadera' : 'Centroide municipio');
+            : (c.precision_geo === 'programa' ? `Sede programa ${c.programa || 'aceleradora'}` : 'Centroide municipio');
           const popupHtml = `
             <div class="fenix-popup-title">${esc(c.nombre)}</div>
             <div class="fenix-popup-meta">${esc(layerLabelFor(c))} · ${esc(c.estado)}</div>
@@ -1392,41 +1454,8 @@
         }
       }
 
-      if (listEl) {
-        listEl.innerHTML = filtered.length ? filtered.map((c) => `
-          <button type="button" class="map-item-card ${state.selectedMapId === c.id ? 'is-selected' : ''}" data-map-id="${esc(c.id)}">
-            <div class="map-item-top">
-              <span class="map-item-name">${esc(c.nombre)}</span>
-              <span class="chip ${c.estado === 'Unicornio' ? 'chip-accent' : ''}">${esc(c.estado)}</span>
-            </div>
-            <div class="map-item-sub">${esc(c.municipio)} (${esc(c.provincia)}) · ${esc(c.vertical)}</div>
-            <div class="map-item-hito">${esc(c.hito_valoracion)}</div>
-          </button>
-        `).join('') : `<div class="mono text-subtle" style="padding:1rem;font-size:0.74rem;">Sin empresas para ese filtro.</div>`;
-
-        listEl.querySelectorAll('[data-map-id]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const id = btn.dataset.mapId;
-            const company = filtered.find((x) => x.id === id);
-            if (!company) return;
-            state.selectedMapId = id;
-            listEl.querySelectorAll('.map-item-card').forEach((el) => el.classList.toggle('is-selected', el.dataset.mapId === id));
-
-            if (map) {
-              const marker = markersById.get(id);
-              const targetZoom = company.precision_geo === 'exacta' ? 16 : 13;
-              map.flyTo([company.lat, company.lng], targetZoom, { duration: 0.55 });
-              if (marker) {
-                if (clusterGroup && typeof clusterGroup.zoomToShowLayer === 'function') {
-                  clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
-                } else {
-                  setTimeout(() => marker.openPopup(), 350);
-                }
-              }
-            }
-          });
-        });
-      }
+      listLimit = LIST_PAGE_SIZE;
+      renderCompanyList(filtered);
     }
 
     renderLayerButtons();

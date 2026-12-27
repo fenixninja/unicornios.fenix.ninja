@@ -2230,5 +2230,23 @@
     "fuente_geo": "Sede Valencia (Av. del Port, 49)",
     "fecha_corte": "2026-12-27",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_125",
+    "nombre": "Lizcore",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "SportsTech & IoT",
+    "municipio": "Sant Pere de Vilamajor",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "direccion": "Carrer Figuera, 16, 08458 Sant Pere de Vilamajor, Barcelona",
+    "hito_valoracion": "Digitalización y gamificación de escalada indoor (Lizard Climbing Technologies, S.L.)",
+    "lider": "Edgar Casanovas / Marçal Juan",
+    "url": "https://web.lizcore.com/es/",
+    "fuente_dato": "web.lizcore.com / Privacidad / La Vanguardia",
+    "fuente_geo": "Sede Sant Pere de Vilamajor (C/ Figuera, 16)",
+    "fecha_corte": "2026-12-27",
+    "estado_verificacion": "Verificado"
   }
 ]
