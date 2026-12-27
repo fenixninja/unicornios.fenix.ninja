@@ -5,7 +5,7 @@
 
 window.OBSERVATORIO_MAP_DATA = {
   "meta": {
-    "total": 701,
+    "total": 702,
     "ccaaCubiertas": 19,
     "provinciasCubiertas": 41,
     "fecha_corte": "2026-12-24",
@@ -36,7 +36,7 @@ window.OBSERVATORIO_MAP_DATA = {
   ],
   "countsByLayer": {
     "scaleup_vc": 68,
-    "emergente_enisa": 620,
+    "emergente_enisa": 621,
     "tech_consolidada": 13
   },
   "countsByCCAA": {
@@ -46,7 +46,7 @@ window.OBSERVATORIO_MAP_DATA = {
     "Cantabria": 2,
     "Castilla y León": 5,
     "Castilla-La Mancha": 8,
-    "Cataluña": 44,
+    "Cataluña": 45,
     "Ceuta": 1,
     "Comunidad Foral de Navarra": 4,
     "Comunidad de Madrid": 30,
@@ -2749,6 +2749,28 @@ window.OBSERVATORIO_MAP_DATA = {
     },
     {
       "id": "ES_MAP_123",
+      "nombre": "Virtual Mike",
+      "capa": "emergente_enisa",
+      "estado": "Activa",
+      "vertical": "LegalTech & PropTech IA",
+      "municipio": "Gandesa",
+      "provincia": "Tarragona",
+      "ccaa": "Cataluña",
+      "direccion": "Calle Major, 12, 43780 Gandesa, Tarragona",
+      "hito_valoracion": "Due diligence inmobiliaria automatizada con IA (VIRTUAL MIKE, S.L. · operativa en BCN)",
+      "lider": "Laura Viloria",
+      "url": "https://virtualmike.ai/",
+      "fuente_dato": "virtualmike.ai / Términos y Condiciones",
+      "fuente_geo": "Términos oficiales (Calle Major, 12, Gandesa)",
+      "fecha_corte": "2026-12-27",
+      "estado_verificacion": "Verificado",
+      "lat": 41.052041,
+      "lng": 0.438896,
+      "precision_geo": "municipio",
+      "geocoder": "OSM Nominatim"
+    },
+    {
+      "id": "ES_MAP_124",
       "nombre": "Recover",
       "capa": "scaleup_vc",
       "estado": "Unicornio",
@@ -2770,7 +2792,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_124",
+      "id": "ES_MAP_125",
       "nombre": "BETIPO S.L.",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2792,7 +2814,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_125",
+      "id": "ES_MAP_126",
       "nombre": "Molecular Gate y Nano1Health",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2814,7 +2836,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_126",
+      "id": "ES_MAP_127",
       "nombre": "AGRIN'PULSE",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2836,7 +2858,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_127",
+      "id": "ES_MAP_128",
       "nombre": "GRADISOFT / IRUNDIT / UniSCool",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2858,7 +2880,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_128",
+      "id": "ES_MAP_129",
       "nombre": "ALGANOVA BIOTECH e IDZ Ingredizymes",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2880,7 +2902,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_129",
+      "id": "ES_MAP_130",
       "nombre": "GoodGut (histórica) / ADTS",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2902,7 +2924,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_130",
+      "id": "ES_MAP_131",
       "nombre": "B2SPACE y Greenbrain Science",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2924,7 +2946,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_131",
+      "id": "ES_MAP_132",
       "nombre": "MODORU BIOTECH y MOLDRUG AI",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2946,7 +2968,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_132",
+      "id": "ES_MAP_133",
       "nombre": "Golden Owl y Mediterranean Algae",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2968,7 +2990,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_133",
+      "id": "ES_MAP_134",
       "nombre": "CALLNAK BRAND y HOMEDOCK OS",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -2990,7 +3012,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_134",
+      "id": "ES_MAP_135",
       "nombre": "INNOVA GRID y Symplia",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3012,7 +3034,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_135",
+      "id": "ES_MAP_136",
       "nombre": "Foodimental / M2R Agrofarm / Acciparte",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3034,7 +3056,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_136",
+      "id": "ES_MAP_137",
       "nombre": "IOPARK",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3056,7 +3078,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_137",
+      "id": "ES_MAP_138",
       "nombre": "CHEMP.AI",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3078,7 +3100,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_138",
+      "id": "ES_MAP_139",
       "nombre": "Insturgi y Dronimbus",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3100,7 +3122,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_139",
+      "id": "ES_MAP_140",
       "nombre": "Biorizon Biotech",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3122,7 +3144,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_140",
+      "id": "ES_MAP_141",
       "nombre": "VivoXpand",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3144,7 +3166,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_141",
+      "id": "ES_MAP_142",
       "nombre": "GOLDEN GAIT BIOTECH",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3166,7 +3188,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_142",
+      "id": "ES_MAP_143",
       "nombre": "Basquevolt",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3188,7 +3210,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_143",
+      "id": "ES_MAP_144",
       "nombre": "Aeromedia e ITG Drone Solutions",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3210,7 +3232,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_144",
+      "id": "ES_MAP_145",
       "nombre": "GALIRENDER y SMD Consultores",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3232,7 +3254,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_145",
+      "id": "ES_MAP_146",
       "nombre": "Greenspire 360 / Innusual / Orthoprint3D",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3254,7 +3276,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_146",
+      "id": "ES_MAP_147",
       "nombre": "Tokenized Green",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3276,7 +3298,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_147",
+      "id": "ES_MAP_148",
       "nombre": "HaloTech AI y Livall Iberoamérica",
       "capa": "scaleup_vc",
       "estado": "Activa",
@@ -3298,7 +3320,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_148",
+      "id": "ES_MAP_149",
       "nombre": "Protiberia",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3320,7 +3342,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_149",
+      "id": "ES_MAP_150",
       "nombre": "Zefrict AM",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3342,7 +3364,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_150",
+      "id": "ES_MAP_151",
       "nombre": "Turicleta",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3364,7 +3386,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_151",
+      "id": "ES_MAP_152",
       "nombre": "Cambium Tech y Abastores",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3386,7 +3408,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_152",
+      "id": "ES_MAP_153",
       "nombre": "Inspide",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3408,7 +3430,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_153",
+      "id": "ES_MAP_154",
       "nombre": "Alan Commissioning / BioPredX / EXXN / Lirio / Promethenz / SeaX AI",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3430,7 +3452,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_154",
+      "id": "ES_MAP_155",
       "nombre": "E-ASY / EAVE / KÍVEL",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3452,7 +3474,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_155",
+      "id": "ES_MAP_156",
       "nombre": "Alternative Circuits y Sparkling Tech",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3474,7 +3496,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_156",
+      "id": "ES_MAP_157",
       "nombre": "BioGenómika S.L.",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3496,7 +3518,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_157",
+      "id": "ES_MAP_158",
       "nombre": "IGNIS PROMETHEI",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3518,7 +3540,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_158",
+      "id": "ES_MAP_159",
       "nombre": "A4Radar / Algmastia / Digital Green / Dimtech 3D / Furgox / Scorpion Cybertech",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3540,7 +3562,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_159",
+      "id": "ES_MAP_160",
       "nombre": "ATALAIA / Gestobra / LogIA / PLAVED / Seguritur / TIP Data",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3562,7 +3584,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_160",
+      "id": "ES_MAP_161",
       "nombre": "Autecnia Ebro / Elliot Cloud / Mascobeauty / Nekoescalada / Solver Key Iberia",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3584,7 +3606,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_161",
+      "id": "ES_MAP_162",
       "nombre": "TrustCore",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3606,7 +3628,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_162",
+      "id": "ES_MAP_163",
       "nombre": "Ameslo y Neurodiversidad con Arte",
       "capa": "emergente_enisa",
       "estado": "Activa",
@@ -3628,7 +3650,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "CSV Validado"
     },
     {
-      "id": "ES_MAP_163",
+      "id": "ES_MAP_164",
       "nombre": "Suncast",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3651,7 +3673,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_164",
+      "id": "ES_MAP_165",
       "nombre": "TuFinca",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3674,7 +3696,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_165",
+      "id": "ES_MAP_166",
       "nombre": "MiFood",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3697,7 +3719,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_166",
+      "id": "ES_MAP_167",
       "nombre": "OFFLOVIN",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3720,7 +3742,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_167",
+      "id": "ES_MAP_168",
       "nombre": "Fraktal Software",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3743,7 +3765,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_168",
+      "id": "ES_MAP_169",
       "nombre": "Coach Court",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3766,7 +3788,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_169",
+      "id": "ES_MAP_170",
       "nombre": "Misclub.es",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3789,7 +3811,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_170",
+      "id": "ES_MAP_171",
       "nombre": "SuperSocial",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3812,7 +3834,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_171",
+      "id": "ES_MAP_172",
       "nombre": "Project Robin",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3835,7 +3857,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_172",
+      "id": "ES_MAP_173",
       "nombre": "Upcars",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3858,7 +3880,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_173",
+      "id": "ES_MAP_174",
       "nombre": "Solvia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3881,7 +3903,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_174",
+      "id": "ES_MAP_175",
       "nombre": "Kylia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3904,7 +3926,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_175",
+      "id": "ES_MAP_176",
       "nombre": "LOVEOBSESSED",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3927,7 +3949,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_176",
+      "id": "ES_MAP_177",
       "nombre": "Anzy Home",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3950,7 +3972,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_177",
+      "id": "ES_MAP_178",
       "nombre": "ABNER",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3973,7 +3995,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_178",
+      "id": "ES_MAP_179",
       "nombre": "Versedia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -3996,7 +4018,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_179",
+      "id": "ES_MAP_180",
       "nombre": "Ace Serve",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4019,7 +4041,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_180",
+      "id": "ES_MAP_181",
       "nombre": "837CRAFTS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4042,7 +4064,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_181",
+      "id": "ES_MAP_182",
       "nombre": "Nexda",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4065,7 +4087,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_182",
+      "id": "ES_MAP_183",
       "nombre": "SymBiontics",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4088,7 +4110,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_183",
+      "id": "ES_MAP_184",
       "nombre": "FIBTRAY®",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4111,7 +4133,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_184",
+      "id": "ES_MAP_185",
       "nombre": "For You Print",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4134,7 +4156,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_185",
+      "id": "ES_MAP_186",
       "nombre": "Wellbeinn",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4157,7 +4179,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_186",
+      "id": "ES_MAP_187",
       "nombre": "Aurvex AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4180,7 +4202,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_187",
+      "id": "ES_MAP_188",
       "nombre": "Revista FIUM",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4203,7 +4225,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_188",
+      "id": "ES_MAP_189",
       "nombre": "ARP Certificate",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4226,7 +4248,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_189",
+      "id": "ES_MAP_190",
       "nombre": "Kora",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4249,7 +4271,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_190",
+      "id": "ES_MAP_191",
       "nombre": "Persianas Online",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4272,7 +4294,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_191",
+      "id": "ES_MAP_192",
       "nombre": "Pilotium",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4295,7 +4317,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_192",
+      "id": "ES_MAP_193",
       "nombre": "vonsel",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4318,7 +4340,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_193",
+      "id": "ES_MAP_194",
       "nombre": "Datawifi",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4341,7 +4363,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_194",
+      "id": "ES_MAP_195",
       "nombre": "X-Emotos",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4364,7 +4386,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_195",
+      "id": "ES_MAP_196",
       "nombre": "Windfit",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4387,7 +4409,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_196",
+      "id": "ES_MAP_197",
       "nombre": "Verdecer",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4410,7 +4432,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_197",
+      "id": "ES_MAP_198",
       "nombre": "Datadope",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4433,7 +4455,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_198",
+      "id": "ES_MAP_199",
       "nombre": "Ventor Innovations",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4456,7 +4478,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_199",
+      "id": "ES_MAP_200",
       "nombre": "TRATO",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4479,7 +4501,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_200",
+      "id": "ES_MAP_201",
       "nombre": "Aerth Labs",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4502,7 +4524,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_201",
+      "id": "ES_MAP_202",
       "nombre": "AdinHub",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4525,7 +4547,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_202",
+      "id": "ES_MAP_203",
       "nombre": "Systratec",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4548,7 +4570,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_203",
+      "id": "ES_MAP_204",
       "nombre": "Esquí sarrios",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4571,7 +4593,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_204",
+      "id": "ES_MAP_205",
       "nombre": "OTAI Akham",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4594,7 +4616,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_205",
+      "id": "ES_MAP_206",
       "nombre": "Golsmedia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4617,7 +4639,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_206",
+      "id": "ES_MAP_207",
       "nombre": "WatermelonCo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4640,7 +4662,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_207",
+      "id": "ES_MAP_208",
       "nombre": "Suplai Sales – IA para Distribuidores Inteligentes",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4663,7 +4685,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_208",
+      "id": "ES_MAP_209",
       "nombre": "Caos Brand",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4686,7 +4708,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_209",
+      "id": "ES_MAP_210",
       "nombre": "VYNE",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4709,7 +4731,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_210",
+      "id": "ES_MAP_211",
       "nombre": "Billber",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4732,7 +4754,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_211",
+      "id": "ES_MAP_212",
       "nombre": "VOONE",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4755,7 +4777,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_212",
+      "id": "ES_MAP_213",
       "nombre": "STILARO",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4778,7 +4800,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_213",
+      "id": "ES_MAP_214",
       "nombre": "A3D Building",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4801,7 +4823,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_214",
+      "id": "ES_MAP_215",
       "nombre": "CIS Robotics",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4824,7 +4846,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_215",
+      "id": "ES_MAP_216",
       "nombre": "SIYA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4847,7 +4869,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_216",
+      "id": "ES_MAP_217",
       "nombre": "HackBlock",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4870,7 +4892,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_217",
+      "id": "ES_MAP_218",
       "nombre": "Ploid AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4893,7 +4915,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_218",
+      "id": "ES_MAP_219",
       "nombre": "MOW",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4916,7 +4938,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_219",
+      "id": "ES_MAP_220",
       "nombre": "Singular Things",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4939,7 +4961,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_220",
+      "id": "ES_MAP_221",
       "nombre": "Picuco",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4962,7 +4984,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_221",
+      "id": "ES_MAP_222",
       "nombre": "Outs World",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -4985,7 +5007,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_222",
+      "id": "ES_MAP_223",
       "nombre": "TalentAds",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5008,7 +5030,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_223",
+      "id": "ES_MAP_224",
       "nombre": "QURE",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5031,7 +5053,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_224",
+      "id": "ES_MAP_225",
       "nombre": "Olorama Technology",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5054,7 +5076,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_225",
+      "id": "ES_MAP_226",
       "nombre": "Weekend Solutions",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5077,7 +5099,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_226",
+      "id": "ES_MAP_227",
       "nombre": "Obelance",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5100,7 +5122,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_227",
+      "id": "ES_MAP_228",
       "nombre": "Trika App",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5123,7 +5145,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_228",
+      "id": "ES_MAP_229",
       "nombre": "Sherpapp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5146,7 +5168,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_229",
+      "id": "ES_MAP_230",
       "nombre": "NasApp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5169,7 +5191,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_230",
+      "id": "ES_MAP_231",
       "nombre": "Saca",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5192,7 +5214,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_231",
+      "id": "ES_MAP_232",
       "nombre": "PanaVoIP",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5215,7 +5237,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_232",
+      "id": "ES_MAP_233",
       "nombre": "NanoFreeze Inc",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5238,7 +5260,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_233",
+      "id": "ES_MAP_234",
       "nombre": "MUTE Garage",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5261,7 +5283,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_234",
+      "id": "ES_MAP_235",
       "nombre": "Stadio",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5284,7 +5306,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_235",
+      "id": "ES_MAP_236",
       "nombre": "Monolegal",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5307,7 +5329,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_236",
+      "id": "ES_MAP_237",
       "nombre": "Escuelas Momento",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5330,7 +5352,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_237",
+      "id": "ES_MAP_238",
       "nombre": "Mobbiz",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5353,7 +5375,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_238",
+      "id": "ES_MAP_239",
       "nombre": "Mimosa Blu",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5376,7 +5398,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_239",
+      "id": "ES_MAP_240",
       "nombre": "Miinta",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5399,7 +5421,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_240",
+      "id": "ES_MAP_241",
       "nombre": "Tapstar",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5422,7 +5444,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_241",
+      "id": "ES_MAP_242",
       "nombre": "Midatec",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5445,7 +5467,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_242",
+      "id": "ES_MAP_243",
       "nombre": "ThinRemote",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5468,7 +5490,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_243",
+      "id": "ES_MAP_244",
       "nombre": "QCSolutions",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5491,7 +5513,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_244",
+      "id": "ES_MAP_245",
       "nombre": "Wemigo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5514,7 +5536,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_245",
+      "id": "ES_MAP_246",
       "nombre": "Marina García",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5537,7 +5559,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_246",
+      "id": "ES_MAP_247",
       "nombre": "Kensight",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5560,7 +5582,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_247",
+      "id": "ES_MAP_248",
       "nombre": "EnergyApp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5583,7 +5605,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_248",
+      "id": "ES_MAP_249",
       "nombre": "Noetia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5606,7 +5628,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_249",
+      "id": "ES_MAP_250",
       "nombre": "International Medicine Group",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5629,7 +5651,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_250",
+      "id": "ES_MAP_251",
       "nombre": "iaLicitaciones",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5652,7 +5674,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_251",
+      "id": "ES_MAP_252",
       "nombre": "Instrumentomania",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5675,7 +5697,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_252",
+      "id": "ES_MAP_253",
       "nombre": "hey! funding",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5698,7 +5720,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_253",
+      "id": "ES_MAP_254",
       "nombre": "Modoru Biotech",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5721,7 +5743,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_254",
+      "id": "ES_MAP_255",
       "nombre": "HistARy",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5744,7 +5766,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_255",
+      "id": "ES_MAP_256",
       "nombre": "DiscoRuta",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5767,7 +5789,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_256",
+      "id": "ES_MAP_257",
       "nombre": "LLUQUIIIIII",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5790,7 +5812,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_257",
+      "id": "ES_MAP_258",
       "nombre": "Bektor",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5813,7 +5835,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_258",
+      "id": "ES_MAP_259",
       "nombre": "Zerion",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5836,7 +5858,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_259",
+      "id": "ES_MAP_260",
       "nombre": "Autix",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5859,7 +5881,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_260",
+      "id": "ES_MAP_261",
       "nombre": "Griky",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5882,7 +5904,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_261",
+      "id": "ES_MAP_262",
       "nombre": "Metaqare",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5905,7 +5927,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_262",
+      "id": "ES_MAP_263",
       "nombre": "Functor",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5928,7 +5950,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_263",
+      "id": "ES_MAP_264",
       "nombre": "Sykah",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5951,7 +5973,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_264",
+      "id": "ES_MAP_265",
       "nombre": "KISEKI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5974,7 +5996,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_265",
+      "id": "ES_MAP_266",
       "nombre": "MagicPack",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -5997,7 +6019,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_266",
+      "id": "ES_MAP_267",
       "nombre": "Filmer",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6020,7 +6042,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_267",
+      "id": "ES_MAP_268",
       "nombre": "Gaia Camp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6043,7 +6065,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_268",
+      "id": "ES_MAP_269",
       "nombre": "Dentista ideal",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6066,7 +6088,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_269",
+      "id": "ES_MAP_270",
       "nombre": "Delego",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6089,7 +6111,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_270",
+      "id": "ES_MAP_271",
       "nombre": "Cumpleo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6112,7 +6134,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_271",
+      "id": "ES_MAP_272",
       "nombre": "Crecerank",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6135,7 +6157,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_272",
+      "id": "ES_MAP_273",
       "nombre": "Koltao",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6158,7 +6180,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_273",
+      "id": "ES_MAP_274",
       "nombre": "Farmagrow",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6181,7 +6203,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_274",
+      "id": "ES_MAP_275",
       "nombre": "Bueno’s Instaladores",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6204,7 +6226,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_275",
+      "id": "ES_MAP_276",
       "nombre": "GlobeArea",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6227,7 +6249,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_276",
+      "id": "ES_MAP_277",
       "nombre": "BRAMBAS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6250,7 +6272,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_277",
+      "id": "ES_MAP_278",
       "nombre": "Bonding",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6273,7 +6295,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_278",
+      "id": "ES_MAP_279",
       "nombre": "HRBlade",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6296,7 +6318,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_279",
+      "id": "ES_MAP_280",
       "nombre": "Algori",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6319,7 +6341,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_280",
+      "id": "ES_MAP_281",
       "nombre": "CoCircular",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6342,7 +6364,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_281",
+      "id": "ES_MAP_282",
       "nombre": "SendingBay",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6365,7 +6387,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_282",
+      "id": "ES_MAP_283",
       "nombre": "Aphlora",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6388,7 +6410,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_283",
+      "id": "ES_MAP_284",
       "nombre": "STCW cursos",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6411,7 +6433,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_284",
+      "id": "ES_MAP_285",
       "nombre": "LogisPro",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6434,7 +6456,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_285",
+      "id": "ES_MAP_286",
       "nombre": "SISMOS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6457,7 +6479,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_286",
+      "id": "ES_MAP_287",
       "nombre": "Sherpa",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6480,7 +6502,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_287",
+      "id": "ES_MAP_288",
       "nombre": "Select Store",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6503,7 +6525,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_288",
+      "id": "ES_MAP_289",
       "nombre": "Salesdep.ia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6526,7 +6548,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_289",
+      "id": "ES_MAP_290",
       "nombre": "Soquimat SpA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6549,7 +6571,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_290",
+      "id": "ES_MAP_291",
       "nombre": "RondoAI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6572,7 +6594,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_291",
+      "id": "ES_MAP_292",
       "nombre": "Pantallas LED Valencia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6595,7 +6617,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_292",
+      "id": "ES_MAP_293",
       "nombre": "Ritmo Studio",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6618,7 +6640,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_293",
+      "id": "ES_MAP_294",
       "nombre": "SolNow",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6641,7 +6663,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_294",
+      "id": "ES_MAP_295",
       "nombre": "SocialBreak",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6664,7 +6686,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_295",
+      "id": "ES_MAP_296",
       "nombre": "Remy",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6687,7 +6709,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_296",
+      "id": "ES_MAP_297",
       "nombre": "SmartCookie",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6710,7 +6732,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_297",
+      "id": "ES_MAP_298",
       "nombre": "REKO",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6733,7 +6755,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_298",
+      "id": "ES_MAP_299",
       "nombre": "Rating Sky",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6756,7 +6778,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_299",
+      "id": "ES_MAP_300",
       "nombre": "Otrebé",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6779,7 +6801,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_300",
+      "id": "ES_MAP_301",
       "nombre": "RYLTY MUSIC",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6802,7 +6824,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_301",
+      "id": "ES_MAP_302",
       "nombre": "Pronos AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6825,7 +6847,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_302",
+      "id": "ES_MAP_303",
       "nombre": "PRESENCIA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6848,7 +6870,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_303",
+      "id": "ES_MAP_304",
       "nombre": "OnPack",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6871,7 +6893,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_304",
+      "id": "ES_MAP_305",
       "nombre": "moviinn",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6894,7 +6916,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_305",
+      "id": "ES_MAP_306",
       "nombre": "MERÍA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6917,7 +6939,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_306",
+      "id": "ES_MAP_307",
       "nombre": "PANDA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6940,7 +6962,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_307",
+      "id": "ES_MAP_308",
       "nombre": "Mediterranean Routes",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6963,7 +6985,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_308",
+      "id": "ES_MAP_309",
       "nombre": "Minsenzia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -6986,7 +7008,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_309",
+      "id": "ES_MAP_310",
       "nombre": "Maska",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7009,7 +7031,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_310",
+      "id": "ES_MAP_311",
       "nombre": "Pong City",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7032,7 +7054,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_311",
+      "id": "ES_MAP_312",
       "nombre": "Mi dirección Europea (MDE)",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7055,7 +7077,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_312",
+      "id": "ES_MAP_313",
       "nombre": "MAS MAYOR TECH",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7078,7 +7100,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_313",
+      "id": "ES_MAP_314",
       "nombre": "PM Oposiciones",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7101,7 +7123,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_314",
+      "id": "ES_MAP_315",
       "nombre": "Lymon",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7124,7 +7146,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_315",
+      "id": "ES_MAP_316",
       "nombre": "LUYOA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7147,7 +7169,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_316",
+      "id": "ES_MAP_317",
       "nombre": "MEDUSA BAY",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7170,7 +7192,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_317",
+      "id": "ES_MAP_318",
       "nombre": "Onesto",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7193,7 +7215,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_318",
+      "id": "ES_MAP_319",
       "nombre": "LICENSEWARE",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7216,7 +7238,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_319",
+      "id": "ES_MAP_320",
       "nombre": "NOMAAK",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7239,7 +7261,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_320",
+      "id": "ES_MAP_321",
       "nombre": "Platypool",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7262,7 +7284,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_321",
+      "id": "ES_MAP_322",
       "nombre": "Niubiq",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7285,7 +7307,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_322",
+      "id": "ES_MAP_323",
       "nombre": "Zomai",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7308,7 +7330,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_323",
+      "id": "ES_MAP_324",
       "nombre": "Clodei",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7331,7 +7353,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_324",
+      "id": "ES_MAP_325",
       "nombre": "LaiaDesk",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7354,7 +7376,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_325",
+      "id": "ES_MAP_326",
       "nombre": "Muvail Systems",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7377,7 +7399,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_326",
+      "id": "ES_MAP_327",
       "nombre": "kliniKOS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7400,7 +7422,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_327",
+      "id": "ES_MAP_328",
       "nombre": "MURISANA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7423,7 +7445,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_328",
+      "id": "ES_MAP_329",
       "nombre": "Kämpe",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7446,7 +7468,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_329",
+      "id": "ES_MAP_330",
       "nombre": "Intake",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7469,7 +7491,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_330",
+      "id": "ES_MAP_331",
       "nombre": "Safefy",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7492,7 +7514,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_331",
+      "id": "ES_MAP_332",
       "nombre": "KALEIDOOK",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7515,7 +7537,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_332",
+      "id": "ES_MAP_333",
       "nombre": "BY ELENA CARRERA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7538,7 +7560,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_333",
+      "id": "ES_MAP_334",
       "nombre": "Scoutbasketball",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7561,7 +7583,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_334",
+      "id": "ES_MAP_335",
       "nombre": "GOODBYE MAMA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7584,7 +7606,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_335",
+      "id": "ES_MAP_336",
       "nombre": "Fintiq",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7607,7 +7629,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_336",
+      "id": "ES_MAP_337",
       "nombre": "Extensa",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7630,7 +7652,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_337",
+      "id": "ES_MAP_338",
       "nombre": "FARMAPILOT",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7653,7 +7675,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_338",
+      "id": "ES_MAP_339",
       "nombre": "Stooner",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7676,7 +7698,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_339",
+      "id": "ES_MAP_340",
       "nombre": "ExpertVision AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7699,7 +7721,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_340",
+      "id": "ES_MAP_341",
       "nombre": "El Workshop",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7722,7 +7744,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_341",
+      "id": "ES_MAP_342",
       "nombre": "Hander VET",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7745,7 +7767,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_342",
+      "id": "ES_MAP_343",
       "nombre": "SUNXY",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7768,7 +7790,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_343",
+      "id": "ES_MAP_344",
       "nombre": "Gooers",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7791,7 +7813,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_344",
+      "id": "ES_MAP_345",
       "nombre": "Beetrics",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7814,7 +7836,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_345",
+      "id": "ES_MAP_346",
       "nombre": "Ekanite",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7837,7 +7859,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_346",
+      "id": "ES_MAP_347",
       "nombre": "Funeral System",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7860,7 +7882,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_347",
+      "id": "ES_MAP_348",
       "nombre": "Educ.IA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7883,7 +7905,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_348",
+      "id": "ES_MAP_349",
       "nombre": "DEUS Crate",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7906,7 +7928,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_349",
+      "id": "ES_MAP_350",
       "nombre": "LUP",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7929,7 +7951,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_350",
+      "id": "ES_MAP_351",
       "nombre": "HybridWod",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7952,7 +7974,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_351",
+      "id": "ES_MAP_352",
       "nombre": "Envezdeflores",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7975,7 +7997,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_352",
+      "id": "ES_MAP_353",
       "nombre": "FORIDER",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -7998,7 +8020,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_353",
+      "id": "ES_MAP_354",
       "nombre": "Brainboost",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8021,7 +8043,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_354",
+      "id": "ES_MAP_355",
       "nombre": "Decomind",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8044,7 +8066,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_355",
+      "id": "ES_MAP_356",
       "nombre": "Happyideas",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8067,7 +8089,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_356",
+      "id": "ES_MAP_357",
       "nombre": "dataker",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8090,7 +8112,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_357",
+      "id": "ES_MAP_358",
       "nombre": "BCAPP",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8113,7 +8135,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_358",
+      "id": "ES_MAP_359",
       "nombre": "Babybelegal",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8136,7 +8158,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_359",
+      "id": "ES_MAP_360",
       "nombre": "Avium",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8159,7 +8181,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_360",
+      "id": "ES_MAP_361",
       "nombre": "AulaPay",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8182,7 +8204,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_361",
+      "id": "ES_MAP_362",
       "nombre": "TORRICAMINOS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8205,7 +8227,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_362",
+      "id": "ES_MAP_363",
       "nombre": "FORGATE",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8228,7 +8250,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_363",
+      "id": "ES_MAP_364",
       "nombre": "Limbium",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8251,7 +8273,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_364",
+      "id": "ES_MAP_365",
       "nombre": "Datablocks",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8274,7 +8296,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_365",
+      "id": "ES_MAP_366",
       "nombre": "MystherAI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8297,7 +8319,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_366",
+      "id": "ES_MAP_367",
       "nombre": "ZapUp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8320,7 +8342,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_367",
+      "id": "ES_MAP_368",
       "nombre": "DARWIN Biomed",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8343,7 +8365,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_368",
+      "id": "ES_MAP_369",
       "nombre": "Wazoo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8366,7 +8388,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_369",
+      "id": "ES_MAP_370",
       "nombre": "ARTIMARK",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8389,7 +8411,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_370",
+      "id": "ES_MAP_371",
       "nombre": "Anthale",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8412,7 +8434,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_371",
+      "id": "ES_MAP_372",
       "nombre": "AMAPOLA LAB",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8435,7 +8457,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_372",
+      "id": "ES_MAP_373",
       "nombre": "Aiscopia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8458,7 +8480,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_373",
+      "id": "ES_MAP_374",
       "nombre": "HomeDock OS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8481,7 +8503,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_374",
+      "id": "ES_MAP_375",
       "nombre": "HealthMate",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8504,7 +8526,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_375",
+      "id": "ES_MAP_376",
       "nombre": "CORINTIA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8527,7 +8549,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_376",
+      "id": "ES_MAP_377",
       "nombre": "Voira",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8550,7 +8572,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_377",
+      "id": "ES_MAP_378",
       "nombre": "ROA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8573,7 +8595,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_378",
+      "id": "ES_MAP_379",
       "nombre": "Cool Pets",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8596,7 +8618,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_379",
+      "id": "ES_MAP_380",
       "nombre": "Enetres",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8619,7 +8641,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_380",
+      "id": "ES_MAP_381",
       "nombre": "Flynspire",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8642,7 +8664,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_381",
+      "id": "ES_MAP_382",
       "nombre": "Civitphone",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8665,7 +8687,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_382",
+      "id": "ES_MAP_383",
       "nombre": "CISEC",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8688,7 +8710,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_383",
+      "id": "ES_MAP_384",
       "nombre": "VEVIPRO",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8711,7 +8733,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_384",
+      "id": "ES_MAP_385",
       "nombre": "Casita In Spain",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8734,7 +8756,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_385",
+      "id": "ES_MAP_386",
       "nombre": "Unidema",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8757,7 +8779,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_386",
+      "id": "ES_MAP_387",
       "nombre": "Brandy&Co",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8780,7 +8802,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_387",
+      "id": "ES_MAP_388",
       "nombre": "banAIna Solution",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8803,7 +8825,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_388",
+      "id": "ES_MAP_389",
       "nombre": "BONNEE",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8826,7 +8848,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_389",
+      "id": "ES_MAP_390",
       "nombre": "TU ROPA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8849,7 +8871,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_390",
+      "id": "ES_MAP_391",
       "nombre": "Cadabit",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8872,7 +8894,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_391",
+      "id": "ES_MAP_392",
       "nombre": "KONKLUA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8895,7 +8917,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_392",
+      "id": "ES_MAP_393",
       "nombre": "Viads Advertising",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8918,7 +8940,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_393",
+      "id": "ES_MAP_394",
       "nombre": "Proppi",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8941,7 +8963,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_394",
+      "id": "ES_MAP_395",
       "nombre": "beLASAI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8964,7 +8986,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_395",
+      "id": "ES_MAP_396",
       "nombre": "Caldra",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -8987,7 +9009,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_396",
+      "id": "ES_MAP_397",
       "nombre": "Go Mate",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9010,7 +9032,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_397",
+      "id": "ES_MAP_398",
       "nombre": "Nidus",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9033,7 +9055,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_398",
+      "id": "ES_MAP_399",
       "nombre": "Sepiia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9056,7 +9078,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_399",
+      "id": "ES_MAP_400",
       "nombre": "Gana Energía",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9079,7 +9101,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_400",
+      "id": "ES_MAP_401",
       "nombre": "Holafly",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9102,7 +9124,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_401",
+      "id": "ES_MAP_402",
       "nombre": "AISUPPLY",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9125,7 +9147,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_402",
+      "id": "ES_MAP_403",
       "nombre": "Evergreen Recycling",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9148,7 +9170,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_403",
+      "id": "ES_MAP_404",
       "nombre": "Iwaky",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9171,7 +9193,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_404",
+      "id": "ES_MAP_405",
       "nombre": "Zaindari",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9194,7 +9216,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_405",
+      "id": "ES_MAP_406",
       "nombre": "Totenart.com",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9217,7 +9239,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_406",
+      "id": "ES_MAP_407",
       "nombre": "MindChef",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9240,7 +9262,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_407",
+      "id": "ES_MAP_408",
       "nombre": "CRS Protection",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9263,7 +9285,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_408",
+      "id": "ES_MAP_409",
       "nombre": "Bold Factory",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9286,7 +9308,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_409",
+      "id": "ES_MAP_410",
       "nombre": "PASALY",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9309,7 +9331,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_410",
+      "id": "ES_MAP_411",
       "nombre": "Footbik",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9332,7 +9354,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_411",
+      "id": "ES_MAP_412",
       "nombre": "SpainU",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9355,7 +9377,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_412",
+      "id": "ES_MAP_413",
       "nombre": "Wesolving Finance, S.L.",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9378,7 +9400,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_413",
+      "id": "ES_MAP_414",
       "nombre": "ChatPol",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9401,7 +9423,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_414",
+      "id": "ES_MAP_415",
       "nombre": "GalgoSheets",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9424,7 +9446,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_415",
+      "id": "ES_MAP_416",
       "nombre": "PERTICAS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9447,7 +9469,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_416",
+      "id": "ES_MAP_417",
       "nombre": "Kaimok Design",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9470,7 +9492,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_417",
+      "id": "ES_MAP_418",
       "nombre": "Circu",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9493,7 +9515,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_418",
+      "id": "ES_MAP_419",
       "nombre": "tQel",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9516,7 +9538,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_419",
+      "id": "ES_MAP_420",
       "nombre": "Vinkova",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9539,7 +9561,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_420",
+      "id": "ES_MAP_421",
       "nombre": "Trucking Innovation",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9562,7 +9584,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_421",
+      "id": "ES_MAP_422",
       "nombre": "muntatges ximo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9585,7 +9607,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_422",
+      "id": "ES_MAP_423",
       "nombre": "Cargamos",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9608,7 +9630,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_423",
+      "id": "ES_MAP_424",
       "nombre": "ODELYNE TECHNOLOGY",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9631,7 +9653,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_424",
+      "id": "ES_MAP_425",
       "nombre": "BeAmbassador",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9654,7 +9676,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_425",
+      "id": "ES_MAP_426",
       "nombre": "MAS EVENTS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9677,7 +9699,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_426",
+      "id": "ES_MAP_427",
       "nombre": "IONLY",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9700,7 +9722,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_427",
+      "id": "ES_MAP_428",
       "nombre": "Nexus",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9723,7 +9745,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_428",
+      "id": "ES_MAP_429",
       "nombre": "Archivo Final",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9746,7 +9768,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_429",
+      "id": "ES_MAP_430",
       "nombre": "Puebli Conecta",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9769,7 +9791,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_430",
+      "id": "ES_MAP_431",
       "nombre": "futbolbase.tv",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9792,7 +9814,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_431",
+      "id": "ES_MAP_432",
       "nombre": "Finne",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9815,7 +9837,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_432",
+      "id": "ES_MAP_433",
       "nombre": "Oona",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9838,7 +9860,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_433",
+      "id": "ES_MAP_434",
       "nombre": "STR Drones",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9861,7 +9883,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_434",
+      "id": "ES_MAP_435",
       "nombre": "Rescrito",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9884,7 +9906,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_435",
+      "id": "ES_MAP_436",
       "nombre": "Soulei",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9907,7 +9929,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_436",
+      "id": "ES_MAP_437",
       "nombre": "Northern Spain Travel",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9930,7 +9952,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_437",
+      "id": "ES_MAP_438",
       "nombre": "Alder Lab",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9953,7 +9975,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_438",
+      "id": "ES_MAP_439",
       "nombre": "Scope AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9976,7 +9998,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_439",
+      "id": "ES_MAP_440",
       "nombre": "Kode",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -9999,7 +10021,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_440",
+      "id": "ES_MAP_441",
       "nombre": "MENTOOR",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10022,7 +10044,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_441",
+      "id": "ES_MAP_442",
       "nombre": "ProMec 3D",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10045,7 +10067,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_442",
+      "id": "ES_MAP_443",
       "nombre": "Airway Shield",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10068,7 +10090,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_443",
+      "id": "ES_MAP_444",
       "nombre": "GoToGoal",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10091,7 +10113,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_444",
+      "id": "ES_MAP_445",
       "nombre": "Eventuy",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10114,7 +10136,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_445",
+      "id": "ES_MAP_446",
       "nombre": "RIDE-ON Riders & Mechanics",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10137,7 +10159,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_446",
+      "id": "ES_MAP_447",
       "nombre": "Origrip",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10160,7 +10182,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_447",
+      "id": "ES_MAP_448",
       "nombre": "Equanima",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10183,7 +10205,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_448",
+      "id": "ES_MAP_449",
       "nombre": "Veiko",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10206,7 +10228,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_449",
+      "id": "ES_MAP_450",
       "nombre": "Ola Creators",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10229,7 +10251,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_450",
+      "id": "ES_MAP_451",
       "nombre": "Jimmy Lies",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10252,7 +10274,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_451",
+      "id": "ES_MAP_452",
       "nombre": "FromageClub",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10275,7 +10297,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_452",
+      "id": "ES_MAP_453",
       "nombre": "MARNIFIC",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10298,7 +10320,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_453",
+      "id": "ES_MAP_454",
       "nombre": "Alpha Rho Technologies",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10321,7 +10343,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_454",
+      "id": "ES_MAP_455",
       "nombre": "Tipi",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10344,7 +10366,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_455",
+      "id": "ES_MAP_456",
       "nombre": "Galatea Jewelry",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10367,7 +10389,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_456",
+      "id": "ES_MAP_457",
       "nombre": "Tu Trámite Fácil",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10390,7 +10412,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_457",
+      "id": "ES_MAP_458",
       "nombre": "PLOOT.AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10413,7 +10435,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_458",
+      "id": "ES_MAP_459",
       "nombre": "Kids&Clouds",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10436,7 +10458,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_459",
+      "id": "ES_MAP_460",
       "nombre": "Payload",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10459,7 +10481,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_460",
+      "id": "ES_MAP_461",
       "nombre": "TRABEM HEALTH",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10482,7 +10504,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_461",
+      "id": "ES_MAP_462",
       "nombre": "SOLUX PROTECCION SOLAR",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10505,7 +10527,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_462",
+      "id": "ES_MAP_463",
       "nombre": "Wild Rain Cosmetics",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10528,7 +10550,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_463",
+      "id": "ES_MAP_464",
       "nombre": "MUNÉ",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10551,7 +10573,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_464",
+      "id": "ES_MAP_465",
       "nombre": "KOWIIK",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10574,7 +10596,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_465",
+      "id": "ES_MAP_466",
       "nombre": "Koopey Club",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10597,7 +10619,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_466",
+      "id": "ES_MAP_467",
       "nombre": "OnePool",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10620,7 +10642,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_467",
+      "id": "ES_MAP_468",
       "nombre": "GBTC FINANCE",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10643,7 +10665,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_468",
+      "id": "ES_MAP_469",
       "nombre": "Papira Club",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10666,7 +10688,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_469",
+      "id": "ES_MAP_470",
       "nombre": "Showee",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10689,7 +10711,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_470",
+      "id": "ES_MAP_471",
       "nombre": "Vet2Go",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10712,7 +10734,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_471",
+      "id": "ES_MAP_472",
       "nombre": "SportCity",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10735,7 +10757,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_472",
+      "id": "ES_MAP_473",
       "nombre": "LERIUM",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10758,7 +10780,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_473",
+      "id": "ES_MAP_474",
       "nombre": "Quelton",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10781,7 +10803,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_474",
+      "id": "ES_MAP_475",
       "nombre": "TuParty",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10804,7 +10826,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_475",
+      "id": "ES_MAP_476",
       "nombre": "Vulnerabbit",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10827,7 +10849,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_476",
+      "id": "ES_MAP_477",
       "nombre": "Spanish is cool",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10850,7 +10872,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_477",
+      "id": "ES_MAP_478",
       "nombre": "ROLA Music",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10873,7 +10895,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_478",
+      "id": "ES_MAP_479",
       "nombre": "Nexi Health",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10896,7 +10918,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_479",
+      "id": "ES_MAP_480",
       "nombre": "Scennio",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10919,7 +10941,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_480",
+      "id": "ES_MAP_481",
       "nombre": "OPOSPILLS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10942,7 +10964,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_481",
+      "id": "ES_MAP_482",
       "nombre": "MATCH biosystems",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10965,7 +10987,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_482",
+      "id": "ES_MAP_483",
       "nombre": "ODAS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -10988,7 +11010,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_483",
+      "id": "ES_MAP_484",
       "nombre": "BDEBRUNO",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11011,7 +11033,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_484",
+      "id": "ES_MAP_485",
       "nombre": "Cartonlab",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11034,7 +11056,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_485",
+      "id": "ES_MAP_486",
       "nombre": "INGLESPOL",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11057,7 +11079,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_486",
+      "id": "ES_MAP_487",
       "nombre": "tuki.fm",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11080,7 +11102,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_487",
+      "id": "ES_MAP_488",
       "nombre": "CANTERA DE EMPRESAS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11103,7 +11125,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_488",
+      "id": "ES_MAP_489",
       "nombre": "treintamástreinta",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11126,7 +11148,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_489",
+      "id": "ES_MAP_490",
       "nombre": "Pandox",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11149,7 +11171,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_490",
+      "id": "ES_MAP_491",
       "nombre": "UXPay Solutions",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11172,7 +11194,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_491",
+      "id": "ES_MAP_492",
       "nombre": "HeyThalia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11195,7 +11217,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_492",
+      "id": "ES_MAP_493",
       "nombre": "Puchades",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11218,7 +11240,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_493",
+      "id": "ES_MAP_494",
       "nombre": "Veriveri",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11241,7 +11263,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_494",
+      "id": "ES_MAP_495",
       "nombre": "Savvy Tech Hotels",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11264,7 +11286,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_495",
+      "id": "ES_MAP_496",
       "nombre": "Dipcioso",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11287,7 +11309,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_496",
+      "id": "ES_MAP_497",
       "nombre": "ENARTI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11310,7 +11332,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_497",
+      "id": "ES_MAP_498",
       "nombre": "Bronze",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11333,7 +11355,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_498",
+      "id": "ES_MAP_499",
       "nombre": "Jurium",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11356,7 +11378,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_499",
+      "id": "ES_MAP_500",
       "nombre": "AsFIn",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11379,7 +11401,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_500",
+      "id": "ES_MAP_501",
       "nombre": "Climind",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11402,7 +11424,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_501",
+      "id": "ES_MAP_502",
       "nombre": "ALIO ENERGIA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11425,7 +11447,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_502",
+      "id": "ES_MAP_503",
       "nombre": "Hundred",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11448,7 +11470,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_503",
+      "id": "ES_MAP_504",
       "nombre": "BusUp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11471,7 +11493,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_504",
+      "id": "ES_MAP_505",
       "nombre": "Shakers",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11494,7 +11516,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_505",
+      "id": "ES_MAP_506",
       "nombre": "Singularu",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11517,7 +11539,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_506",
+      "id": "ES_MAP_507",
       "nombre": "Smileat",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11540,7 +11562,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_507",
+      "id": "ES_MAP_508",
       "nombre": "Waynabox",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11563,7 +11585,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_508",
+      "id": "ES_MAP_509",
       "nombre": "Zapato Feroz",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11586,7 +11608,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_509",
+      "id": "ES_MAP_510",
       "nombre": "flowww",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11609,7 +11631,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_510",
+      "id": "ES_MAP_511",
       "nombre": "Dcycle",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11632,7 +11654,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_511",
+      "id": "ES_MAP_512",
       "nombre": "Flip Flow",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11655,7 +11677,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_512",
+      "id": "ES_MAP_513",
       "nombre": "Saigu Cosmetics",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11678,7 +11700,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_513",
+      "id": "ES_MAP_514",
       "nombre": "Pompeii",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11701,7 +11723,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_514",
+      "id": "ES_MAP_515",
       "nombre": "Skin Molecule X",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11724,7 +11746,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_515",
+      "id": "ES_MAP_516",
       "nombre": "Imperia SCM",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11747,7 +11769,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_516",
+      "id": "ES_MAP_517",
       "nombre": "Fourvenues",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11770,7 +11792,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_517",
+      "id": "ES_MAP_518",
       "nombre": "Del Poble",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11793,7 +11815,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_518",
+      "id": "ES_MAP_519",
       "nombre": "Stally",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11816,7 +11838,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_519",
+      "id": "ES_MAP_520",
       "nombre": "RIDE PETAL",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11839,7 +11861,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_520",
+      "id": "ES_MAP_521",
       "nombre": "Ballify",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11862,7 +11884,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_521",
+      "id": "ES_MAP_522",
       "nombre": "I Love Ferry",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11885,7 +11907,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_522",
+      "id": "ES_MAP_523",
       "nombre": "CHERUBINA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11908,7 +11930,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_523",
+      "id": "ES_MAP_524",
       "nombre": "Nexa",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11931,7 +11953,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_524",
+      "id": "ES_MAP_525",
       "nombre": "ADN CANINO",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11954,7 +11976,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_525",
+      "id": "ES_MAP_526",
       "nombre": "Raw Coffee",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -11977,7 +11999,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_526",
+      "id": "ES_MAP_527",
       "nombre": "NovaHiring",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12000,7 +12022,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_527",
+      "id": "ES_MAP_528",
       "nombre": "EVenergía",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12023,7 +12045,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_528",
+      "id": "ES_MAP_529",
       "nombre": "Volup",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12046,7 +12068,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_529",
+      "id": "ES_MAP_530",
       "nombre": "Azulblanco Bagno",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12069,7 +12091,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_530",
+      "id": "ES_MAP_531",
       "nombre": "Profes Nómadas",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12092,7 +12114,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_531",
+      "id": "ES_MAP_532",
       "nombre": "Colorai",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12115,7 +12137,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_532",
+      "id": "ES_MAP_533",
       "nombre": "Futura Tickets",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12138,7 +12160,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_533",
+      "id": "ES_MAP_534",
       "nombre": "ruit",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12161,7 +12183,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_534",
+      "id": "ES_MAP_535",
       "nombre": "DataQu",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12184,7 +12206,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_535",
+      "id": "ES_MAP_536",
       "nombre": "Cuico Health",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12207,7 +12229,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_536",
+      "id": "ES_MAP_537",
       "nombre": "Preciso",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12230,7 +12252,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_537",
+      "id": "ES_MAP_538",
       "nombre": "Tetsuo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12253,7 +12275,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_538",
+      "id": "ES_MAP_539",
       "nombre": "Massa Greens",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12276,7 +12298,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_539",
+      "id": "ES_MAP_540",
       "nombre": "DVELAS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12299,7 +12321,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_540",
+      "id": "ES_MAP_541",
       "nombre": "Smusix",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12322,7 +12344,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_541",
+      "id": "ES_MAP_542",
       "nombre": "Querubin Bordado",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12345,7 +12367,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_542",
+      "id": "ES_MAP_543",
       "nombre": "KeepCool",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12368,7 +12390,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_543",
+      "id": "ES_MAP_544",
       "nombre": "Ainovis",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12391,7 +12413,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_544",
+      "id": "ES_MAP_545",
       "nombre": "PideFácil",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12414,7 +12436,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_545",
+      "id": "ES_MAP_546",
       "nombre": "RedEco",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12437,7 +12459,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_546",
+      "id": "ES_MAP_547",
       "nombre": "Signos IoT",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12460,7 +12482,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_547",
+      "id": "ES_MAP_548",
       "nombre": "TerraceLab",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12483,7 +12505,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_548",
+      "id": "ES_MAP_549",
       "nombre": "Virtua Broker",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12506,7 +12528,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_549",
+      "id": "ES_MAP_550",
       "nombre": "Mensajero Digital – Nexafirma",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12529,7 +12551,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_550",
+      "id": "ES_MAP_551",
       "nombre": "Zoundroom",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12552,7 +12574,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_551",
+      "id": "ES_MAP_552",
       "nombre": "Samo Sports",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12575,7 +12597,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_552",
+      "id": "ES_MAP_553",
       "nombre": "Labia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12598,7 +12620,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_553",
+      "id": "ES_MAP_554",
       "nombre": "Coliviner",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12621,7 +12643,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_554",
+      "id": "ES_MAP_555",
       "nombre": "Hangover of Fashion",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12644,7 +12666,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_555",
+      "id": "ES_MAP_556",
       "nombre": "Plaspy",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12667,7 +12689,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_556",
+      "id": "ES_MAP_557",
       "nombre": "Geoleads",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12690,7 +12712,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_557",
+      "id": "ES_MAP_558",
       "nombre": "Agrointel",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12713,7 +12735,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_558",
+      "id": "ES_MAP_559",
       "nombre": "Maat Impact",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12736,7 +12758,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_559",
+      "id": "ES_MAP_560",
       "nombre": "Jaippy",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12759,7 +12781,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_560",
+      "id": "ES_MAP_561",
       "nombre": "Amiqa Tech",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12782,7 +12804,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_561",
+      "id": "ES_MAP_562",
       "nombre": "Fitai Labs",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12805,7 +12827,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_562",
+      "id": "ES_MAP_563",
       "nombre": "Friendog Labs",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12828,7 +12850,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_563",
+      "id": "ES_MAP_564",
       "nombre": "Liceia. ai",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12851,7 +12873,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_564",
+      "id": "ES_MAP_565",
       "nombre": "Bewoman360",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12874,7 +12896,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_565",
+      "id": "ES_MAP_566",
       "nombre": "IGM Facilities Management",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12897,7 +12919,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_566",
+      "id": "ES_MAP_567",
       "nombre": "Moradai",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12920,7 +12942,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_567",
+      "id": "ES_MAP_568",
       "nombre": "Vico",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12943,7 +12965,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_568",
+      "id": "ES_MAP_569",
       "nombre": "Roomeo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12966,7 +12988,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_569",
+      "id": "ES_MAP_570",
       "nombre": "Neety",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -12989,7 +13011,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_570",
+      "id": "ES_MAP_571",
       "nombre": "Biotasmart",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13012,7 +13034,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_571",
+      "id": "ES_MAP_572",
       "nombre": "CaranvaSports",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13035,7 +13057,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_572",
+      "id": "ES_MAP_573",
       "nombre": "Ocbo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13058,7 +13080,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_573",
+      "id": "ES_MAP_574",
       "nombre": "Tokencrowd",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13081,7 +13103,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_574",
+      "id": "ES_MAP_575",
       "nombre": "EASEC",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13104,7 +13126,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_575",
+      "id": "ES_MAP_576",
       "nombre": "Hi Beauty",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13127,7 +13149,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_576",
+      "id": "ES_MAP_577",
       "nombre": "Encuentra tu Fisio",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13150,7 +13172,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_577",
+      "id": "ES_MAP_578",
       "nombre": "Mydance",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13173,7 +13195,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_578",
+      "id": "ES_MAP_579",
       "nombre": "Vandalstop",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13196,7 +13218,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_579",
+      "id": "ES_MAP_580",
       "nombre": "Elevall Grúas",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13219,7 +13241,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_580",
+      "id": "ES_MAP_581",
       "nombre": "ELdeS",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13242,7 +13264,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_581",
+      "id": "ES_MAP_582",
       "nombre": "Fliinow",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13265,7 +13287,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_582",
+      "id": "ES_MAP_583",
       "nombre": "HERMES",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13288,7 +13310,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_583",
+      "id": "ES_MAP_584",
       "nombre": "Gradhoc",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13311,7 +13333,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_584",
+      "id": "ES_MAP_585",
       "nombre": "FETĒN",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13334,7 +13356,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_585",
+      "id": "ES_MAP_586",
       "nombre": "Nob 166",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13357,7 +13379,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_586",
+      "id": "ES_MAP_587",
       "nombre": "Alaska Circular",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13380,7 +13402,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_587",
+      "id": "ES_MAP_588",
       "nombre": "Sanicoach",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13403,7 +13425,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_588",
+      "id": "ES_MAP_589",
       "nombre": "Life Challenge",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13426,7 +13448,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_589",
+      "id": "ES_MAP_590",
       "nombre": "CodeCrypto",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13449,7 +13471,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_590",
+      "id": "ES_MAP_591",
       "nombre": "Tattoonie",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13472,7 +13494,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_591",
+      "id": "ES_MAP_592",
       "nombre": "Dialgo (antes Carton)",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13495,7 +13517,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_592",
+      "id": "ES_MAP_593",
       "nombre": "Onorato AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13518,7 +13540,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_593",
+      "id": "ES_MAP_594",
       "nombre": "Hotlist",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13541,7 +13563,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_594",
+      "id": "ES_MAP_595",
       "nombre": "TailorDoc",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13564,7 +13586,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_595",
+      "id": "ES_MAP_596",
       "nombre": "Bubbl3s",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13587,7 +13609,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_596",
+      "id": "ES_MAP_597",
       "nombre": "Portales Ocho",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13610,7 +13632,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_597",
+      "id": "ES_MAP_598",
       "nombre": "Archiff",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13633,7 +13655,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_598",
+      "id": "ES_MAP_599",
       "nombre": "Hodrop",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13656,7 +13678,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_599",
+      "id": "ES_MAP_600",
       "nombre": "Madrid Content School",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13679,7 +13701,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_600",
+      "id": "ES_MAP_601",
       "nombre": "Bodhi",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13702,7 +13724,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_601",
+      "id": "ES_MAP_602",
       "nombre": "Yorsio",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13725,7 +13747,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_602",
+      "id": "ES_MAP_603",
       "nombre": "World Challenge Game",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13748,7 +13770,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_603",
+      "id": "ES_MAP_604",
       "nombre": "Bujia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13771,7 +13793,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_604",
+      "id": "ES_MAP_605",
       "nombre": "Auth4Art",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13794,7 +13816,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_605",
+      "id": "ES_MAP_606",
       "nombre": "Wend",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13817,7 +13839,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_606",
+      "id": "ES_MAP_607",
       "nombre": "Oxinity",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13840,7 +13862,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_607",
+      "id": "ES_MAP_608",
       "nombre": "Omek Biotech",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13863,7 +13885,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_608",
+      "id": "ES_MAP_609",
       "nombre": "Clover",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13886,7 +13908,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_609",
+      "id": "ES_MAP_610",
       "nombre": "Mube",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13909,7 +13931,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_610",
+      "id": "ES_MAP_611",
       "nombre": "WeSpeak",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13932,7 +13954,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_611",
+      "id": "ES_MAP_612",
       "nombre": "LetterBucket",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13955,7 +13977,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_612",
+      "id": "ES_MAP_613",
       "nombre": "Sopa",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -13978,7 +14000,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_613",
+      "id": "ES_MAP_614",
       "nombre": "StockerAI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14001,7 +14023,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_614",
+      "id": "ES_MAP_615",
       "nombre": "Oxygen Gaming",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14024,7 +14046,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_615",
+      "id": "ES_MAP_616",
       "nombre": "Instituto Seguridad y Futuro",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14047,7 +14069,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_616",
+      "id": "ES_MAP_617",
       "nombre": "CraniaMed",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14070,7 +14092,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_617",
+      "id": "ES_MAP_618",
       "nombre": "Fastfest",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14093,7 +14115,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_618",
+      "id": "ES_MAP_619",
       "nombre": "Kodikas Developers",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14116,7 +14138,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_619",
+      "id": "ES_MAP_620",
       "nombre": "Tekocino",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14139,7 +14161,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_620",
+      "id": "ES_MAP_621",
       "nombre": "Hutrit",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14162,7 +14184,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_621",
+      "id": "ES_MAP_622",
       "nombre": "Masco Beauty",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14185,7 +14207,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_622",
+      "id": "ES_MAP_623",
       "nombre": "Balteus",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14208,7 +14230,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_623",
+      "id": "ES_MAP_624",
       "nombre": "The Truth",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14231,7 +14253,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_624",
+      "id": "ES_MAP_625",
       "nombre": "Kpophub",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14254,7 +14276,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_625",
+      "id": "ES_MAP_626",
       "nombre": "Simbionte",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14277,7 +14299,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_626",
+      "id": "ES_MAP_627",
       "nombre": "Healmind",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14300,7 +14322,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_627",
+      "id": "ES_MAP_628",
       "nombre": "matil",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14323,7 +14345,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_628",
+      "id": "ES_MAP_629",
       "nombre": "TU ARROCERO",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14346,7 +14368,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_629",
+      "id": "ES_MAP_630",
       "nombre": "Testualia",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14369,7 +14391,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_630",
+      "id": "ES_MAP_631",
       "nombre": "Sumar Inversión",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14392,7 +14414,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_631",
+      "id": "ES_MAP_632",
       "nombre": "FixUP!",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14415,7 +14437,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_632",
+      "id": "ES_MAP_633",
       "nombre": "Kenko Imalytics",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14438,7 +14460,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_633",
+      "id": "ES_MAP_634",
       "nombre": "Bioinfile",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14461,7 +14483,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_634",
+      "id": "ES_MAP_635",
       "nombre": "Dataris",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14484,7 +14506,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_635",
+      "id": "ES_MAP_636",
       "nombre": "Tu Plaza Oposiciones",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14507,7 +14529,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_636",
+      "id": "ES_MAP_637",
       "nombre": "La Diez Milanesa",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14530,7 +14552,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_637",
+      "id": "ES_MAP_638",
       "nombre": "LEMA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14553,7 +14575,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_638",
+      "id": "ES_MAP_639",
       "nombre": "Additium 3D",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14576,7 +14598,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_639",
+      "id": "ES_MAP_640",
       "nombre": "Sobox Sotre",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14599,7 +14621,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_640",
+      "id": "ES_MAP_641",
       "nombre": "Inertial",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14622,7 +14644,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_641",
+      "id": "ES_MAP_642",
       "nombre": "CatalogueFlow",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14645,7 +14667,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_642",
+      "id": "ES_MAP_643",
       "nombre": "Tryners",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14668,7 +14690,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_643",
+      "id": "ES_MAP_644",
       "nombre": "NeuroBlock",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14691,7 +14713,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_644",
+      "id": "ES_MAP_645",
       "nombre": "Marinerob",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14714,7 +14736,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_645",
+      "id": "ES_MAP_646",
       "nombre": "SCIENTISTS360",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14737,7 +14759,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_646",
+      "id": "ES_MAP_647",
       "nombre": "PsAIcoTools",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14760,7 +14782,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_647",
+      "id": "ES_MAP_648",
       "nombre": "MyUrbanScoot",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14783,7 +14805,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_648",
+      "id": "ES_MAP_649",
       "nombre": "Eara",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14806,7 +14828,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_649",
+      "id": "ES_MAP_650",
       "nombre": "Wilapp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14829,7 +14851,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_650",
+      "id": "ES_MAP_651",
       "nombre": "Muemue Home",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14852,7 +14874,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_651",
+      "id": "ES_MAP_652",
       "nombre": "Komvo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14875,7 +14897,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_652",
+      "id": "ES_MAP_653",
       "nombre": "HASLAP",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14898,7 +14920,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_653",
+      "id": "ES_MAP_654",
       "nombre": "Stamp",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14921,7 +14943,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_654",
+      "id": "ES_MAP_655",
       "nombre": "Wedify",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14944,7 +14966,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_655",
+      "id": "ES_MAP_656",
       "nombre": "QuantumDrive",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14967,7 +14989,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_656",
+      "id": "ES_MAP_657",
       "nombre": "Instalzeco",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -14990,7 +15012,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_657",
+      "id": "ES_MAP_658",
       "nombre": "Mind Makers",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15013,7 +15035,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_658",
+      "id": "ES_MAP_659",
       "nombre": "Nextbit",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15036,7 +15058,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_659",
+      "id": "ES_MAP_660",
       "nombre": "Projectum",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15059,7 +15081,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_660",
+      "id": "ES_MAP_661",
       "nombre": "Fut.ing",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15082,7 +15104,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_661",
+      "id": "ES_MAP_662",
       "nombre": "Automix",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15105,7 +15127,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_662",
+      "id": "ES_MAP_663",
       "nombre": "ButterflAI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15128,7 +15150,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_663",
+      "id": "ES_MAP_664",
       "nombre": "Ajax DNA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15151,7 +15173,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_664",
+      "id": "ES_MAP_665",
       "nombre": "Anaimo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15174,7 +15196,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_665",
+      "id": "ES_MAP_666",
       "nombre": "Tralli",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15197,7 +15219,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_666",
+      "id": "ES_MAP_667",
       "nombre": "Llum Social",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15220,7 +15242,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_667",
+      "id": "ES_MAP_668",
       "nombre": "Huming Music",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15243,7 +15265,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_668",
+      "id": "ES_MAP_669",
       "nombre": "Knockout Couture",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15266,7 +15288,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_669",
+      "id": "ES_MAP_670",
       "nombre": "Aipha G",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15289,7 +15311,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_670",
+      "id": "ES_MAP_671",
       "nombre": "Me renta",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15312,7 +15334,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_671",
+      "id": "ES_MAP_672",
       "nombre": "Lithosport",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15335,7 +15357,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_672",
+      "id": "ES_MAP_673",
       "nombre": "Lealtad Verde",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15358,7 +15380,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_673",
+      "id": "ES_MAP_674",
       "nombre": "Packar Technologies",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15381,7 +15403,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_674",
+      "id": "ES_MAP_675",
       "nombre": "De flores y floreros",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15404,7 +15426,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_675",
+      "id": "ES_MAP_676",
       "nombre": "Tornasol Energy",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15427,7 +15449,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_676",
+      "id": "ES_MAP_677",
       "nombre": "OnGres",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15450,7 +15472,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_677",
+      "id": "ES_MAP_678",
       "nombre": "Dam Squad",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15473,7 +15495,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_678",
+      "id": "ES_MAP_679",
       "nombre": "Keemetrix",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15496,7 +15518,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_679",
+      "id": "ES_MAP_680",
       "nombre": "Silverlight",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15519,7 +15541,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_680",
+      "id": "ES_MAP_681",
       "nombre": "La Folie",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15542,7 +15564,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_681",
+      "id": "ES_MAP_682",
       "nombre": "Clipbeat",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15565,7 +15587,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_682",
+      "id": "ES_MAP_683",
       "nombre": "MealLink",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15588,7 +15610,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_683",
+      "id": "ES_MAP_684",
       "nombre": "Single and Jam",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15611,7 +15633,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_684",
+      "id": "ES_MAP_685",
       "nombre": "AWA Sunglasses",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15634,7 +15656,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_685",
+      "id": "ES_MAP_686",
       "nombre": "Barco compartido",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15657,7 +15679,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_686",
+      "id": "ES_MAP_687",
       "nombre": "TOLVIA",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15680,7 +15702,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_687",
+      "id": "ES_MAP_688",
       "nombre": "Cloosely",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15703,7 +15725,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_688",
+      "id": "ES_MAP_689",
       "nombre": "Live Fresh Biotech",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15726,7 +15748,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_689",
+      "id": "ES_MAP_690",
       "nombre": "Connect24",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15749,7 +15771,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_690",
+      "id": "ES_MAP_691",
       "nombre": "Nomad Bee",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15772,7 +15794,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_691",
+      "id": "ES_MAP_692",
       "nombre": "Dymo",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15795,7 +15817,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_692",
+      "id": "ES_MAP_693",
       "nombre": "Neare Clothes",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15818,7 +15840,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_693",
+      "id": "ES_MAP_694",
       "nombre": "La Pizarra del DT",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15841,7 +15863,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_694",
+      "id": "ES_MAP_695",
       "nombre": "coLanguage",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15864,7 +15886,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_695",
+      "id": "ES_MAP_696",
       "nombre": "Teal AI",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15887,7 +15909,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_696",
+      "id": "ES_MAP_697",
       "nombre": "ActivH20",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15910,7 +15932,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_697",
+      "id": "ES_MAP_698",
       "nombre": "Procedural Games",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15933,7 +15955,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_698",
+      "id": "ES_MAP_699",
       "nombre": "Psicología y Fútbol",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15956,7 +15978,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_699",
+      "id": "ES_MAP_700",
       "nombre": "Hemon Sock",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -15979,7 +16001,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_700",
+      "id": "ES_MAP_701",
       "nombre": "Valencia Violins",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",
@@ -16002,7 +16024,7 @@ window.OBSERVATORIO_MAP_DATA = {
       "geocoder": "Lanzadera / Marina de Empresas"
     },
     {
-      "id": "ES_MAP_701",
+      "id": "ES_MAP_702",
       "nombre": "Simpling",
       "capa": "emergente_enisa",
       "programa": "Lanzadera",

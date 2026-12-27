@@ -2194,5 +2194,23 @@
     "fuente_geo": "Aviso Legal (Carrer Teodora Lamadrid, 18)",
     "fecha_corte": "2026-12-27",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_123",
+    "nombre": "Virtual Mike",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "LegalTech & PropTech IA",
+    "municipio": "Gandesa",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "direccion": "Calle Major, 12, 43780 Gandesa, Tarragona",
+    "hito_valoracion": "Due diligence inmobiliaria automatizada con IA (VIRTUAL MIKE, S.L. · operativa en BCN)",
+    "lider": "Laura Viloria",
+    "url": "https://virtualmike.ai/",
+    "fuente_dato": "virtualmike.ai / Términos y Condiciones",
+    "fuente_geo": "Términos oficiales (Calle Major, 12, Gandesa)",
+    "fecha_corte": "2026-12-27",
+    "estado_verificacion": "Verificado"
   }
 ]

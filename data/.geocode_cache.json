@@ -496,5 +496,11 @@
     "lng": 2.137242,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Gandesa, Tarragona, España": {
+    "lat": 41.052041,
+    "lng": 0.438896,
+    "precision_geo": "municipio",
+    "provider": "OSM Nominatim"
   }
 }
