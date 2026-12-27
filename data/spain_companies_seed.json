@@ -2158,5 +2158,23 @@
     "fuente_geo": "Municipio Murcia",
     "fecha_corte": "2026-12-22",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_121",
+    "nombre": "Arca (arca.bot)",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "Robótica & Logística Última Milla",
+    "municipio": "Barcelona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "direccion": "Barcelona",
+    "hito_valoracion": "Red de taquillas robóticas inteligentes urbanas (smart lockers)",
+    "lider": "Tom Selva / Zi Makki",
+    "url": "https://arca.bot/",
+    "fuente_dato": "arca.bot / Diario del Puerto",
+    "fuente_geo": "Municipio Barcelona",
+    "fecha_corte": "2026-12-27",
+    "estado_verificacion": "Verificado"
   }
 ]
