@@ -490,5 +490,11 @@
     "lng": -4.776014,
     "precision_geo": "municipio",
     "provider": "OSM Nominatim"
+  },
+  "Carrer de Teodora Lamadrid, 18, 08022 Barcelona, España": {
+    "lat": 41.406481,
+    "lng": 2.137242,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }

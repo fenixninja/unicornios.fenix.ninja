@@ -2176,5 +2176,23 @@
     "fuente_geo": "Municipio Barcelona",
     "fecha_corte": "2026-12-27",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_122",
+    "nombre": "Funos",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "InsurTech & Marketplace",
+    "municipio": "Barcelona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "direccion": "Carrer de Teodora Lamadrid, 18, 08022 Barcelona",
+    "hito_valoracion": "Comparador digital de servicios funerarios y decesos (Alfa Lab Ventures, S.L.)",
+    "lider": "Marc Vallhonesta",
+    "url": "https://funos.es/",
+    "fuente_dato": "funos.es / Aviso Legal",
+    "fuente_geo": "Aviso Legal (Carrer Teodora Lamadrid, 18)",
+    "fecha_corte": "2026-12-27",
+    "estado_verificacion": "Verificado"
   }
 ]

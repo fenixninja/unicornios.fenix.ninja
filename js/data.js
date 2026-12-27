@@ -244,7 +244,8 @@ window.OBSERVATORIO_DATA = {
     { id: 'ST_019', nombre: 'HappyRobot', pais: 'España / EE. UU.', ciudad: 'Madrid / SF', vertical: 'IA Generativa', estado: 'Unicornio', valoracion: '1.200 M$ (150 M$ Serie C · 2026)', lider: 'Pablo Palafox / Javier Palafox / Luis del Pozo', fuente: 'Forbes / Atomico / Bankinter Q3', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
     { id: 'ST_020', nombre: 'vLex', pais: 'España', ciudad: 'Barcelona', vertical: 'IA Generativa', estado: 'Unicornio (Exit)', valoracion: 'Adquirida por Clio · 1.000 M$ (848 M€)', lider: 'Lluís Faus / Ángel Faus', fuente: 'Atomico / Keiretsu Forum', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
     { id: 'ST_021', nombre: 'Recover', pais: 'España', ciudad: 'Banyeres de Mariola', vertical: 'Deep Tech', estado: 'Unicornio', valoracion: '1.100 M$ (100 M$ jun 2022)', lider: 'Alfredo Ferre', fuente: 'CB Insights / Censo ES 2026', fecha_corte: '2026-12-22', estado_verificacion: 'Verificado' },
-    { id: 'ST_022', nombre: 'Arca (arca.bot)', pais: 'España', ciudad: 'Barcelona', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'Taquillas robóticas inteligentes última milla', lider: 'Tom Selva / Zi Makki', fuente: 'arca.bot / Diario del Puerto', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' }
+    { id: 'ST_022', nombre: 'Arca (arca.bot)', pais: 'España', ciudad: 'Barcelona', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'Taquillas robóticas inteligentes última milla', lider: 'Tom Selva / Zi Makki', fuente: 'arca.bot / Diario del Puerto', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
+    { id: 'ST_023', nombre: 'Funos', pais: 'España', ciudad: 'Barcelona', vertical: 'FinTech', estado: 'Activa', valoracion: 'InsurTech & comparador servicios funerarios (2021)', lider: 'Marc Vallhonesta', fuente: 'funos.es / Aviso Legal', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' }
   ],
 
   roundBenchmarks: [
@@ -509,7 +510,7 @@ window.OBSERVATORIO_DATA = {
     { tabla: '03_benchmarks_rondas', pk: 'ID_BENCH', fk: 'ID_ETAPA', datasetKey: 'roundBenchmarks', desc: 'Medianas Europa vs. EE. UU., dilución, option pool y tiempos de graduación.' },
     { tabla: '04_startups_unicornios', pk: 'ID_STARTUP', fk: 'ID_PAIS, ID_ACEL, ID_UNI', datasetKey: 'startups', desc: 'Startups, scaleups y unicornios representativos por vertical y hub.' },
     { tabla: '05_aceleradoras_incubadoras', pk: 'ID_ACEL', fk: 'ID_PAIS, ID_ASOC', datasetKey: 'accelerators', desc: 'Aceleradoras, campus, venture builders y agencias públicas con condiciones.' },
-    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '700 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 541 de Lanzadera).' },
+    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '701 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 541 de Lanzadera).' },
     { tabla: '07_eventos_medios', pk: 'ID_EVENTO', fk: 'ID_PAIS', datasetKey: 'events', desc: 'Calendario 2026–2027 con densidad inversora y costes orientativos.' },
     { tabla: '08_resumen_ccaa', pk: 'ID_CCAA', fk: 'ID_PAIS', datasetKey: 'ccaaSummary', desc: 'Resumen territorial agregado de las 17 CC. AA. + Ceuta y Melilla (startups, empleo, inversión).' }
   ]
