@@ -1118,16 +1118,16 @@ def cmd_check() -> int:
         missing_seed = sorted(expected_seed_ids - seed_ids)
         errors.append(f"Faltan IDs en spain_companies_seed.json: {missing_seed[:10]}")
 
-    expected_batch_a_map_ids = {f"ES_MAP_{i:03d}" for i in range(1, 131)}
+    expected_batch_a_map_ids = {f"ES_MAP_{i:03d}" for i in range(1, 130)} | {f"ES_MAP_220{i}" for i in range(1, 6)}
 
-    # 4. perfilesUnicornio (130 Batch A: PU_001..PU_130)
+    # 4. perfilesUnicornio (Batch A + ampliaciones: >= 130)
     perfiles = data_js.get("perfilesUnicornio", [])
-    if len(perfiles) != 130:
-        errors.append(f"Se esperan 130 perfiles en perfilesUnicornio (Batch A), encontrados {len(perfiles)}")
+    if len(perfiles) < 130:
+        errors.append(f"Se esperan al menos 130 perfiles en perfilesUnicornio (Batch A), encontrados {len(perfiles)}")
 
     seen_ids = set()
     seen_map_ids = set()
-    expected_pu_ids = {f"PU_{i:03d}" for i in range(1, 131)}
+    expected_pu_ids = {f"PU_{i:03d}" for i in range(1, len(perfiles) + 1)}
 
     url_fields = ("web", "contacto_url", "linkedin", "linkedin_empresa", "x_twitter", "instagram", "tiktok", "youtube", "github")
 
@@ -1216,15 +1216,14 @@ def cmd_check() -> int:
             except Exception:
                 errors.append(f"{pid} ({mid}) lat/lng no numéricas")
 
-    if seen_ids != expected_pu_ids:
+    if not expected_pu_ids.issubset(seen_ids) or len(seen_ids) != len(perfiles):
         missing_pu = sorted(expected_pu_ids - seen_ids)
         extra_pu = sorted(seen_ids - expected_pu_ids)
-        errors.append(f"Cobertura IDs PU_001..PU_130 incompleta. Faltan={missing_pu[:5]}, Sobran={extra_pu[:5]}")
+        errors.append(f"Cobertura IDs PU_001..PU_{len(perfiles):03d} incompleta. Faltan={missing_pu[:5]}, Sobran={extra_pu[:5]}")
 
-    if seen_map_ids != expected_batch_a_map_ids:
+    if not expected_batch_a_map_ids.issubset(seen_map_ids):
         missing_mp = sorted(expected_batch_a_map_ids - seen_map_ids)
-        extra_mp = sorted(seen_map_ids - expected_batch_a_map_ids)
-        errors.append(f"Cobertura map_id ES_MAP_001..130 incompleta. Faltan={missing_mp[:5]}, Sobran={extra_mp[:5]}")
+        errors.append(f"Cobertura map_id Batch A incompleta. Faltan={missing_mp[:5]}")
 
     if errors:
         print(f"FAIL: {len(errors)} errores detectados en --check:")

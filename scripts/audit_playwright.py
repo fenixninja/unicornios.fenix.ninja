@@ -51,7 +51,7 @@ EXPECTED_PU_KEYS = [
     "tags", "fuente", "fecha_corte", "estado_verificacion",
 ]
 
-EXPECTED_CACHE_VERSION = "20261228e"
+EXPECTED_CACHE_VERSION = "20261228f"
 
 PLACEHOLDER_CEOS = [
     "red endeavor",
@@ -196,9 +196,9 @@ def main():
                                 )
                     page.fill("#map-search", "")
                     page.wait_for_timeout(50)
-                    if "2109" not in (page.text_content("#map-visible-count") or ""):
+                    if "2113" not in (page.text_content("#map-visible-count") or ""):
                         failures.append(
-                            f'[Fase1][Tab02] Clearing #map-search did not restore 2109 count (got: {page.text_content("#map-visible-count")})'
+                            f'[Fase1][Tab02] Clearing #map-search did not restore 2113 count (got: {page.text_content("#map-visible-count")})'
                         )
 
                     page.click("#mobile-menu-btn")
@@ -283,13 +283,13 @@ def main():
                         failures.append("[Domador][Tab08] Expected #perfiles-list-more button to be visible")
                     else:
                         more_txt = more_btn.text_content() or ""
-                        if "50 restantes" not in more_txt:
-                            failures.append(f"[Domador][Tab08] Expected '50 restantes' on #perfiles-list-more, got '{more_txt}'")
+                        if "54 restantes" not in more_txt:
+                            failures.append(f"[Domador][Tab08] Expected '54 restantes' on #perfiles-list-more, got '{more_txt}'")
                         more_btn.click()
                         page.wait_for_timeout(60)
                         expanded_cards = page.locator("#perfiles-list .map-item-card").count()
-                        if expanded_cards != 130:
-                            failures.append(f"[Domador][Tab08] Clicking #perfiles-list-more expected 130 cards, got {expanded_cards}")
+                        if expanded_cards != 134:
+                            failures.append(f"[Domador][Tab08] Clicking #perfiles-list-more expected 134 cards, got {expanded_cards}")
 
                     for proj in FASE1_PROJECTS:
                         p_loc = page.locator(f'#perfiles-list .map-item-card[data-perfil-id="{proj["pu_id"]}"]')
@@ -403,8 +403,8 @@ def main():
                         }
 
                         const companies = mapData.companies;
-                        if (companies.length !== 2109) {
-                            errs.push(`Expected 2109 companies in OBSERVATORIO_MAP_DATA, got ${companies.length}`);
+                        if (companies.length !== 2113) {
+                            errs.push(`Expected 2113 companies in OBSERVATORIO_MAP_DATA, got ${companies.length}`);
                         }
                         const idSet = new Set(companies.map(c => c.id));
                         if (idSet.size !== companies.length) {
@@ -425,8 +425,8 @@ def main():
                         }
 
                         const perfiles = obsData.perfilesUnicornio;
-                        if (perfiles.length !== 130) {
-                            errs.push(`Expected 130 perfilesUnicornio, got ${perfiles.length}`);
+                        if (perfiles.length !== 134) {
+                            errs.push(`Expected 134 perfilesUnicornio, got ${perfiles.length}`);
                         }
                         const allowedCats = new Set(obsData.perfilesUnicornioCategories || []);
                         const allowedMods = new Set(['Online / Híbrido', 'Presencial', 'Remoto']);

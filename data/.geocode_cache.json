@@ -538,5 +538,29 @@
     "lng": 2.1447,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Av. Profesor Peraza de Ayala, 3, 38001 Santa Cruz de Tenerife, España": {
+    "lat": 28.479906,
+    "lng": -16.245805,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer de González Tablas, 5, 08034 Barcelona, España": {
+    "lat": 41.384992,
+    "lng": 2.109207,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer del Montseny, 3, 08329 Teià, Barcelona, España": {
+    "lat": 41.492653,
+    "lng": 2.313344,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Passatge Nou, 7, 08348 Cabrils, Barcelona, España": {
+    "lat": 41.529435,
+    "lng": 2.360514,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }
