@@ -520,5 +520,11 @@
     "lng": -3.697808,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Avda. Pintor Pérez Gil, 16, 03540 Alicante, España": {
+    "lat": 38.380873,
+    "lng": -0.425719,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }

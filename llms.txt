@@ -1,6 +1,6 @@
 # unicornios.fenix.ninja — Observatorio y Mapa Startup Europeo
 
-> Observatorio activo, mapa callejero geolocalizado de España (17 CC. AA., 2.106 empresas incl. Lanzadera, BIND SPRI y Conector en 3 capas) y suite de herramientas interactivas para founders, inversores, aceleradoras y asociaciones europeas (corte diciembre 2026).
+> Observatorio activo, mapa callejero geolocalizado de España (17 CC. AA., 2.107 empresas incl. Lanzadera, BIND SPRI y Conector en 3 capas) y suite de herramientas interactivas para founders, inversores, aceleradoras y asociaciones europeas (corte diciembre 2026).
 
 - URL principal: https://unicornios.fenix.ninja/
 - Repositorio: https://github.com/fenixninja/unicornios.fenix.ninja

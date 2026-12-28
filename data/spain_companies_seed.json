@@ -2266,5 +2266,23 @@
     "fuente_geo": "Sede Madrid (C/ del Aviador Zorita, 48)",
     "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_127",
+    "nombre": "Kōdo Factory",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "IA Agéntica & Software",
+    "municipio": "Alicante",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "direccion": "Avda. Pintor Pérez Gil, 16, 03540 Alicante",
+    "hito_valoracion": "Software factory y agentes de IA autónomos (Meta Software Factory, S.L.)",
+    "lider": "Joaquín Pedreño Lloret",
+    "url": "https://kodofactory.es/",
+    "fuente_dato": "kodofactory.es / Economía 3 / Alicante Plaza",
+    "fuente_geo": "Sede Alicante (Avda. Pintor Pérez Gil, 16)",
+    "fecha_corte": "2026-12-28",
+    "estado_verificacion": "Verificado"
   }
 ]
