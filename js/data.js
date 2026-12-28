@@ -248,7 +248,8 @@ window.OBSERVATORIO_DATA = {
     { id: 'ST_023', nombre: 'Funos', pais: 'España', ciudad: 'Barcelona', vertical: 'FinTech', estado: 'Activa', valoracion: 'InsurTech & comparador servicios funerarios (2021)', lider: 'Marc Vallhonesta', fuente: 'funos.es / Aviso Legal', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
     { id: 'ST_024', nombre: 'Virtual Mike', pais: 'España', ciudad: 'Gandesa (Tarragona)', vertical: 'IA Generativa', estado: 'Activa', valoracion: 'LegalTech & PropTech · Due diligence IA inmobiliaria', lider: 'Laura Viloria', fuente: 'virtualmike.ai / Términos', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
     { id: 'ST_025', nombre: 'YoSeYomo', pais: 'España', ciudad: 'Valencia', vertical: 'Deep Tech', estado: 'Activa (Bootstrapped)', valoracion: 'Red Dot Award · Hardware titanio + Inheritans', lider: 'Iñaki Zubeldia / Álvaro Campos', fuente: 'Valencia Plaza / El País / El Referente', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
-    { id: 'ST_026', nombre: 'Lizcore', pais: 'España', ciudad: 'Sant Pere de Vilamajor (BCN)', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'SportsTech & IoT escalada indoor', lider: 'Edgar Casanovas / Marçal Juan', fuente: 'web.lizcore.com / La Vanguardia', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' }
+    { id: 'ST_026', nombre: 'Lizcore', pais: 'España', ciudad: 'Sant Pere de Vilamajor (BCN)', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'SportsTech & IoT escalada indoor', lider: 'Edgar Casanovas / Marçal Juan', fuente: 'web.lizcore.com / La Vanguardia', fecha_corte: '2026-12-27', estado_verificacion: 'Verificado' },
+    { id: 'ST_027', nombre: 'Wuanap', pais: 'España', ciudad: 'Madrid', vertical: 'MedTech & Bio', estado: 'Activa', valoracion: 'Collar salvavidas inteligente anti-ahogamiento', lider: 'Ignacio Cuesta Zavala', fuente: 'El Referente / Emprendedores', fecha_corte: '2026-12-28', estado_verificacion: 'Verificado' }
   ],
 
   roundBenchmarks: [
@@ -513,7 +514,7 @@ window.OBSERVATORIO_DATA = {
     { tabla: '03_benchmarks_rondas', pk: 'ID_BENCH', fk: 'ID_ETAPA', datasetKey: 'roundBenchmarks', desc: 'Medianas Europa vs. EE. UU., dilución, option pool y tiempos de graduación.' },
     { tabla: '04_startups_unicornios', pk: 'ID_STARTUP', fk: 'ID_PAIS, ID_ACEL, ID_UNI', datasetKey: 'startups', desc: 'Startups, scaleups y unicornios representativos por vertical y hub.' },
     { tabla: '05_aceleradoras_incubadoras', pk: 'ID_ACEL', fk: 'ID_PAIS, ID_ASOC', datasetKey: 'accelerators', desc: 'Aceleradoras, campus, venture builders y agencias públicas con condiciones.' },
-    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '2.105 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 1.453 de Lanzadera, 268 de BIND SPRI y 221 de Conector).' },
+    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '2.106 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 1.453 de Lanzadera, 268 de BIND SPRI y 221 de Conector).' },
     { tabla: '07_eventos_medios', pk: 'ID_EVENTO', fk: 'ID_PAIS', datasetKey: 'events', desc: 'Calendario 2026–2027 con densidad inversora y costes orientativos.' },
     { tabla: '08_resumen_ccaa', pk: 'ID_CCAA', fk: 'ID_PAIS', datasetKey: 'ccaaSummary', desc: 'Resumen territorial agregado de las 17 CC. AA. + Ceuta y Melilla (startups, empleo, inversión).' }
   ]

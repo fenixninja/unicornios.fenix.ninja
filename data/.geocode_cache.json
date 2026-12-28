@@ -514,5 +514,11 @@
     "lng": 2.404522,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Calle del Aviador Zorita, 48, 28020 Madrid, España": {
+    "lat": 40.451904,
+    "lng": -3.697808,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }

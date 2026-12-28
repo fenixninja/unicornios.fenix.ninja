@@ -2248,5 +2248,23 @@
     "fuente_geo": "Sede Sant Pere de Vilamajor (C/ Figuera, 16)",
     "fecha_corte": "2026-12-27",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_126",
+    "nombre": "Wuanap",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "Wearables & SafetyTech",
+    "municipio": "Madrid",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "direccion": "Calle del Aviador Zorita, 48, 28020 Madrid",
+    "hito_valoracion": "Collar salvavidas inteligente para prevención de ahogamientos",
+    "lider": "Ignacio Cuesta Zavala",
+    "url": "https://www.wuanap.com/",
+    "fuente_dato": "El Referente / Emprendedores / wuanap.com",
+    "fuente_geo": "Sede Madrid (C/ del Aviador Zorita, 48)",
+    "fecha_corte": "2026-12-28",
+    "estado_verificacion": "Verificado"
   }
 ]
