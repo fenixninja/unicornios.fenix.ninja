@@ -517,6 +517,40 @@ window.OBSERVATORIO_DATA = {
     { tabla: '05_aceleradoras_incubadoras', pk: 'ID_ACEL', fk: 'ID_PAIS, ID_ASOC', datasetKey: 'accelerators', desc: 'Aceleradoras, campus, venture builders y agencias públicas con condiciones.' },
     { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '2.107 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 1.453 de Lanzadera, 268 de BIND SPRI y 221 de Conector).' },
     { tabla: '07_eventos_medios', pk: 'ID_EVENTO', fk: 'ID_PAIS', datasetKey: 'events', desc: 'Calendario 2026–2027 con densidad inversora y costes orientativos.' },
-    { tabla: '08_resumen_ccaa', pk: 'ID_CCAA', fk: 'ID_PAIS', datasetKey: 'ccaaSummary', desc: 'Resumen territorial agregado de las 17 CC. AA. + Ceuta y Melilla (startups, empleo, inversión).' }
+    { tabla: '08_resumen_ccaa', pk: 'ID_CCAA', fk: 'ID_PAIS', datasetKey: 'ccaaSummary', desc: 'Resumen territorial agregado de las 17 CC. AA. + Ceuta y Melilla (startups, empleo, inversión).' },
+    { tabla: '09_perfiles_unicornio', pk: 'ID_PERFIL', fk: 'ID_CCAA, ID_CATEGORIA', datasetKey: 'perfilesUnicornio', desc: 'Mapa y directorio de emprendedores con particularidades, categorías, zona, modalidad y contacto directo.' }
+  ],
+  perfilesUnicornioCategories: [
+    'Reinvención & Mentoría',
+    'Impacto Social & Accesibilidad',
+    'Rural & Territorio',
+    'Silver / Senior (+50)',
+    'Solopreneurs & Bootstrapped',
+    'Divulgación & Comunidad'
+  ],
+  perfilesUnicornio: [
+    {
+      id: 'PU_001',
+      nombre: 'Pol Revuelta',
+      categoria: 'Reinvención & Mentoría',
+      especialidad: 'Ingeniero industrial reinventado · Acceso al Mercado Laboral Oculto',
+      particularidad: 'Tras más de 15 años liderando equipos internacionales en multinacionales y una crisis vital, se reinventó como emprendedor, coach co-activo y mentor de carrera para directivos y mandos intermedios (Encuentra Tu Empleo).',
+      municipio: "Castell d'Aro",
+      provincia: 'Girona',
+      ccaa: 'Cataluña',
+      direccion: "Passeig Castell i Mar, 22, 17249 Castell d'Aro, Girona",
+      lat: 41.8151092,
+      lng: 3.0310571,
+      modalidad: 'Online / Híbrido',
+      disponibilidad: 'Mentoría · Talleres · Sesiones de claridad',
+      web: 'https://www.polrevuelta.com/',
+      email: 'contacto@polrevuelta.com',
+      linkedin: '',
+      youtube: '',
+      tags: ['mercado laboral oculto', 'coaching ejecutivo', 'reinvención', 'directivos', 'ingeniero'],
+      fuente: 'polrevuelta.com / La Vanguardia',
+      fecha_corte: '2026-12-28',
+      estado_verificacion: 'Verificado'
+    }
   ]
 };

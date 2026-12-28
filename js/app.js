@@ -24,6 +24,11 @@
     mapCCAA: 'Todas',
     mapSearch: '',
     selectedMapId: null,
+    perfilCategoria: 'Todas',
+    perfilCCAA: 'Todas',
+    perfilModalidad: 'Todas',
+    perfilSearch: '',
+    selectedPerfilId: null,
     investorType: 'Todos',
     investorSearch: '',
     accelType: 'Todos',
@@ -74,6 +79,9 @@
     setDrawer(false);
     if (target === 'mapa' && typeof window.__fenixRefreshMap === 'function') {
       setTimeout(() => window.__fenixRefreshMap(), 80);
+    }
+    if (target === 'perfiles' && typeof window.__fenixRefreshPerfilesMap === 'function') {
+      setTimeout(() => window.__fenixRefreshPerfilesMap(), 80);
     }
     if (updateHash && window.location.hash !== `#${target}`) {
       history.replaceState(null, '', `#${target}`);
@@ -1463,6 +1471,342 @@
   }
 
   // =========================================================================
+  // 08 // PERFILES UNICORNIO (EMPRENDEDORES CON PARTICULARIDADES)
+  // =========================================================================
+  function initPerfilesUnicornio() {
+    const perfiles = DATA.perfilesUnicornio || [];
+    const categorias = DATA.perfilesUnicornioCategories || [];
+    const mapContainer = document.getElementById('perfiles-map');
+    if (!mapContainer) return;
+
+    const kpisEl = document.getElementById('perfiles-kpis');
+    const catBar = document.getElementById('perfiles-cat-filters');
+    const ccaaSelect = document.getElementById('perfiles-ccaa-filter');
+    const modSelect = document.getElementById('perfiles-modalidad-filter');
+    const searchInput = document.getElementById('perfiles-search');
+    const listEl = document.getElementById('perfiles-list');
+    const countEl = document.getElementById('perfiles-visible-count');
+    const resetBtn = document.getElementById('perfiles-reset-btn');
+    const fullscreenBtn = document.getElementById('perfiles-fullscreen-btn');
+    const fullscreenCloseBtn = document.getElementById('perfiles-fullscreen-close');
+    const wheelBtn = document.getElementById('perfiles-wheel-toggle');
+    const exportBtn = document.getElementById('perfiles-export-btn');
+    const mapWrap = document.getElementById('perfiles-map-wrap');
+    const zoomHint = document.getElementById('perfiles-zoom-hint');
+
+    if (ccaaSelect) {
+      const ccaas = ['Todas', ...Array.from(new Set(perfiles.map((p) => p.ccaa))).sort()];
+      ccaaSelect.innerHTML = ccaas.map((c) => `<option value="${esc(c)}">${c === 'Todas' ? 'Todas las zonas (CC. AA.)' : esc(c)}</option>`).join('');
+      ccaaSelect.addEventListener('change', (e) => {
+        state.perfilCCAA = e.target.value;
+        updatePerfilesView(true);
+      });
+    }
+
+    if (modSelect) {
+      modSelect.addEventListener('change', (e) => {
+        state.perfilModalidad = e.target.value;
+        updatePerfilesView(false);
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        state.perfilSearch = e.target.value;
+        updatePerfilesView(false);
+      });
+    }
+
+    if (exportBtn) {
+      exportBtn.addEventListener('click', () => downloadCSV('09_perfiles_unicornio', perfiles));
+    }
+
+    function renderCategoryButtons() {
+      if (!catBar) return;
+      const defs = [
+        { id: 'Todas', label: `Todos (${perfiles.length})` },
+        ...categorias.map((cat) => ({
+          id: cat,
+          label: `${cat} (${perfiles.filter((p) => p.categoria === cat).length})`
+        }))
+      ];
+      catBar.innerHTML = defs.map((d) => `
+        <button type="button" class="filter-btn ${state.perfilCategoria === d.id ? 'active' : ''}" data-perfil-cat="${esc(d.id)}">${esc(d.label)}</button>
+      `).join('');
+      catBar.querySelectorAll('[data-perfil-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.perfilCategoria = btn.dataset.perfilCat;
+          renderCategoryButtons();
+          updatePerfilesView(false);
+        });
+      });
+    }
+
+    let map = null;
+    let clusterGroup = null;
+    let mapWheelAlways = false;
+    let mapActive = false;
+    let hintTimer = null;
+    const markersById = new Map();
+
+    function showZoomHint() {
+      if (!zoomHint) return;
+      zoomHint.classList.add('is-visible');
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(() => zoomHint.classList.remove('is-visible'), 1600);
+    }
+
+    function setMapActive(active) {
+      mapActive = active;
+      if (mapWrap) mapWrap.classList.toggle('is-map-active', active);
+      if (map) {
+        if (active || mapWheelAlways) map.scrollWheelZoom.enable();
+        else map.scrollWheelZoom.disable();
+      }
+    }
+
+    if (typeof window.L !== 'undefined') {
+      map = window.L.map(mapContainer, {
+        center: [40.25, -3.7],
+        zoom: 6,
+        minZoom: 5,
+        maxZoom: 18,
+        scrollWheelZoom: false,
+        wheelPxPerZoomLevel: 90,
+        attributionControl: false
+      });
+
+      window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 19
+      }).addTo(map);
+
+      if (typeof window.L.markerClusterGroup === 'function') {
+        clusterGroup = window.L.markerClusterGroup({
+          maxClusterRadius: 42,
+          showCoverageOnHover: false,
+          spiderfyOnMaxZoom: true,
+          iconCreateFunction: (cluster) => window.L.divIcon({
+            html: `<div class="fenix-cluster-ring" style="background: conic-gradient(#F25C1F 0% 100%);"><div class="fenix-cluster-core">${cluster.getChildCount()}</div></div>`,
+            className: 'fenix-cluster-icon',
+            iconSize: [40, 40]
+          })
+        });
+        map.addLayer(clusterGroup);
+      } else {
+        clusterGroup = window.L.layerGroup().addTo(map);
+      }
+
+      map.on('click', () => setMapActive(true));
+      if (mapWrap) {
+        mapWrap.addEventListener('pointerdown', () => setMapActive(true));
+        mapWrap.addEventListener('wheel', (e) => {
+          if (e.ctrlKey || e.metaKey) {
+            e.preventDefault();
+            if (e.deltaY < 0) map.zoomIn();
+            else map.zoomOut();
+            return;
+          }
+          if (!mapActive && !mapWheelAlways) showZoomHint();
+        }, { passive: false });
+      }
+
+      document.addEventListener('click', (e) => {
+        if (mapWrap && !mapWrap.contains(e.target) && !mapWrap.classList.contains('is-fullscreen')) {
+          setMapActive(false);
+        }
+      });
+
+      if (wheelBtn) {
+        wheelBtn.addEventListener('click', () => {
+          mapWheelAlways = !mapWheelAlways;
+          if (mapWheelAlways) {
+            map.scrollWheelZoom.enable();
+            wheelBtn.textContent = 'Zoom rueda: SIEMPRE';
+            wheelBtn.setAttribute('aria-pressed', 'true');
+          } else {
+            if (!mapActive) map.scrollWheelZoom.disable();
+            wheelBtn.textContent = 'Zoom rueda: AUTO';
+            wheelBtn.setAttribute('aria-pressed', 'false');
+          }
+        });
+      }
+
+      if (fullscreenBtn && mapWrap) {
+        const toggleFullscreen = (forceState) => {
+          const next = typeof forceState === 'boolean' ? forceState : !mapWrap.classList.contains('is-fullscreen');
+          mapWrap.classList.toggle('is-fullscreen', next);
+          fullscreenBtn.textContent = next ? 'Salir pantalla completa' : 'Pantalla completa';
+          fullscreenBtn.setAttribute('aria-pressed', String(next));
+          if (next) setMapActive(true);
+          setTimeout(() => map.invalidateSize(), 120);
+        };
+        fullscreenBtn.addEventListener('click', () => toggleFullscreen());
+        if (fullscreenCloseBtn) fullscreenCloseBtn.addEventListener('click', () => toggleFullscreen(false));
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && mapWrap.classList.contains('is-fullscreen')) toggleFullscreen(false);
+        });
+      }
+
+      document.querySelectorAll('[data-perfiles-zoom]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const z = Number(btn.dataset.perfilesZoom) || 6;
+          map.setZoom(z);
+          setMapActive(true);
+        });
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => map.flyTo([40.25, -3.7], 6, { duration: 0.6 }));
+      }
+
+      window.__fenixRefreshPerfilesMap = () => {
+        if (map) map.invalidateSize();
+      };
+    }
+
+    function getFilteredPerfiles() {
+      const q = state.perfilSearch.trim().toLowerCase();
+      return perfiles.filter((p) => {
+        const okCat = state.perfilCategoria === 'Todas' || p.categoria === state.perfilCategoria;
+        const okCCAA = state.perfilCCAA === 'Todas' || p.ccaa === state.perfilCCAA;
+        const okMod = state.perfilModalidad === 'Todas' || p.modalidad === state.perfilModalidad;
+        const haystack = [
+          p.nombre, p.categoria, p.especialidad, p.particularidad,
+          p.municipio, p.provincia, p.ccaa, p.modalidad, p.disponibilidad,
+          p.web, p.email, ...(p.tags || [])
+        ];
+        const okQ = !q || haystack.some((x) => String(x || '').toLowerCase().includes(q));
+        return okCat && okCCAA && okMod && okQ;
+      });
+    }
+
+    function contactLinksHtml(p) {
+      const links = [];
+      if (p.web) links.push(`<a class="source-link" href="${esc(p.web)}" target="_blank" rel="noopener noreferrer">Web ↗</a>`);
+      if (p.email) links.push(`<a class="source-link" href="mailto:${esc(p.email)}">Email ↗</a>`);
+      if (p.linkedin) links.push(`<a class="source-link" href="${esc(p.linkedin)}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>`);
+      if (p.youtube) links.push(`<a class="source-link" href="${esc(p.youtube)}" target="_blank" rel="noopener noreferrer">YouTube ↗</a>`);
+      return links.join(' · ');
+    }
+
+    function renderPerfilesKPIs(filtered) {
+      if (!kpisEl) return;
+      const cats = new Set(filtered.map((p) => p.categoria)).size;
+      const ccaas = new Set(filtered.map((p) => p.ccaa)).size;
+      const conContacto = filtered.filter((p) => p.web || p.email || p.linkedin).length;
+      kpisEl.innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Perfiles Unicornio</div>
+          <div class="kpi-value">${filtered.length}</div>
+          <div class="kpi-delta">de ${perfiles.length} verificados</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Categorías activas</div>
+          <div class="kpi-value">${cats}</div>
+          <div class="kpi-delta">de ${categorias.length} definidas</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Zonas cubiertas</div>
+          <div class="kpi-value">${ccaas}</div>
+          <div class="kpi-delta">CC. AA. + remoto nacional</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Contacto directo</div>
+          <div class="kpi-value">${conContacto}</div>
+          <div class="kpi-delta">Web / Email / Redes</div>
+        </div>
+      `;
+    }
+
+    function updatePerfilesView(fitBounds) {
+      const filtered = getFilteredPerfiles();
+      renderPerfilesKPIs(filtered);
+      if (countEl) countEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'perfil' : 'perfiles'}`;
+
+      if (map && clusterGroup) {
+        clusterGroup.clearLayers();
+        markersById.clear();
+
+        const bounds = [];
+        filtered.forEach((p) => {
+          const icon = window.L.divIcon({
+            className: 'fenix-pin-wrap',
+            html: `<div class="fenix-logo-pin fenix-logo-pin--unicorn" title="${esc(p.nombre)}"><img class="fenix-pin-img" src="src/logo_unicorn-bg.png" alt="${esc(p.nombre)}" /><span class="fenix-status-badge"><img src="src/logo_unicorn-bg.png" alt="" /></span></div>`,
+            iconSize: [34, 34],
+            iconAnchor: [17, 17]
+          });
+          const popupHtml = `
+            <div class="fenix-popup-title">${esc(p.nombre)}</div>
+            <div class="fenix-popup-meta">${esc(p.categoria)} · ${esc(p.modalidad)}</div>
+            <div class="fenix-popup-addr">${esc(p.municipio)} (${esc(p.provincia)}, ${esc(p.ccaa)})</div>
+            <div style="font-size:0.75rem;color:#F2F2F0;margin-bottom:0.45rem;">${esc(p.particularidad)}</div>
+            <div style="font-size:0.7rem;"><strong>Contacto:</strong> ${contactLinksHtml(p)}</div>
+          `;
+          const marker = window.L.marker([p.lat, p.lng], { icon })
+            .bindPopup(popupHtml)
+            .bindTooltip(`${p.nombre} · ${p.categoria}`, { className: 'fenix-tooltip', direction: 'top', offset: [0, -18] });
+          clusterGroup.addLayer(marker);
+          markersById.set(p.id, marker);
+          bounds.push([p.lat, p.lng]);
+        });
+
+        if (fitBounds && bounds.length > 0) {
+          map.fitBounds(bounds, { padding: [36, 36], maxZoom: 11 });
+        }
+      }
+
+      if (listEl) {
+        listEl.innerHTML = filtered.length ? filtered.map((p) => `
+          <div class="map-item-card ${state.selectedPerfilId === p.id ? 'is-selected' : ''}" data-perfil-id="${esc(p.id)}" role="button" tabindex="0">
+            <div class="map-item-top">
+              <span class="map-item-name">${esc(p.nombre)}</span>
+              <span class="chip chip-accent">${esc(p.categoria)}</span>
+            </div>
+            <div class="map-item-sub">${esc(p.municipio)} (${esc(p.provincia)}) · ${esc(p.modalidad)}</div>
+            <div class="map-item-hito">${esc(p.especialidad)}</div>
+            <div style="margin-top:0.35rem;font-size:0.68rem;">${contactLinksHtml(p)}</div>
+          </div>
+        `).join('') : `<div class="mono text-subtle" style="padding:1rem;font-size:0.74rem;">Sin perfiles para ese filtro.</div>`;
+
+        listEl.querySelectorAll('[data-perfil-id]').forEach((card) => {
+          const selectPerfil = () => {
+            const id = card.dataset.perfilId;
+            const perfil = filtered.find((x) => x.id === id);
+            if (!perfil) return;
+            state.selectedPerfilId = id;
+            listEl.querySelectorAll('.map-item-card').forEach((el) => el.classList.toggle('is-selected', el.dataset.perfilId === id));
+            if (map) {
+              const marker = markersById.get(id);
+              map.flyTo([perfil.lat, perfil.lng], 12, { duration: 0.55 });
+              if (marker) {
+                if (clusterGroup && typeof clusterGroup.zoomToShowLayer === 'function') {
+                  clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+                } else {
+                  setTimeout(() => marker.openPopup(), 350);
+                }
+              }
+            }
+          };
+          card.addEventListener('click', (e) => {
+            if (e.target.closest('a')) return;
+            selectPerfil();
+          });
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              selectPerfil();
+            }
+          });
+        });
+      }
+    }
+
+    renderCategoryButtons();
+    updatePerfilesView(false);
+  }
+
+  // =========================================================================
   // INICIALIZACIÓN
   // =========================================================================
   renderActors();
@@ -1472,6 +1816,7 @@
   renderStartupFilters();
   renderStartupsTable();
   initSpainMap();
+  initPerfilesUnicornio();
 
   updateRoundCalculator();
   updateMatcher();

@@ -25,7 +25,7 @@ VIEWPORTS = [
     ("2560x1440", 2560, 1440),
 ]
 
-TABS = ["pulso", "mapa", "founders", "inversores", "aceleradoras", "lobby", "eventos"]
+TABS = ["pulso", "mapa", "founders", "inversores", "aceleradoras", "lobby", "eventos", "perfiles"]
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -171,6 +171,15 @@ def main():
                     after = page.text_content("#event-budget-summary") or ""
                     if before == after:
                         failures.append("[Smoke] Event budget toggle Startup->VC did not update")
+
+                    page.click("#mobile-menu-btn")
+                    page.click('.nav-tab[data-tab="perfiles"]')
+                    page.wait_for_timeout(120)
+                    perfiles_text = page.text_content("#perfiles-list") or ""
+                    if "Pol Revuelta" not in perfiles_text:
+                        failures.append("[Smoke] Perfiles Unicornio did not render Pol Revuelta")
+                    if page.locator("#perfiles-map .leaflet-pane").count() == 0:
+                        failures.append("[Smoke] Perfiles Unicornio Leaflet map did not initialize")
 
                     # SEO / AEO / GEO & visual assets check
                     seo_ok = page.evaluate("""() => {

@@ -29,7 +29,8 @@ Transformar la inteligencia estructural, cuantitativa, regulatoria y operativa d
 | **04 // Inversores** | BAs, VCs, CVCs, Venture Debt | Directorio filtrable en **8 categorías operativas**, **Calculadora de Deducción IRPF 50% (ES) y Apalancamiento EIC (≥3,5×)**, matriz y gráfico SVG de brecha **Europa vs. EE. UU.** |
 | **05 // Aceleradoras** | Aceleradoras, Campus y Universidades | Comparador interactivo de cheque, equity y *post-money* implícita (Techstars, Antler, EWOR, Startup Wise Guys, Station F, EIC, Lanzadera, Wayra, SeedRocket, Barcelona Activa) + panel del ***European Spinouts Report 2026***. |
 | **06 // Lobby & EU Inc.** | Asociaciones y Policymakers | **Monitor Legislativo `EU Inc. Tracker`** (`2026/0074(COD)` · Comisión vs. Consejo en 6 pilares) y directorio filtrable de **Startups for Europe ASBL**, ESNA, ESN, EU-INC y asociaciones nacionales. |
-| **07 // Eventos & Datos** | Transversal / Operaciones | **Calculadora orientativa de asistencia a 28 cumbres 2026–2027** (perfil Startup vs. VC) y **exportador CSV UTF-8** de las 7 tablas maestras listas para importar en Google Drive / Sheets / Looker Studio. |
+| **07 // Eventos & Datos** | Transversal / Operaciones | **Calculadora orientativa de asistencia a 28 cumbres 2026–2027** (perfil Startup vs. VC) y **exportador CSV UTF-8** de las tablas maestras listas para importar en Google Drive / Sheets / Looker Studio. |
+| **08 // Perfiles Unicornio** | Emprendedores singulares | Mapa Leaflet y directorio filtrable por categoría, zona, modalidad y contacto directo para perfiles con particularidades únicas (arrancando con Pol Revuelta). |
 
 ---
 

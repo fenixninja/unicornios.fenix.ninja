@@ -539,6 +539,10 @@ window.OBSERVATORIO_SOURCES = {
       { label: "El Referente · Startups España", url: "https://elreferente.es/" },
       { label: "CartoCiudad (IGN España)", url: "https://www.cartociudad.es/" },
       { label: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/" }
+    ],
+    perfilesUnicornio: [
+      { label: "Pol Revuelta · Web oficial", url: "https://www.polrevuelta.com/" },
+      { label: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/" }
     ]
   },
 
