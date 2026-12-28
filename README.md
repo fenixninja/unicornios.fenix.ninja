@@ -30,7 +30,7 @@ Transformar la inteligencia estructural, cuantitativa, regulatoria y operativa d
 | **05 // Aceleradoras** | Aceleradoras, Campus y Universidades | Comparador interactivo de cheque, equity y *post-money* implícita (Techstars, Antler, EWOR, Startup Wise Guys, Station F, EIC, Lanzadera, Wayra, SeedRocket, Barcelona Activa) + panel del ***European Spinouts Report 2026***. |
 | **06 // Lobby & EU Inc.** | Asociaciones y Policymakers | **Monitor Legislativo `EU Inc. Tracker`** (`2026/0074(COD)` · Comisión vs. Consejo en 6 pilares) y directorio filtrable de **Startups for Europe ASBL**, ESNA, ESN, EU-INC y asociaciones nacionales. |
 | **07 // Eventos & Datos** | Transversal / Operaciones | **Calculadora orientativa de asistencia a 37 cumbres 2026–2027** (perfil Startup vs. VC) y **exportador CSV UTF-8** de las **9 tablas maestras** listas para importar en Google Drive / Sheets / Looker Studio. |
-| **08 // Perfiles Unicornio** | Emprendedores singulares | Mapa Leaflet y directorio filtrable por categoría, zona, modalidad y contacto directo con **9 perfiles verificados y paridad bidireccional** con `02 // Mapa España` (1 ficha por proyecto, cofundadores agrupados; hoja de ruta en [`docs/PLAN_PERFILES_UNICORNIO.md`](docs/PLAN_PERFILES_UNICORNIO.md)). |
+| **08 // Domador de Unicornio** | CEOs, fundadores y perfiles singulares | Mapa Leaflet y directorio filtrable por categoría, zona, modalidad y contacto directo con **130 perfiles verificados y paridad bidireccional** con `02 // Mapa España` (CEOs, fundadores, LinkedIn, redes sociales y contacto directo; hoja de ruta en [`docs/PLAN_PERFILES_UNICORNIO.md`](docs/PLAN_PERFILES_UNICORNIO.md)). |
 
 ---
 
@@ -46,7 +46,7 @@ observatorio-startup/
 ├── js/
 │   ├── data.js                 # Dataset verificado (corte dic. 2026) con claves ID_*
 │   ├── map_data.js             # 2.109 empresas geocodificadas + 29 nodos soporte + 18 CC. AA.
-│   ├── sources.js              # Bibliografía verificada (104 referencias) y atribución por sección
+│   ├── sources.js              # Bibliografía verificada (112 referencias) y atribución por sección
 │   └── app.js                  # Simuladores, matcher, mapas Leaflet, SVGs y exportador CSV UTF-8
 ├── docs/
 │   └── PLAN_PERFILES_UNICORNIO.md # Plan de paridad Fase 1 y cobertura total (Fases 2–4)
@@ -54,6 +54,7 @@ observatorio-startup/
 │   └── logo_unicorn-bg.png     # Logotipo oficial fenix.ninja
 ├── scripts/
 │   ├── geocode_spain.py        # Pipeline geo (CartoCiudad IGN / OSM) + validación --check
+│   ├── enrich_ceos.py          # Enriquecimiento web/JSON-LD de CEOs Lote A + validación --check
 │   └── audit_playwright.py     # Auditoría automatizada en 6 resoluciones
 ├── AGENTS.md                   # Reglas estrictas de identidad visual y responsive
 └── README.md
@@ -68,7 +69,7 @@ observatorio-startup/
 6. `06_mapa_espana_geo.csv` (`ID_MAPA` · `ID_CCAA`, `ID_CAPA`)
 7. `07_eventos_medios.csv` (`ID_EVENTO` · `ID_PAIS`)
 8. `08_resumen_ccaa.csv` (`ID_CCAA` · `ID_PAIS`)
-9. `09_perfiles_unicornio.csv` (`ID_PERFIL` · `ID_CCAA`, `ID_CATEGORIA`)
+9. `09_domador_unicornio.csv` (`ID_PERFIL` · `ID_CCAA`, `ID_CATEGORIA`)
 
 ---
 

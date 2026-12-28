@@ -524,6 +524,46 @@ window.OBSERVATORIO_SOURCES = {
     "id": 104,
     "title": "Tort (prefierotort.com) · Fast casual tortilla de patatas & Tortiburger (C/ d'Amigó 33)",
     "url": "https://www.prefierotort.com/"
+  },
+  {
+    "id": 105,
+    "title": "Domador de Unicornio · Verificación Batch A (130 perfiles CEO, LinkedIn y contacto público)",
+    "url": "https://elreferente.es/"
+  },
+  {
+    "id": 106,
+    "title": "Multiverse Computing · Web oficial (Computación cuántica e IA · Donostia)",
+    "url": "https://multiversecomputing.com/"
+  },
+  {
+    "id": 107,
+    "title": "HappyRobot · Web oficial (Agentes de IA autónomos · Madrid / SF)",
+    "url": "https://www.happyrobot.ai/"
+  },
+  {
+    "id": 108,
+    "title": "PLD Space · Web oficial y contacto (Lanzadores Miura 1 / Miura 5 · Elche)",
+    "url": "https://www.pldspace.com/"
+  },
+  {
+    "id": 109,
+    "title": "Recover (recoverfiber.com) · Web oficial y contacto (Banyeres de Mariola)",
+    "url": "https://recoverfiber.com/"
+  },
+  {
+    "id": 110,
+    "title": "vLex · Web oficial (LegalTech e IA jurídica · Barcelona)",
+    "url": "https://vlex.com/"
+  },
+  {
+    "id": 111,
+    "title": "Open Cosmos · Web oficial (Satélites y misiones espaciales · Barcelona)",
+    "url": "https://www.open-cosmos.com/"
+  },
+  {
+    "id": 112,
+    "title": "Cabify · Web oficial y contacto (Movilidad urbana · Madrid)",
+    "url": "https://cabify.com/"
   }
 ],
 
@@ -586,7 +626,8 @@ window.OBSERVATORIO_SOURCES = {
       { label: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/" }
     ],
     perfilesUnicornio: [
-      { label: "Pol Revuelta · Web oficial y Aviso Legal", url: "https://www.polrevuelta.com/aviso-legal/" },
+      { label: "08 // Domador de Unicornio · 130 perfiles Batch A (CEOs, LinkedIn y contacto)", url: "https://elreferente.es/" },
+      { label: "Pol Revuelta · Web oficial", url: "https://www.polrevuelta.com/aviso-legal/" },
       { label: "Arca (arca.bot) · Wildflower Tech", url: "https://arca.bot/" },
       { label: "Funos · Web oficial", url: "https://funos.es/" },
       { label: "Virtual Mike · Web oficial", url: "https://virtualmike.ai/" },
@@ -595,6 +636,12 @@ window.OBSERVATORIO_SOURCES = {
       { label: "Wuanap · Web oficial", url: "https://www.wuanap.com/" },
       { label: "Kōdo Factory · Web oficial", url: "https://kodofactory.es/" },
       { label: "Tort · prefierotort.com", url: "https://www.prefierotort.com/" },
+      { label: "Factorial · Web oficial", url: "https://factorial.com/" },
+      { label: "Perk · Web oficial", url: "https://www.perk.com/" },
+      { label: "Multiverse Computing · Web oficial", url: "https://multiversecomputing.com/" },
+      { label: "HappyRobot · Web oficial", url: "https://www.happyrobot.ai/" },
+      { label: "PLD Space · Web oficial", url: "https://www.pldspace.com/" },
+      { label: "Recover · recoverfiber.com", url: "https://recoverfiber.com/" },
       { label: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/" }
     ]
   },
@@ -610,6 +657,13 @@ window.OBSERVATORIO_SOURCES = {
     if (t.includes("wuanap") || t.includes("collar4life")) return "https://www.wuanap.com/";
     if (t.includes("kodofactory") || t.includes("meta software")) return "https://kodofactory.es/";
     if (t.includes("prefierotort")) return "https://www.prefierotort.com/";
+    if (t.includes("recover")) return "https://recoverfiber.com/";
+    if (t.includes("multiverse")) return "https://multiversecomputing.com/";
+    if (t.includes("happyrobot")) return "https://www.happyrobot.ai/";
+    if (t.includes("pld space") || t.includes("pldspace")) return "https://www.pldspace.com/";
+    if (t.includes("vlex")) return "https://vlex.com/";
+    if (t.includes("cabify")) return "https://cabify.com/";
+    if (t.includes("open cosmos")) return "https://www.open-cosmos.com/";
     if (t.includes("state of european tech") || t.includes("atomico") || t.includes("invest europe")) return "https://www.investeurope.eu/media/jukbifsc/state-of-european-tech-2026-report.pdf";
     if (t.includes("albion") || t.includes("spinout")) return "https://albion.vc/content/uploads/2026/11/European-Spinouts-Report-2026.pdf";
     if (t.includes("icex") || t.includes("spain global")) return "https://www.investinspain.org/content/dam/icex-invest/documentos/publicaciones/sectores/otros/spain-global-startup-hub-2026-es.pdf";

@@ -1471,7 +1471,7 @@
   }
 
   // =========================================================================
-  // 08 // PERFILES UNICORNIO (EMPRENDEDORES CON PARTICULARIDADES)
+  // 08 // DOMADOR DE UNICORNIO (CEOs, FUNDADORES Y PERFILES SINGULARES)
   // =========================================================================
   function initPerfilesUnicornio() {
     const perfiles = DATA.perfilesUnicornio || [];
@@ -1518,7 +1518,7 @@
     }
 
     if (exportBtn) {
-      exportBtn.addEventListener('click', () => downloadCSV('09_perfiles_unicornio', perfiles));
+      exportBtn.addEventListener('click', () => downloadCSV('09_domador_unicornio', perfiles));
     }
 
     function renderCategoryButtons() {
@@ -1665,6 +1665,17 @@
       };
     }
 
+    const LIST_PAGE_SIZE = 80;
+    let perfilesListLimit = LIST_PAGE_SIZE;
+
+    function isValidHttpUrl(url) {
+      return typeof url === 'string' && /^https?:\/\/\S+$/i.test(url.trim());
+    }
+
+    function isValidEmail(email) {
+      return typeof email === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+    }
+
     function getFilteredPerfiles() {
       const q = state.perfilSearch.trim().toLowerCase();
       return perfiles.filter((p) => {
@@ -1672,9 +1683,12 @@
         const okCCAA = state.perfilCCAA === 'Todas' || p.ccaa === state.perfilCCAA;
         const okMod = state.perfilModalidad === 'Todas' || p.modalidad === state.perfilModalidad;
         const haystack = [
-          p.nombre, p.categoria, p.especialidad, p.particularidad,
+          p.id, p.map_id, p.nombre, p.ceo_o_fundadores, p.cargo, p.empresa,
+          p.categoria, p.especialidad, p.particularidad,
           p.municipio, p.provincia, p.ccaa, p.modalidad, p.disponibilidad,
-          p.web, p.email, ...(p.tags || [])
+          p.web, p.email, p.contacto_url, p.linkedin, p.linkedin_empresa,
+          p.x_twitter, p.instagram, p.tiktok, p.youtube, p.github,
+          ...(p.tags || [])
         ];
         const okQ = !q || haystack.some((x) => String(x || '').toLowerCase().includes(q));
         return okCat && okCCAA && okMod && okQ;
@@ -1683,21 +1697,38 @@
 
     function contactLinksHtml(p) {
       const links = [];
-      if (p.web) links.push(`<a class="source-link" href="${esc(p.web)}" target="_blank" rel="noopener noreferrer">Web ↗</a>`);
-      if (p.email) links.push(`<a class="source-link" href="mailto:${esc(p.email)}">Email ↗</a>`);
-      if (p.linkedin) links.push(`<a class="source-link" href="${esc(p.linkedin)}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>`);
-      if (p.youtube) links.push(`<a class="source-link" href="${esc(p.youtube)}" target="_blank" rel="noopener noreferrer">YouTube ↗</a>`);
-      return links.join(' · ');
+      const addUrl = (label, raw) => {
+        if (isValidHttpUrl(raw)) {
+          links.push(`<a class="source-link" href="${esc(raw.trim())}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`);
+        }
+      };
+      addUrl('Web', p.web);
+      if (isValidEmail(p.email)) {
+        links.push(`<a class="source-link" href="mailto:${esc(p.email.trim())}">Email ↗</a>`);
+      }
+      addUrl('Contacto', p.contacto_url);
+      addUrl('LinkedIn CEO', p.linkedin);
+      addUrl('LinkedIn Empresa', p.linkedin_empresa);
+      addUrl('X', p.x_twitter);
+      addUrl('Instagram', p.instagram);
+      addUrl('TikTok', p.tiktok);
+      addUrl('YouTube', p.youtube);
+      addUrl('GitHub', p.github);
+      return links.join('');
+    }
+
+    function formatPerfilSubtitle(p) {
+      return [p.ceo_o_fundadores, p.cargo, p.empresa].filter(Boolean).join(' · ') || p.especialidad || '';
     }
 
     function renderPerfilesKPIs(filtered) {
       if (!kpisEl) return;
       const cats = new Set(filtered.map((p) => p.categoria)).size;
       const ccaas = new Set(filtered.map((p) => p.ccaa)).size;
-      const conContacto = filtered.filter((p) => p.web || p.email || p.linkedin).length;
+      const conContacto = filtered.filter((p) => p.linkedin || p.linkedin_empresa || p.email || p.contacto_url || p.web).length;
       kpisEl.innerHTML = `
         <div class="kpi-card">
-          <div class="kpi-label">Perfiles Unicornio</div>
+          <div class="kpi-label">Perfiles Domador</div>
           <div class="kpi-value">${filtered.length}</div>
           <div class="kpi-delta">de ${perfiles.length} verificados</div>
         </div>
@@ -1712,11 +1743,86 @@
           <div class="kpi-delta">CC. AA. + remoto nacional</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">Contacto directo</div>
+          <div class="kpi-label">Con LinkedIn / Contacto</div>
           <div class="kpi-value">${conContacto}</div>
-          <div class="kpi-delta">Web / Email / Redes</div>
+          <div class="kpi-delta">LinkedIn / Web / Email / Redes</div>
         </div>
       `;
+    }
+
+    function renderPerfilesList(filtered) {
+      if (!listEl) return;
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="mono text-subtle" style="padding:1rem;font-size:0.74rem;">Sin perfiles para ese filtro.</div>`;
+        return;
+      }
+
+      const prevScroll = perfilesListLimit > LIST_PAGE_SIZE ? listEl.scrollTop : 0;
+      const visible = filtered.slice(0, perfilesListLimit);
+      const remaining = filtered.length - visible.length;
+
+      const cardsHtml = visible.map((p) => {
+        const subtitle = formatPerfilSubtitle(p);
+        const linksHtml = contactLinksHtml(p);
+        return `
+          <div class="map-item-card ${state.selectedPerfilId === p.id ? 'is-selected' : ''}" data-perfil-id="${esc(p.id)}" role="button" tabindex="0">
+            <div class="map-item-top">
+              <span class="map-item-name">${esc(p.nombre)}</span>
+              <span class="chip chip-accent">${esc(p.categoria)}</span>
+            </div>
+            <div class="map-item-sub">${esc(p.municipio)} (${esc(p.provincia)}) · ${esc(p.modalidad)}</div>
+            ${subtitle ? `<div class="map-item-hito">${esc(subtitle)}</div>` : ''}
+            ${linksHtml ? `<div class="perfil-links">${linksHtml}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      const moreHtml = remaining > 0
+        ? `<button type="button" id="perfiles-list-more" class="filter-btn" style="width:100%;margin-top:0.5rem;justify-content:center;">Mostrar ${Math.min(LIST_PAGE_SIZE, remaining)} más (${remaining} restantes)</button>`
+        : '';
+
+      listEl.innerHTML = cardsHtml + moreHtml;
+      if (prevScroll > 0) listEl.scrollTop = prevScroll;
+
+      listEl.querySelectorAll('[data-perfil-id]').forEach((card) => {
+        const selectPerfil = () => {
+          const id = card.dataset.perfilId;
+          const perfil = filtered.find((x) => x.id === id);
+          if (!perfil) return;
+          state.selectedPerfilId = id;
+          listEl.querySelectorAll('.map-item-card').forEach((el) => el.classList.toggle('is-selected', el.dataset.perfilId === id));
+          if (map) {
+            const marker = markersById.get(id);
+            const targetZoom = perfil.precision_geo === 'exacta' ? 16 : 13;
+            map.flyTo([perfil.lat, perfil.lng], targetZoom, { duration: 0.55 });
+            if (marker) {
+              if (clusterGroup && typeof clusterGroup.zoomToShowLayer === 'function') {
+                clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+              } else {
+                setTimeout(() => marker.openPopup(), 350);
+              }
+            }
+          }
+        };
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('a')) return;
+          selectPerfil();
+        });
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectPerfil();
+          }
+        });
+      });
+
+      const moreBtn = document.getElementById('perfiles-list-more');
+      if (moreBtn) {
+        moreBtn.addEventListener('click', () => {
+          perfilesListLimit += LIST_PAGE_SIZE;
+          renderPerfilesList(filtered);
+        });
+      }
     }
 
     function updatePerfilesView(fitBounds) {
@@ -1736,12 +1842,23 @@
             iconSize: [34, 34],
             iconAnchor: [17, 17]
           });
+          const subtitle = formatPerfilSubtitle(p);
+          const linksHtml = contactLinksHtml(p);
+          const precisionLabel = p.precision_geo === 'exacta'
+            ? 'Calle verificada'
+            : (p.precision_geo === 'municipio' ? 'Centroide municipio' : '');
+          const geoSuffix = precisionLabel ? `<br><span style="opacity:0.75;">Geo: ${esc(precisionLabel)}</span>` : '';
+          const contactRow = linksHtml
+            ? `<div style="font-size:0.7rem;"><strong class="mono" style="font-size:0.66rem;color:var(--text-muted);">Contacto:</strong><div class="perfil-links">${linksHtml}</div></div>`
+            : `<div style="font-size:0.68rem;color:var(--text-subtle);">Sin canales públicos verificados</div>`;
+
           const popupHtml = `
             <div class="fenix-popup-title">${esc(p.nombre)}</div>
+            ${subtitle && subtitle !== p.nombre ? `<div style="font-size:0.73rem;color:var(--text-muted);margin-bottom:0.25rem;">${esc(subtitle)}</div>` : ''}
             <div class="fenix-popup-meta">${esc(p.categoria)} · ${esc(p.modalidad)}</div>
-            <div class="fenix-popup-addr">${esc(p.municipio)} (${esc(p.provincia)}, ${esc(p.ccaa)})</div>
+            <div class="fenix-popup-addr">${esc(p.municipio)} (${esc(p.provincia)}, ${esc(p.ccaa)})${geoSuffix}</div>
             <div style="font-size:0.75rem;color:#F2F2F0;margin-bottom:0.45rem;">${esc(p.particularidad)}</div>
-            <div style="font-size:0.7rem;"><strong>Contacto:</strong> ${contactLinksHtml(p)}</div>
+            ${contactRow}
           `;
           const marker = window.L.marker([p.lat, p.lng], { icon })
             .bindPopup(popupHtml)
@@ -1756,50 +1873,8 @@
         }
       }
 
-      if (listEl) {
-        listEl.innerHTML = filtered.length ? filtered.map((p) => `
-          <div class="map-item-card ${state.selectedPerfilId === p.id ? 'is-selected' : ''}" data-perfil-id="${esc(p.id)}" role="button" tabindex="0">
-            <div class="map-item-top">
-              <span class="map-item-name">${esc(p.nombre)}</span>
-              <span class="chip chip-accent">${esc(p.categoria)}</span>
-            </div>
-            <div class="map-item-sub">${esc(p.municipio)} (${esc(p.provincia)}) · ${esc(p.modalidad)}</div>
-            <div class="map-item-hito">${esc(p.especialidad)}</div>
-            <div style="margin-top:0.35rem;font-size:0.68rem;">${contactLinksHtml(p)}</div>
-          </div>
-        `).join('') : `<div class="mono text-subtle" style="padding:1rem;font-size:0.74rem;">Sin perfiles para ese filtro.</div>`;
-
-        listEl.querySelectorAll('[data-perfil-id]').forEach((card) => {
-          const selectPerfil = () => {
-            const id = card.dataset.perfilId;
-            const perfil = filtered.find((x) => x.id === id);
-            if (!perfil) return;
-            state.selectedPerfilId = id;
-            listEl.querySelectorAll('.map-item-card').forEach((el) => el.classList.toggle('is-selected', el.dataset.perfilId === id));
-            if (map) {
-              const marker = markersById.get(id);
-              map.flyTo([perfil.lat, perfil.lng], 12, { duration: 0.55 });
-              if (marker) {
-                if (clusterGroup && typeof clusterGroup.zoomToShowLayer === 'function') {
-                  clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
-                } else {
-                  setTimeout(() => marker.openPopup(), 350);
-                }
-              }
-            }
-          };
-          card.addEventListener('click', (e) => {
-            if (e.target.closest('a')) return;
-            selectPerfil();
-          });
-          card.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              selectPerfil();
-            }
-          });
-        });
-      }
+      perfilesListLimit = LIST_PAGE_SIZE;
+      renderPerfilesList(filtered);
     }
 
     renderCategoryButtons();

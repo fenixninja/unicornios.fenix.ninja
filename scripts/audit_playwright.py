@@ -3,7 +3,9 @@
 Auditoría Playwright obligatoria (fenix.ninja) en 6 resoluciones:
 360x800, 390x844, 768x1024, 1280x720, 1920x1080, 2560x1440
 Verifica: 0px overflow, header <= 68px, 0 SVGs ilegibles, 0 pageerror,
-carga de logo, drawer <= 1360px, mapa Leaflet España y smoke tests interactivos.
+carga de logo, drawer <= 1360px, mapa Leaflet España, 08 // Domador de Unicornio
+(130 perfiles Batch A, esquema 32 claves, paginación 80->130, filtros,
+búsqueda >80, cache-busting ?v=20261228e en CSS+JS y paleta AGENTS.md).
 """
 import functools
 import http.server
@@ -40,10 +42,22 @@ FASE1_PROJECTS = [
 ]
 
 EXPECTED_PU_KEYS = [
-    "id", "nombre", "categoria", "especialidad", "particularidad",
-    "municipio", "provincia", "ccaa", "direccion", "lat", "lng",
-    "modalidad", "disponibilidad", "web", "email", "linkedin", "youtube",
+    "id", "map_id", "nombre", "ceo_o_fundadores", "cargo", "empresa",
+    "categoria", "especialidad", "particularidad",
+    "municipio", "provincia", "ccaa", "direccion", "lat", "lng", "precision_geo",
+    "modalidad", "disponibilidad",
+    "web", "email", "contacto_url", "linkedin", "linkedin_empresa",
+    "x_twitter", "instagram", "tiktok", "youtube", "github",
     "tags", "fuente", "fecha_corte", "estado_verificacion",
+]
+
+EXPECTED_CACHE_VERSION = "20261228e"
+
+PLACEHOLDER_CEOS = [
+    "red endeavor",
+    "ver ficha",
+    "ver ficha / directorio regional",
+    "pendiente",
 ]
 
 
@@ -216,45 +230,151 @@ def main():
                     page.click("#mobile-menu-btn")
                     page.click('.nav-tab[data-tab="perfiles"]')
                     page.wait_for_timeout(120)
+
+                    # Domador de Unicornio: UI branding, heading, export button & driveSchema
+                    domador_ui_errors = page.evaluate("""() => {
+                        const errs = [];
+                        const navBtn = document.querySelector('.nav-tab[data-tab="perfiles"]');
+                        const navTxt = (navBtn?.textContent || '').trim();
+                        if (navTxt !== '08 // Domador de Unicornio') {
+                            errs.push(`Expected nav button '08 // Domador de Unicornio', got '${navTxt}'`);
+                        }
+                        const heading = (document.querySelector('#tab-perfiles .section-title')?.textContent || '').trim();
+                        if (!heading.includes('Mapa Domador de Unicornio')) {
+                            errs.push(`Expected heading containing 'Mapa Domador de Unicornio', got '${heading}'`);
+                        }
+                        if (document.body.textContent.includes('08 // Perfiles Unicornio')) {
+                            errs.push("Legacy string '08 // Perfiles Unicornio' still present in DOM");
+                        }
+                        const exportBtn = document.querySelector('#perfiles-export-btn');
+                        const exportTxt = (exportBtn?.textContent || '').trim();
+                        if (exportTxt !== 'CSV Domador ↓') {
+                            errs.push(`Expected #perfiles-export-btn text 'CSV Domador ↓', got '${exportTxt}'`);
+                        }
+                        const schema = (window.OBSERVATORIO_DATA && window.OBSERVATORIO_DATA.driveSchema) || [];
+                        const domSchema = schema.find(s => s.tabla === '09_domador_unicornio');
+                        if (!domSchema || domSchema.datasetKey !== 'perfilesUnicornio') {
+                            errs.push("Missing driveSchema entry for '09_domador_unicornio' -> 'perfilesUnicornio'");
+                        }
+                        if (schema.some(s => s.tabla === '09_perfiles_unicornio')) {
+                            errs.push("Legacy driveSchema entry '09_perfiles_unicornio' still present");
+                        }
+                        const domCsvBtn = document.querySelector('#drive-schema-grid [data-export-name="09_domador_unicornio"]');
+                        if (!domCsvBtn) {
+                            errs.push("Missing 09_domador_unicornio export button in #drive-schema-grid");
+                        }
+                        return errs;
+                    }""")
+                    for err in domador_ui_errors:
+                        failures.append(f"[Domador][UI] {err}")
+
                     perfiles_text = page.text_content("#perfiles-list") or ""
                     if "Pol Revuelta" not in perfiles_text:
-                        failures.append("[Smoke] Perfiles Unicornio did not render Pol Revuelta")
+                        failures.append("[Smoke] Domador de Unicornio did not render Pol Revuelta")
                     if page.locator("#perfiles-map .leaflet-pane").count() == 0:
-                        failures.append("[Smoke] Perfiles Unicornio Leaflet map did not initialize")
+                        failures.append("[Smoke] Domador de Unicornio Leaflet map did not initialize")
 
-                    # Fase 1: verificar las 9 fichas en Tab 08 (1 por proyecto, cofundadores agrupados) y filtros
+                    # Domador de Unicornio: paginación inicial (80), expansión a 130 y fichas Fase 1
                     perfiles_cards = page.locator("#perfiles-list .map-item-card").count()
-                    if perfiles_cards != 9:
-                        failures.append(f"[Fase1][Tab08] Expected 9 cards in #perfiles-list, got {perfiles_cards}")
+                    if perfiles_cards != 80:
+                        failures.append(f"[Domador][Tab08] Expected initial 80 cards (LIST_PAGE_SIZE), got {perfiles_cards}")
+                    more_btn = page.locator("#perfiles-list-more")
+                    if more_btn.count() != 1 or not more_btn.is_visible():
+                        failures.append("[Domador][Tab08] Expected #perfiles-list-more button to be visible")
+                    else:
+                        more_txt = more_btn.text_content() or ""
+                        if "50 restantes" not in more_txt:
+                            failures.append(f"[Domador][Tab08] Expected '50 restantes' on #perfiles-list-more, got '{more_txt}'")
+                        more_btn.click()
+                        page.wait_for_timeout(60)
+                        expanded_cards = page.locator("#perfiles-list .map-item-card").count()
+                        if expanded_cards != 130:
+                            failures.append(f"[Domador][Tab08] Clicking #perfiles-list-more expected 130 cards, got {expanded_cards}")
+
                     for proj in FASE1_PROJECTS:
                         p_loc = page.locator(f'#perfiles-list .map-item-card[data-perfil-id="{proj["pu_id"]}"]')
                         if p_loc.count() != 1:
-                            failures.append(f'[Fase1][Tab08] Missing card {proj["pu_id"]} ({proj["search"]})')
+                            failures.append(f'[Domador][Tab08] Missing card {proj["pu_id"]} ({proj["search"]})')
                         else:
                             p_txt = (p_loc.first.text_content() or "").lower()
                             for term in proj["expected_terms"]:
                                 if term.lower() not in p_txt:
                                     failures.append(
-                                        f'[Fase1][Tab08] Card {proj["pu_id"]} missing expected term "{term}"'
+                                        f'[Domador][Tab08] Card {proj["pu_id"]} missing expected term "{term}"'
                                     )
 
+                    # Búsqueda más allá del índice 80 (p.ej. Recover y Factorial) + enlaces verificados (.perfil-links a)
+                    for target in [
+                        {"query": "Recover", "expected": ["Recover", "Alfredo Ferre"]},
+                        {"query": "Factorial", "expected": ["Factorial", "Jordi Romero"]},
+                    ]:
+                        page.fill("#perfiles-search", target["query"])
+                        page.wait_for_timeout(60)
+                        matched_info = page.evaluate("""({ expected }) => {
+                            const cards = Array.from(document.querySelectorAll('#perfiles-list .map-item-card'));
+                            const matchingCard = cards.find(card => {
+                                const txt = (card.textContent || '').toLowerCase();
+                                return expected.every(t => txt.includes(t.toLowerCase()));
+                            });
+                            return {
+                                total: cards.length,
+                                found: Boolean(matchingCard),
+                                linksCount: matchingCard ? matchingCard.querySelectorAll('.perfil-links a').length : 0,
+                            };
+                        }""", {"expected": target["expected"]})
+                        if matched_info["total"] < 1:
+                            failures.append(f'[Domador][Search] Query "{target["query"]}" returned 0 cards')
+                        elif not matched_info["found"]:
+                            failures.append(
+                                f'[Domador][Search] Query "{target["query"]}" did not match card with {target["expected"]}'
+                            )
+                        elif matched_info["linksCount"] < 1:
+                            failures.append(
+                                f'[Domador][Search] Query "{target["query"]}" card missing verified .perfil-links a channels'
+                            )
+
+                    page.fill("#perfiles-search", "")
+                    page.wait_for_timeout(60)
+                    if page.locator("#perfiles-list .map-item-card").count() != 80:
+                        failures.append("[Domador][Search] Clearing #perfiles-search did not reset pagination to 80 cards")
+
+                    # Filtros por categoría, zona (CCAA) y modalidad + reseteo de paginación
                     cat_target = page.evaluate("""() => {
                         const btns = Array.from(document.querySelectorAll('#perfiles-cat-filters [data-perfil-cat]'));
                         const nonAll = btns.find(b => b.dataset.perfilCat !== 'Todas' && /\\(([1-9]\\d*)\\)/.test(b.textContent || ''));
                         return nonAll ? nonAll.dataset.perfilCat : null;
                     }""")
                     if not cat_target:
-                        failures.append("[Fase1][Tab08] No populated category filter button found")
+                        failures.append("[Domador][Tab08] No populated category filter button found")
                     else:
                         page.click(f'#perfiles-cat-filters [data-perfil-cat="{cat_target}"]')
                         page.wait_for_timeout(50)
                         filtered_cat_count = page.locator("#perfiles-list .map-item-card").count()
-                        if filtered_cat_count < 1 or filtered_cat_count > 9:
-                            failures.append(f"[Fase1][Tab08] Category filter '{cat_target}' returned {filtered_cat_count} cards")
+                        if filtered_cat_count < 1 or filtered_cat_count > 80:
+                            failures.append(f"[Domador][Tab08] Category filter '{cat_target}' returned {filtered_cat_count} rendered cards")
                         page.click('#perfiles-cat-filters [data-perfil-cat="Todas"]')
                         page.wait_for_timeout(50)
-                        if page.locator("#perfiles-list .map-item-card").count() != 9:
-                            failures.append("[Fase1][Tab08] Resetting category filter to Todas did not restore 9 cards")
+                        if page.locator("#perfiles-list .map-item-card").count() != 80:
+                            failures.append("[Domador][Tab08] Resetting category filter to Todas did not restore 80 paginated cards")
+
+                    sample_ccaa = page.evaluate("""() => {
+                        const sel = document.querySelector('#perfiles-ccaa-filter');
+                        if (!sel) return null;
+                        const opt = Array.from(sel.options).find(o => o.value && o.value !== 'Todas');
+                        return opt ? opt.value : null;
+                    }""")
+                    if not sample_ccaa:
+                        failures.append("[Domador][Tab08] No CCAA filter option found")
+                    else:
+                        page.select_option("#perfiles-ccaa-filter", sample_ccaa)
+                        page.wait_for_timeout(50)
+                        ccaa_count = page.locator("#perfiles-list .map-item-card").count()
+                        if ccaa_count < 1 or ccaa_count > 80:
+                            failures.append(f"[Domador][Tab08] CCAA filter '{sample_ccaa}' returned {ccaa_count} rendered cards")
+                        page.select_option("#perfiles-ccaa-filter", "Todas")
+                        page.wait_for_timeout(50)
+                        if page.locator("#perfiles-list .map-item-card").count() != 80:
+                            failures.append("[Domador][Tab08] Resetting CCAA filter to Todas did not restore 80 paginated cards")
 
                     sample_mod = page.evaluate("""() => {
                         const list = (window.OBSERVATORIO_DATA && window.OBSERVATORIO_DATA.perfilesUnicornio) || [];
@@ -263,15 +383,15 @@ def main():
                     page.select_option("#perfiles-modalidad-filter", sample_mod)
                     page.wait_for_timeout(50)
                     mod_count = page.locator("#perfiles-list .map-item-card").count()
-                    if mod_count < 1 or mod_count > 9:
-                        failures.append(f"[Fase1][Tab08] Modalidad filter '{sample_mod}' returned {mod_count} cards")
+                    if mod_count < 1 or mod_count > 80:
+                        failures.append(f"[Domador][Tab08] Modalidad filter '{sample_mod}' returned {mod_count} rendered cards")
                     page.select_option("#perfiles-modalidad-filter", "Todas")
                     page.wait_for_timeout(50)
-                    if page.locator("#perfiles-list .map-item-card").count() != 9:
-                        failures.append("[Fase1][Tab08] Resetting modalidad filter to Todas did not restore 9 cards")
+                    if page.locator("#perfiles-list .map-item-card").count() != 80:
+                        failures.append("[Domador][Tab08] Resetting modalidad filter to Todas did not restore 80 paginated cards")
 
-                    # Fase 1: paridad bidireccional de datos (OBSERVATORIO_MAP_DATA <-> OBSERVATORIO_DATA)
-                    parity_errors = page.evaluate("""({ projects, expectedKeys }) => {
+                    # Paridad bidireccional y contrato 32-claves (OBSERVATORIO_MAP_DATA <-> OBSERVATORIO_DATA)
+                    parity_errors = page.evaluate("""({ projects, expectedKeys, placeholderCeos }) => {
                         const errs = [];
                         const mapData = window.OBSERVATORIO_MAP_DATA;
                         const obsData = window.OBSERVATORIO_DATA;
@@ -305,22 +425,57 @@ def main():
                         }
 
                         const perfiles = obsData.perfilesUnicornio;
-                        if (perfiles.length !== 9) {
-                            errs.push(`Expected 9 perfilesUnicornio, got ${perfiles.length}`);
+                        if (perfiles.length !== 130) {
+                            errs.push(`Expected 130 perfilesUnicornio, got ${perfiles.length}`);
                         }
-                        const byPuId = new Map(perfiles.map(p => [p.id, p]));
-                        const pu1 = byPuId.get('PU_001');
-                        if (!pu1) {
-                            errs.push('Missing PU_001 in perfilesUnicornio');
-                        } else {
-                            const pu1Keys = Object.keys(pu1);
-                            if (pu1Keys.length !== 21 || JSON.stringify(pu1Keys) !== JSON.stringify(expectedKeys)) {
-                                errs.push(`PU_001 keys mismatch (${pu1Keys.length}): ${pu1Keys.join(',')}`);
+                        const allowedCats = new Set(obsData.perfilesUnicornioCategories || []);
+                        const allowedMods = new Set(['Online / Híbrido', 'Presencial', 'Remoto']);
+                        const allowedEstados = new Set(['Verificado', 'Parcial']);
+                        const puIdSet = new Set();
+                        const puMapIdSet = new Set();
+                        const byPuId = new Map();
+
+                        for (const p of perfiles) {
+                            byPuId.set(p.id, p);
+                            if (puIdSet.has(p.id)) errs.push(`Duplicate perfil id: ${p.id}`);
+                            puIdSet.add(p.id);
+                            if (puMapIdSet.has(p.map_id)) errs.push(`Duplicate perfil map_id: ${p.map_id}`);
+                            puMapIdSet.add(p.map_id);
+
+                            const keys = Object.keys(p);
+                            if (keys.length !== 32 || JSON.stringify(keys) !== JSON.stringify(expectedKeys)) {
+                                errs.push(`${p.id} keys mismatch (${keys.length}): ${keys.join(',')}`);
                             }
-                            for (const p of perfiles) {
-                                const keys = Object.keys(p);
-                                if (JSON.stringify(keys) !== JSON.stringify(pu1Keys)) {
-                                    errs.push(`${p.id} keys do not match PU_001 for downloadCSV()`);
+                            if (String(p.linkedin || '').toLowerCase().includes('/company/')) {
+                                errs.push(`${p.id} has /company/ URL inside personal linkedin field: ${p.linkedin}`);
+                            }
+                            const ceoNorm = String(p.ceo_o_fundadores || '').trim().toLowerCase();
+                            if (!ceoNorm || placeholderCeos.includes(ceoNorm)) {
+                                errs.push(`${p.id} has empty or placeholder ceo_o_fundadores: '${p.ceo_o_fundadores}'`);
+                            }
+                            if (!allowedCats.has(p.categoria)) {
+                                errs.push(`${p.id} invalid categoria: '${p.categoria}'`);
+                            }
+                            if (!allowedMods.has(p.modalidad)) {
+                                errs.push(`${p.id} invalid modalidad: '${p.modalidad}'`);
+                            }
+                            if (!allowedEstados.has(p.estado_verificacion)) {
+                                errs.push(`${p.id} invalid estado_verificacion: '${p.estado_verificacion}'`);
+                            }
+
+                            const mp = byMapId.get(p.map_id);
+                            if (!mp) {
+                                errs.push(`${p.id} references missing map_id ${p.map_id}`);
+                            } else {
+                                const latDiff = Math.abs(Number(p.lat) - Number(mp.lat));
+                                const lngDiff = Math.abs(Number(p.lng) - Number(mp.lng));
+                                if (!Number.isFinite(latDiff) || !Number.isFinite(lngDiff) || latDiff >= 1e-6 || lngDiff >= 1e-6) {
+                                    errs.push(`Coordinate mismatch ${p.id} (${p.lat},${p.lng}) vs ${p.map_id} (${mp.lat},${mp.lng})`);
+                                }
+                                for (const field of ['municipio', 'provincia', 'ccaa', 'precision_geo']) {
+                                    if (p[field] !== mp[field]) {
+                                        errs.push(`Geo field '${field}' mismatch on ${p.id}: '${p[field]}' vs ${p.map_id} '${mp[field]}'`);
+                                    }
                                 }
                             }
                         }
@@ -336,19 +491,17 @@ def main():
                                 errs.push(`Missing ${proj.map_id} (${proj.search}) in OBSERVATORIO_MAP_DATA`);
                                 continue;
                             }
-                            const latDiff = Math.abs(Number(pu.lat) - Number(mp.lat));
-                            const lngDiff = Math.abs(Number(pu.lng) - Number(mp.lng));
-                            if (!Number.isFinite(latDiff) || !Number.isFinite(lngDiff) || latDiff >= 1e-6 || lngDiff >= 1e-6) {
-                                errs.push(`Coordinate mismatch ${proj.pu_id} (${pu.lat},${pu.lng}) vs ${proj.map_id} (${mp.lat},${mp.lng})`);
+                            if (pu.map_id !== proj.map_id) {
+                                errs.push(`${proj.pu_id} expected map_id ${proj.map_id}, got ${pu.map_id}`);
                             }
                         }
                         return errs;
-                    }""", {"projects": FASE1_PROJECTS, "expectedKeys": EXPECTED_PU_KEYS})
+                    }""", {"projects": FASE1_PROJECTS, "expectedKeys": EXPECTED_PU_KEYS, "placeholderCeos": PLACEHOLDER_CEOS})
                     for err in parity_errors:
-                        failures.append(f"[Fase1][Parity] {err}")
+                        failures.append(f"[Domador][Parity] {err}")
 
-                    # Fase 1: estricta paleta AGENTS.md (#0F0F0F, #F2F2F0, #F25C1F) y cache-busting (?v= > 20261228c)
-                    palette_and_cache_errors = page.evaluate("""() => {
+                    # Estricta paleta AGENTS.md (#0F0F0F, #F2F2F0, #F25C1F) y cache-busting (?v=20261228e en CSS y JS)
+                    palette_and_cache_errors = page.evaluate("""(expectedVersion) => {
                         const errs = [];
                         const parseColor = (raw) => {
                             const s = raw.trim().toLowerCase();
@@ -401,6 +554,19 @@ def main():
                             errs.push(`Unauthorized non-AGENTS.md colors: ${Array.from(new Set(badColors)).join(', ')}`);
                         }
 
+                        const cssLink = document.querySelector('link[rel="stylesheet"][href^="css/styles.css"]');
+                        if (!cssLink) {
+                            errs.push('Missing stylesheet link css/styles.css');
+                        } else {
+                            const href = cssLink.getAttribute('href') || '';
+                            const cm = href.match(/\\?v=([0-9a-zA-Z]+)/);
+                            if (!cm) {
+                                errs.push(`Missing ?v= cache-buster on ${href}`);
+                            } else if (cm[1] !== expectedVersion) {
+                                errs.push(`Expected ${href} to use ?v=${expectedVersion}, got ?v=${cm[1]}`);
+                            }
+                        }
+
                         const expectedScripts = ['js/data.js', 'js/map_data.js', 'js/sources.js', 'js/app.js'];
                         const scripts = Array.from(document.querySelectorAll('script[src^="js/"]:not([src^="js/vendor/"])'));
                         const seenPaths = new Set();
@@ -411,8 +577,8 @@ def main():
                             const m = src.match(/\\?v=([0-9a-zA-Z]+)/);
                             if (!m) {
                                 errs.push(`Missing ?v= cache-buster on ${src}`);
-                            } else if (m[1] <= '20261228c') {
-                                errs.push(`Cache-buster not bumped (> 20261228c) on ${src}`);
+                            } else if (m[1] !== expectedVersion) {
+                                errs.push(`Expected ${src} to use ?v=${expectedVersion}, got ?v=${m[1]}`);
                             }
                         }
                         for (const reqPath of expectedScripts) {
@@ -421,9 +587,9 @@ def main():
                             }
                         }
                         return errs;
-                    }""")
+                    }""", EXPECTED_CACHE_VERSION)
                     for err in palette_and_cache_errors:
-                        failures.append(f"[Fase1][Standards] {err}")
+                        failures.append(f"[Domador][Standards] {err}")
 
                     # SEO / AEO / GEO & visual assets check
                     seo_ok = page.evaluate("""() => {
@@ -453,7 +619,7 @@ def main():
             print(" -", f)
         sys.exit(1)
 
-    print("\n✅ ALL 6 RESOLUTIONS + ALL 8 TABS + INTERACTIVE SMOKE & FASE 1 CHECKS PASSED!")
+    print("\n✅ ALL 6 RESOLUTIONS + ALL 8 TABS + INTERACTIVE SMOKE & DOMADOR DE UNICORNIO CHECKS PASSED!")
 
 
 if __name__ == "__main__":

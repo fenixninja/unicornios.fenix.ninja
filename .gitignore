@@ -4,3 +4,4 @@ __pycache__/
 *.docx
 .DS_Store
 node_modules/
+data/.ceo_cache.json

@@ -71,7 +71,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/vendor/leaflet.css?v=1.9.4" />
-  <link rel="stylesheet" href="css/styles.css?v=20261222h" />
+  <link rel="stylesheet" href="css/styles.css?v=20261228e" />
 </head>
 <body>
   <!-- HEADER STICKY COMPACTO (<= 64px) + DRAWER <= 1360px -->
@@ -90,7 +90,7 @@
         <button class="nav-tab" data-tab="aceleradoras" role="tab" aria-selected="false">05 // Aceleradoras</button>
         <button class="nav-tab" data-tab="lobby" role="tab" aria-selected="false">06 // Lobby &amp; EU Inc.</button>
         <button class="nav-tab" data-tab="eventos" role="tab" aria-selected="false">07 // Eventos &amp; Datos</button>
-        <button class="nav-tab" data-tab="perfiles" role="tab" aria-selected="false">08 // Perfiles Unicornio</button>
+        <button class="nav-tab" data-tab="perfiles" role="tab" aria-selected="false">08 // Domador de Unicornio</button>
       </nav>
 
       <button id="mobile-menu-btn" type="button" class="menu-toggle" aria-label="Abrir secciones" aria-expanded="false">
@@ -731,27 +731,27 @@
     </section>
 
     <!-- =================================================================
-         08 // PERFILES UNICORNIO (EMPRENDEDORES CON PARTICULARIDADES)
+         08 // DOMADOR DE UNICORNIO (CEOs, FUNDADORES Y PERFILES SINGULARES)
          ================================================================= -->
     <section id="tab-perfiles" class="tab-panel">
       <div class="card card-hero">
         <div class="section-head">
           <div style="max-width: 820px;">
             <div class="row-wrap">
-              <span class="chip chip-accent">DIRECTORIO HUMANO · PERFILES SINGULARES</span>
-              <span class="chip">CATEGORÍAS · ZONA · CONTACTO DIRECTO</span>
+              <span class="chip chip-accent">DIRECTORIO HUMANO · DOMADOR DE UNICORNIO</span>
+              <span class="chip">CEOs · FUNDADORES · LINKEDIN · REDES</span>
               <span class="chip">LEAFLET + CSV EXPORTABLE</span>
             </div>
-            <h2 class="section-title" style="margin-top:0.5rem;">Mapa de Perfiles Unicornio y Emprendedores Singulares</h2>
+            <h2 class="section-title" style="margin-top:0.5rem;">Mapa Domador de Unicornio · CEOs, Fundadores y Perfiles Singulares</h2>
             <p class="section-desc">
-              Emprendedores, mentores y fundadores con trayectorias o particularidades únicas. Filtra por categoría, zona o modalidad, explora el mapa y accede directamente a sus canales de contacto verificados.
+              CEOs, fundadores y emprendedores con trayectorias o particularidades singulares. Filtra por categoría, comunidad autónoma o modalidad, explora el mapa y accede directamente a sus perfiles verificados de LinkedIn, redes sociales y canales de contacto directo.
             </p>
           </div>
           <div class="row-wrap">
             <button id="perfiles-reset-btn" type="button" class="btn">Vista España</button>
             <button id="perfiles-fullscreen-btn" type="button" class="btn" aria-pressed="false">Pantalla completa</button>
             <button id="perfiles-wheel-toggle" type="button" class="btn" aria-pressed="false">Zoom rueda: AUTO</button>
-            <button id="perfiles-export-btn" type="button" class="btn btn-accent">CSV Perfiles ↓</button>
+            <button id="perfiles-export-btn" type="button" class="btn btn-accent">CSV Domador ↓</button>
           </div>
         </div>
 
@@ -767,12 +767,12 @@
               <option value="Presencial">Presencial</option>
               <option value="Remoto">Remoto</option>
             </select>
-            <input id="perfiles-search" type="search" placeholder="Buscar nombre, particularidad, zona o contacto..." aria-label="Buscar en Perfiles Unicornio" />
+            <input id="perfiles-search" type="search" placeholder="Buscar CEO, empresa, particularidad, zona o red..." aria-label="Buscar en Domador de Unicornio" />
           </div>
         </div>
 
         <div class="map-legend">
-          <span class="map-legend-item"><span class="legend-badge legend-badge--unicorn"><img src="src/logo_unicorn-bg.png" alt="" /></span> Perfil Unicornio verificado</span>
+          <span class="map-legend-item"><span class="legend-badge legend-badge--unicorn"><img src="src/logo_unicorn-bg.png" alt="" /></span> Domador de Unicornio verificado</span>
           <span class="map-legend-zoom">
             <span class="mono text-subtle" style="font-size:0.64rem;">ESCALA:</span>
             <button type="button" class="scale-btn" data-perfiles-zoom="6">España</button>
@@ -785,12 +785,12 @@
         <div class="map-explorer-grid">
           <div class="fenix-map-wrap" id="perfiles-map-wrap">
             <button id="perfiles-fullscreen-close" type="button" class="btn map-fullscreen-close" aria-label="Salir de pantalla completa">Salir ✕ (Esc)</button>
-            <div id="perfiles-map" class="fenix-map" role="region" aria-label="Mapa interactivo de Perfiles Unicornio"></div>
+            <div id="perfiles-map" class="fenix-map" role="region" aria-label="Mapa interactivo de Domador de Unicornio"></div>
             <div id="perfiles-zoom-hint" class="map-zoom-hint" aria-live="polite">Haz clic en el mapa o usa Ctrl + rueda para hacer zoom</div>
           </div>
           <div class="map-list-panel">
             <div class="map-list-header">
-              <span class="mono text-subtle" style="font-size:0.68rem;">PERFILES SINGULARES</span>
+              <span class="mono text-subtle" style="font-size:0.68rem;">DOMADOR DE UNICORNIO</span>
               <span id="perfiles-visible-count" class="mono text-accent" style="font-size:0.72rem;font-weight:700;">0 perfiles</span>
             </div>
             <div id="perfiles-list" class="map-company-list"></div>
@@ -804,7 +804,7 @@
     <!-- Registro discreto y colapsable de metodología y 71 fuentes -->
     <details id="global-sources-drawer" class="sources-drawer">
       <summary>
-        <span>Metodología, salvedades y registro completo de fuentes verificadas (<span id="bib-count">104</span> referencias · corte dic. 2026)</span>
+        <span>Metodología, salvedades y registro completo de fuentes verificadas (<span id="bib-count">112</span> referencias · corte dic. 2026)</span>
         <span class="text-accent">Ver / ocultar ▾</span>
       </summary>
       <div class="sources-drawer-body">
@@ -827,7 +827,7 @@
         OBSERVATORIO STARTUP EUROPEO · <span class="text-accent">FENIX.NINJA</span> · Corte de datos: 2026-12-28
       </div>
       <div class="row-wrap">
-        <a href="#global-sources-drawer" id="footer-sources-link">Fuentes y metodología (<span id="footer-bib-count">104</span>)</a>
+        <a href="#global-sources-drawer" id="footer-sources-link">Fuentes y metodología (<span id="footer-bib-count">112</span>)</a>
         <span>·</span>
         <a href="https://fenix.ninja" target="_blank" rel="noopener noreferrer">fenix.ninja</a>
         <span>·</span>
@@ -838,9 +838,9 @@
 
   <script src="js/vendor/leaflet.js?v=1.9.4"></script>
   <script src="js/vendor/leaflet.markercluster.js?v=1.5.3"></script>
-  <script src="js/data.js?v=20261228d"></script>
-  <script src="js/map_data.js?v=20261228d"></script>
-  <script src="js/sources.js?v=20261228d"></script>
-  <script src="js/app.js?v=20261228d"></script>
+  <script src="js/data.js?v=20261228e"></script>
+  <script src="js/map_data.js?v=20261228e"></script>
+  <script src="js/sources.js?v=20261228e"></script>
+  <script src="js/app.js?v=20261228e"></script>
 </body>
 </html>
