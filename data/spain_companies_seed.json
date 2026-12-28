@@ -2392,5 +2392,23 @@
     "fuente_geo": "Sede Cabrils (Passatge Nou, 7)",
     "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_2206",
+    "nombre": "Escena 4.0",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "CleanTech & EventTech Modular",
+    "municipio": "Sant Pere de Ribes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "direccion": "Carrer de Sitges, 39, 08810 Sant Pere de Ribes, Barcelona",
+    "hito_valoracion": "Cúpulas geodésicas inteligentes, modulares y autosuficientes energéticamente para eventos y cultura",
+    "lider": "Isaac Domínguez Falguera",
+    "url": "https://www.escena4-0.com/",
+    "fuente_dato": "escena4-0.com / El Referente / Via Empresa",
+    "fuente_geo": "Sede Sant Pere de Ribes (C/ Sitges, 39)",
+    "fecha_corte": "2026-12-28",
+    "estado_verificacion": "Verificado"
   }
 ]

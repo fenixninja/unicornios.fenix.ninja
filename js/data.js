@@ -255,7 +255,8 @@ window.OBSERVATORIO_DATA = {
     { id: 'ST_030', nombre: 'Maplo', pais: 'España', ciudad: 'Santa Cruz de Tenerife', vertical: 'IA Generativa', estado: 'Activa', valoracion: 'SEO local y gestión de reputación con IA para pymes', lider: 'Itay Radovitzky', fuente: 'maplo.es / Iberinform', fecha_corte: '2026-12-28', estado_verificacion: 'Verificado' },
     { id: 'ST_031', nombre: 'Salssa', pais: 'España', ciudad: 'Barcelona', vertical: 'MedTech & Bio', estado: 'Activa', valoracion: 'Nutrición deportiva natural (Salssa Enterprises, S.L.)', lider: 'Pau Rocas / Anna Grífols', fuente: 'salssa.com / El Referente', fecha_corte: '2026-12-28', estado_verificacion: 'Verificado' },
     { id: 'ST_032', nombre: 'Movin AI', pais: 'España', ciudad: 'Teià (Barcelona)', vertical: 'IA Generativa', estado: 'Activa', valoracion: 'IA B2B para automatización y CRM en mudanzas', lider: 'Pablo Muros Closa / Vicent Marí Roselló', fuente: 'usemovin.com / El Referente', fecha_corte: '2026-12-28', estado_verificacion: 'Verificado' },
-    { id: 'ST_033', nombre: 'BYŌDŌ Game-System', pais: 'España', ciudad: 'Cabrils (Barcelona)', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'Sistema manipulativo de aprendizaje matemático', lider: 'Gabriel Alcaide de Oliveira', fuente: 'byodogamesystem.com / TecnoCampus', fecha_corte: '2026-12-28', estado_verificacion: 'Verificado' }
+    { id: 'ST_033', nombre: 'BYŌDŌ Game-System', pais: 'España', ciudad: 'Cabrils (Barcelona)', vertical: 'Deep Tech', estado: 'Activa', valoracion: 'Sistema manipulativo de aprendizaje matemático', lider: 'Gabriel Alcaide de Oliveira', fuente: 'byodogamesystem.com / TecnoCampus', fecha_corte: '2026-12-28', estado_verificacion: 'Verificado' },
+    { id: 'ST_034', nombre: 'Escena 4.0', pais: 'España', ciudad: 'Sant Pere de Ribes (BCN)', vertical: 'CleanTech & Clima', estado: 'Activa', valoracion: 'Cúpulas geodésicas inteligentes y sostenibles para eventos', lider: 'Isaac Domínguez Falguera', fuente: 'escena4-0.com / El Referente / Via Empresa', fecha_corte: '2026-12-28', estado_verificacion: 'Verificado' }
   ],
 
   roundBenchmarks: [
@@ -520,7 +521,7 @@ window.OBSERVATORIO_DATA = {
     { tabla: '03_benchmarks_rondas', pk: 'ID_BENCH', fk: 'ID_ETAPA', datasetKey: 'roundBenchmarks', desc: 'Medianas Europa vs. EE. UU., dilución, option pool y tiempos de graduación.' },
     { tabla: '04_startups_unicornios', pk: 'ID_STARTUP', fk: 'ID_PAIS, ID_ACEL, ID_UNI', datasetKey: 'startups', desc: 'Startups, scaleups y unicornios representativos por vertical y hub.' },
     { tabla: '05_aceleradoras_incubadoras', pk: 'ID_ACEL', fk: 'ID_PAIS, ID_ASOC', datasetKey: 'accelerators', desc: 'Aceleradoras, campus, venture builders y agencias públicas con condiciones.' },
-    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '2.113 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 1.453 de Lanzadera, 268 de BIND SPRI y 221 de Conector).' },
+    { tabla: '06_mapa_espana_geo', pk: 'ID_MAPA', fk: 'ID_CCAA, ID_CAPA', datasetKey: 'mapCompanies', desc: '2.114 empresas geolocalizadas en 17 CC. AA. + Ceuta/Melilla (incl. 1.453 de Lanzadera, 268 de BIND SPRI y 221 de Conector).' },
     { tabla: '07_eventos_medios', pk: 'ID_EVENTO', fk: 'ID_PAIS', datasetKey: 'events', desc: 'Calendario 2026–2027 con densidad inversora y costes orientativos.' },
     { tabla: '08_resumen_ccaa', pk: 'ID_CCAA', fk: 'ID_PAIS', datasetKey: 'ccaaSummary', desc: 'Resumen territorial agregado de las 17 CC. AA. + Ceuta y Melilla (startups, empleo, inversión).' },
     { tabla: '09_domador_unicornio', pk: 'ID_PERFIL', fk: 'ID_CCAA, ID_CATEGORIA', datasetKey: 'perfilesUnicornio', desc: 'Mapa y directorio Domador de Unicornio: CEOs, fundadores, LinkedIn, redes sociales y contacto directo.' }
@@ -4927,7 +4928,7 @@ window.OBSERVATORIO_DATA = {
     },
     {
       id: "PU_130",
-      map_id: "ES_MAP_2205",
+      map_id: "ES_MAP_2207",
       nombre: "Alfredo Ferre / Anders Sjöblom · Recover",
       ceo_o_fundadores: "Alfredo Ferre / Anders Sjöblom",
       cargo: "Chief Product & Innovation (ex-CEO) / CEO",
@@ -5092,6 +5093,40 @@ window.OBSERVATORIO_DATA = {
       github: "",
       tags: ["edtech", "matemáticas", "gamificación", "cabrils", "tecnocampus"],
       fuente: "byodogamesystem.com / TecnoCampus / DatosCIF",
+      fecha_corte: "2026-12-28",
+      estado_verificacion: "Verificado"
+    },
+    {
+      id: "PU_135",
+      map_id: "ES_MAP_2206",
+      nombre: "Isaac Domínguez Falguera · Escena 4.0",
+      ceo_o_fundadores: "Isaac Domínguez Falguera",
+      cargo: "Fundador & CEO",
+      empresa: "Escena 4.0",
+      categoria: "Biotech & Climate",
+      especialidad: "Fundador & CEO de Escena 4.0 · Infraestructuras modulares sostenibles para eventos",
+      particularidad: "Isaac Domínguez Falguera (+15 años en producción de festivales como Sónar, Primavera Sound o Cruïlla) fundó Escena 4.0 en Sant Pere de Ribes (Barcelona) para crear cúpulas geodésicas inteligentes, modulares y autosuficientes energéticamente que reducen costes y huella de carbono en eventos culturales.",
+      municipio: "Sant Pere de Ribes",
+      provincia: "Barcelona",
+      ccaa: "Cataluña",
+      direccion: "Carrer de Sitges, 39, 08810 Sant Pere de Ribes, Barcelona",
+      lat: 41.260187,
+      lng: 1.77379,
+      precision_geo: "exacta",
+      modalidad: "Presencial",
+      disponibilidad: "EventTech sostenible · Smart City Expo / ISE",
+      web: "https://www.escena4-0.com/",
+      email: "",
+      contacto_url: "https://www.escena4-0.com/",
+      linkedin: "",
+      linkedin_empresa: "https://www.linkedin.com/company/escena4-0/",
+      x_twitter: "",
+      instagram: "https://www.instagram.com/ESCENA4.0/",
+      tiktok: "",
+      youtube: "",
+      github: "",
+      tags: ["eventtech", "cleantech", "cúpulas geodésicas", "sant pere de ribes", "barcelona"],
+      fuente: "escena4-0.com / El Referente / Via Empresa",
       fecha_corte: "2026-12-28",
       estado_verificacion: "Verificado"
     }

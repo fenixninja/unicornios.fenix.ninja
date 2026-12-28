@@ -1,6 +1,6 @@
 # unicornios.fenix.ninja — Observatorio y Mapa Startup Europeo
 
-> Observatorio activo, mapa callejero geolocalizado de España (17 CC. AA. + Ceuta y Melilla, 2.113 empresas incl. Lanzadera, BIND SPRI y Conector en 3 capas) y suite de herramientas interactivas para founders, inversores, aceleradoras y asociaciones europeas (corte diciembre 2026).
+> Observatorio activo, mapa callejero geolocalizado de España (17 CC. AA. + Ceuta y Melilla, 2.114 empresas incl. Lanzadera, BIND SPRI y Conector en 3 capas) y suite de herramientas interactivas para founders, inversores, aceleradoras y asociaciones europeas (corte diciembre 2026).
 
 - URL principal: https://unicornios.fenix.ninja/
 - Repositorio: https://github.com/fenixninja/unicornios.fenix.ninja
@@ -14,4 +14,4 @@
 5. **Aceleradoras**: Comparador de cheque, equity y post-money implícita + European Spinouts Report 2026.
 6. **Lobby & EU Inc.**: Monitor legislativo EU Inc. Tracker (2026/0074(COD)) y coaliciones (Startups for Europe ASBL, ESNA, ESN).
 7. **Eventos & Datos**: Calculadora orientativa de asistencia a 37 cumbres 2026–2027 y exportador CSV UTF-8 de las 9 tablas maestras (incluyendo `06_mapa_espana_geo.csv`, `08_resumen_ccaa.csv` y `09_domador_unicornio.csv`).
-8. **Domador de Unicornio**: Mapa y directorio de CEOs, fundadores y emprendedores con particularidades singulares (134 perfiles verificados en Lote A + ampliaciones con paridad bidireccional respecto a `02 // Mapa España`, LinkedIn, redes sociales y contacto directo verificados; hoja de ruta en `docs/PLAN_PERFILES_UNICORNIO.md`).
+8. **Domador de Unicornio**: Mapa y directorio de CEOs, fundadores y emprendedores con particularidades singulares (135 perfiles verificados en Lote A + ampliaciones con paridad bidireccional respecto a `02 // Mapa España`, LinkedIn, redes sociales y contacto directo verificados; hoja de ruta en `docs/PLAN_PERFILES_UNICORNIO.md`).

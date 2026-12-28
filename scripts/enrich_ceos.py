@@ -1118,7 +1118,7 @@ def cmd_check() -> int:
         missing_seed = sorted(expected_seed_ids - seed_ids)
         errors.append(f"Faltan IDs en spain_companies_seed.json: {missing_seed[:10]}")
 
-    expected_batch_a_map_ids = {f"ES_MAP_{i:03d}" for i in range(1, 130)} | {f"ES_MAP_220{i}" for i in range(1, 6)}
+    expected_batch_a_map_ids = {f"ES_MAP_{i:03d}" for i in range(1, 130)} | {"ES_MAP_2201", "ES_MAP_2202", "ES_MAP_2203", "ES_MAP_2204", "ES_MAP_2206", "ES_MAP_2207"}
 
     # 4. perfilesUnicornio (Batch A + ampliaciones: >= 130)
     perfiles = data_js.get("perfilesUnicornio", [])

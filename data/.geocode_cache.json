@@ -562,5 +562,11 @@
     "lng": 2.360514,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Carrer de Sitges, 39, 08810 Sant Pere de Ribes, Barcelona, España": {
+    "lat": 41.260187,
+    "lng": 1.77379,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }
