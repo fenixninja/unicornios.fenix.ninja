@@ -2172,9 +2172,9 @@
     "hito_valoracion": "Red de taquillas robóticas inteligentes urbanas (smart lockers)",
     "lider": "Tom Selva / Zi Makki",
     "url": "https://arca.bot/",
-    "fuente_dato": "arca.bot / Diario del Puerto",
+    "fuente_dato": "arca.bot / wildflower.es / Economía 3",
     "fuente_geo": "Municipio Barcelona",
-    "fecha_corte": "2026-12-27",
+    "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
   },
   {
@@ -2190,9 +2190,9 @@
     "hito_valoracion": "Comparador digital de servicios funerarios y decesos (Alfa Lab Ventures, S.L.)",
     "lider": "Marc Vallhonesta",
     "url": "https://funos.es/",
-    "fuente_dato": "funos.es / Aviso Legal",
+    "fuente_dato": "funos.es / Aviso Legal (Alfa Lab Ventures, S.L.)",
     "fuente_geo": "Aviso Legal (Carrer Teodora Lamadrid, 18)",
-    "fecha_corte": "2026-12-27",
+    "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
   },
   {
@@ -2208,9 +2208,9 @@
     "hito_valoracion": "Due diligence inmobiliaria automatizada con IA (VIRTUAL MIKE, S.L. · operativa en BCN)",
     "lider": "Laura Viloria",
     "url": "https://virtualmike.ai/",
-    "fuente_dato": "virtualmike.ai / Términos y Condiciones",
+    "fuente_dato": "virtualmike.ai / Términos (Gandesa) y Privacidad (BCN)",
     "fuente_geo": "Términos oficiales (Calle Major, 12, Gandesa)",
-    "fecha_corte": "2026-12-27",
+    "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
   },
   {
@@ -2226,9 +2226,9 @@
     "hito_valoracion": "Red Dot Award · Autocustodia física en titanio + Inheritans (Bootstrapped · YOSEYOMO, S.L.)",
     "lider": "Iñaki Zubeldia / Álvaro Campos",
     "url": "https://www.yoseyomo.com/",
-    "fuente_dato": "Valencia Plaza / El País / El Referente",
+    "fuente_dato": "yoseyomo.com / Aviso Legal / Valencia Plaza",
     "fuente_geo": "Sede Valencia (Av. del Port, 49)",
-    "fecha_corte": "2026-12-27",
+    "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
   },
   {
@@ -2246,7 +2246,7 @@
     "url": "https://web.lizcore.com/es/",
     "fuente_dato": "web.lizcore.com / Privacidad / La Vanguardia",
     "fuente_geo": "Sede Sant Pere de Vilamajor (C/ Figuera, 16)",
-    "fecha_corte": "2026-12-27",
+    "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
   },
   {
@@ -2262,7 +2262,7 @@
     "hito_valoracion": "Collar salvavidas inteligente para prevención de ahogamientos",
     "lider": "Ignacio Cuesta Zavala",
     "url": "https://www.wuanap.com/",
-    "fuente_dato": "El Referente / Emprendedores / wuanap.com",
+    "fuente_dato": "wuanap.com / Aviso Legal (Collar4Life, S.L.) / Emprendedores",
     "fuente_geo": "Sede Madrid (C/ del Aviador Zorita, 48)",
     "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
@@ -2280,8 +2280,44 @@
     "hito_valoracion": "Software factory y agentes de IA autónomos (Meta Software Factory, S.L.)",
     "lider": "Joaquín Pedreño Lloret",
     "url": "https://kodofactory.es/",
-    "fuente_dato": "kodofactory.es / Economía 3 / Alicante Plaza",
+    "fuente_dato": "kodofactory.es / Aviso Legal (Meta Software Factory, S.L.)",
     "fuente_geo": "Sede Alicante (Avda. Pintor Pérez Gil, 16)",
+    "fecha_corte": "2026-12-28",
+    "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_128",
+    "nombre": "Pol Revuelta",
+    "capa": "tech_consolidada",
+    "estado": "Activa (Consolidada)",
+    "vertical": "Coaching Ejecutivo & Empleabilidad",
+    "municipio": "Castell d'Aro",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "direccion": "Passeig Castell i Mar, 22, 17249 Castell d'Aro, Girona",
+    "hito_valoracion": "Programa Encuentra Tu Empleo · Coaching ejecutivo y acceso al mercado laboral oculto (>15 años dir. multinacionales)",
+    "lider": "Pol Revuelta",
+    "url": "https://www.polrevuelta.com/",
+    "fuente_dato": "polrevuelta.com / Aviso Legal / La Vanguardia",
+    "fuente_geo": "Aviso Legal (Passeig Castell i Mar, 22)",
+    "fecha_corte": "2026-12-28",
+    "estado_verificacion": "Verificado"
+  },
+  {
+    "id": "ES_MAP_129",
+    "nombre": "Tort",
+    "capa": "emergente_enisa",
+    "estado": "Activa",
+    "vertical": "FoodTech & Restauración Fast Casual",
+    "municipio": "Barcelona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "direccion": "C/ d'Amigó 33, 08021 Barcelona",
+    "hito_valoracion": "Concepto fast casual en torno a la tortilla de patatas y Tortiburger (Barcelona y Sant Cugat · expansión en franquicia)",
+    "lider": "Pol González Ogazón",
+    "url": "https://www.prefierotort.com/",
+    "fuente_dato": "prefierotort.com / CETT-UB / El Nacional",
+    "fuente_geo": "Local oficial (C/ d'Amigó 33, Barcelona)",
     "fecha_corte": "2026-12-28",
     "estado_verificacion": "Verificado"
   }

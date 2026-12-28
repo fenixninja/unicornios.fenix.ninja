@@ -479,6 +479,51 @@ window.OBSERVATORIO_SOURCES = {
     "id": 95,
     "title": "Moloon / Plataforma ONE · Calendario completo de eventos startup España 2026–2027",
     "url": "https://www.moloon.es/blog/eventos-startups-espana/"
+  },
+  {
+    "id": 96,
+    "title": "Pol Revuelta · Web oficial y Aviso Legal (Castell d'Aro, Girona)",
+    "url": "https://www.polrevuelta.com/aviso-legal/"
+  },
+  {
+    "id": 97,
+    "title": "Arca (Wildflower Tech, S.L.) · Taquillas robóticas inteligentes",
+    "url": "https://arca.bot/"
+  },
+  {
+    "id": 98,
+    "title": "Funos (Alfa Lab Ventures, S.L.) · Comparador de servicios funerarios",
+    "url": "https://funos.es/"
+  },
+  {
+    "id": 99,
+    "title": "Virtual Mike · Due diligence inmobiliaria con IA (Términos y Privacidad)",
+    "url": "https://virtualmike.ai/"
+  },
+  {
+    "id": 100,
+    "title": "YoSeYomo · Autocustodia física en titanio e Inheritans (Aviso Legal)",
+    "url": "https://www.yoseyomo.com/"
+  },
+  {
+    "id": 101,
+    "title": "Lizcore (Lizard Climbing Technologies, S.L.) · SportsTech & IoT escalada",
+    "url": "https://web.lizcore.com/es/"
+  },
+  {
+    "id": 102,
+    "title": "Wuanap (Collar4Life, S.L.) · SmartLifeCollar anti-ahogamiento",
+    "url": "https://www.wuanap.com/"
+  },
+  {
+    "id": 103,
+    "title": "Kōdo Factory (Meta Software Factory, S.L.) · Agentes de IA autónomos",
+    "url": "https://kodofactory.es/"
+  },
+  {
+    "id": 104,
+    "title": "Tort (prefierotort.com) · Fast casual tortilla de patatas & Tortiburger (C/ d'Amigó 33)",
+    "url": "https://www.prefierotort.com/"
   }
 ],
 
@@ -541,13 +586,30 @@ window.OBSERVATORIO_SOURCES = {
       { label: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/" }
     ],
     perfilesUnicornio: [
-      { label: "Pol Revuelta · Web oficial", url: "https://www.polrevuelta.com/" },
+      { label: "Pol Revuelta · Web oficial y Aviso Legal", url: "https://www.polrevuelta.com/aviso-legal/" },
+      { label: "Arca (arca.bot) · Wildflower Tech", url: "https://arca.bot/" },
+      { label: "Funos · Web oficial", url: "https://funos.es/" },
+      { label: "Virtual Mike · Web oficial", url: "https://virtualmike.ai/" },
+      { label: "YoSeYomo · Web oficial", url: "https://www.yoseyomo.com/" },
+      { label: "Lizcore · Web oficial", url: "https://web.lizcore.com/es/" },
+      { label: "Wuanap · Web oficial", url: "https://www.wuanap.com/" },
+      { label: "Kōdo Factory · Web oficial", url: "https://kodofactory.es/" },
+      { label: "Tort · prefierotort.com", url: "https://www.prefierotort.com/" },
       { label: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/" }
     ]
   },
 
   resolveUrl(fuenteText) {
     const t = String(fuenteText || "").toLowerCase();
+    if (t.includes("polrevuelta")) return "https://www.polrevuelta.com/aviso-legal/";
+    if (t.includes("arca.bot") || t.includes("wildflower")) return "https://arca.bot/";
+    if (t.includes("funos")) return "https://funos.es/";
+    if (t.includes("virtualmike")) return "https://virtualmike.ai/";
+    if (t.includes("yoseyomo")) return "https://www.yoseyomo.com/";
+    if (t.includes("lizcore")) return "https://web.lizcore.com/es/";
+    if (t.includes("wuanap") || t.includes("collar4life")) return "https://www.wuanap.com/";
+    if (t.includes("kodofactory") || t.includes("meta software")) return "https://kodofactory.es/";
+    if (t.includes("prefierotort")) return "https://www.prefierotort.com/";
     if (t.includes("state of european tech") || t.includes("atomico") || t.includes("invest europe")) return "https://www.investeurope.eu/media/jukbifsc/state-of-european-tech-2026-report.pdf";
     if (t.includes("albion") || t.includes("spinout")) return "https://albion.vc/content/uploads/2026/11/European-Spinouts-Report-2026.pdf";
     if (t.includes("icex") || t.includes("spain global")) return "https://www.investinspain.org/content/dam/icex-invest/documentos/publicaciones/sectores/otros/spain-global-startup-hub-2026-es.pdf";

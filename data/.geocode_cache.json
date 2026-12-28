@@ -526,5 +526,17 @@
     "lng": -0.425719,
     "precision_geo": "exacta",
     "provider": "OSM Nominatim"
+  },
+  "Passeig Castell i Mar, 22, 17249 Castell d'Aro, Girona, España": {
+    "lat": 41.815785,
+    "lng": 3.035005,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
+  },
+  "Carrer d'Amigó 33, 08021 Barcelona, España": {
+    "lat": 41.395018,
+    "lng": 2.1447,
+    "precision_geo": "exacta",
+    "provider": "OSM Nominatim"
   }
 }
